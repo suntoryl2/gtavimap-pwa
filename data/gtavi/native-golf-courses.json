@@ -1,0 +1,18 @@
+[
+  {
+    "key": "native_golf_courses",
+    "group": "sports",
+    "icon": "golf_courses_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_golf_course_leaf_links",
+        "x": 769.8283081054688,
+        "y": 2801.646728515625,
+        "z": 4.65534782409668
+      }
+    ]
+  }
+]

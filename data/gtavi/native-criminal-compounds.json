@@ -1,0 +1,128 @@
+[
+  {
+    "key": "criminals",
+    "group": "illegal_operations",
+    "icon": "criminals_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_criminal_compound_28173bc2",
+        "x": -1434.386962890625,
+        "y": -1343.758056640625,
+        "z": 2.8910000324249268,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_4058221e",
+        "x": 489.20001220703125,
+        "y": 1212.5,
+        "z": 3,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_4b3cabc3",
+        "x": -5337,
+        "y": -1176,
+        "z": 38,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_5fe3c3ea",
+        "x": -2348.669921875,
+        "y": 693.469970703125,
+        "z": 4.400000095367432,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_7fc09fac",
+        "x": -6336.3837890625,
+        "y": 3281.035888671875,
+        "z": 5.75,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_865ff13b",
+        "x": 1811.199951171875,
+        "y": 608.0999755859375,
+        "z": 4.5,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_aac2bafb",
+        "x": -3382,
+        "y": 2816.39990234375,
+        "z": 17.200000762939453,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_c41c3def",
+        "x": 119.12000274658203,
+        "y": 358.239990234375,
+        "z": 7.420000076293945,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_c6168629",
+        "x": -4949.39990234375,
+        "y": -2548.39990234375,
+        "z": 3.9000000953674316,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_ca5c31e9",
+        "x": -2460.3701171875,
+        "y": -5981.39013671875,
+        "z": 4.400000095367432,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_d8e66f3b",
+        "x": -3889.86669921875,
+        "y": 8591.28515625,
+        "z": 7.17795991897583,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_e1be0096",
+        "x": -4716.52490234375,
+        "y": 4152.23681640625,
+        "z": 44.14099884033203,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_criminal_compound_fb08eb6e",
+        "x": -1070.9830322265625,
+        "y": 1258.6419677734375,
+        "z": 5.548999786376953,
+        "descriptionI18nKey": "native_story_venue_note"
+      }
+    ]
+  },
+  {
+    "key": "additional_illegal_operations",
+    "group": "illegal_operations",
+    "icon": "criminals_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_criminal_compound_c51852ed",
+        "hidden": true,
+        "x": -1147.27001953125,
+        "y": 5339.5400390625,
+        "z": 39.400001525878906
+      },
+      {
+        "key": "native_criminal_compound_2654c81a",
+        "hidden": true,
+        "x": -2945.093505859375,
+        "y": -2656.364501953125,
+        "z": 9.5,
+        "descriptionI18nKey": "native_story_venue_note"
+      }
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "key": "native_racing_venue_thrillbilly_mud_club",
+    "group": "racing",
+    "icon": "thrillbilly_mud_club_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_named_region_f9041000_3493430325",
+        "x": -3951.3529876499065,
+        "y": 4628.173198113275,
+        "z": 180
+      }
+    ]
+  },
+  {
+    "key": "native_racing_venue_ambrosia_raceway",
+    "group": "racing",
+    "icon": "ambrosia_raceway_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_named_region_f96b7000_673072094",
+        "x": -2944.8153304239445,
+        "y": 4721.768225847213,
+        "z": 24.9835205078125
+      }
+    ]
+  },
+  {
+    "key": "native_racing_venue_gellhorn_raceway",
+    "group": "racing",
+    "icon": "gellhorn_raceway_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_named_region_f96b7000_1432301818",
+        "x": -6752.922088683379,
+        "y": 1909.6861917191322,
+        "z": 70
+      }
+    ]
+  },
+  {
+    "key": "native_racing_venue_hamlet_boone_speedway",
+    "group": "racing",
+    "icon": "hamlet_boone_speedway_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_named_region_f96b7000_2864697293",
+        "x": -3118.464565953284,
+        "y": -3378.4430194429115,
+        "z": 70
+      }
+    ]
+  }
+]

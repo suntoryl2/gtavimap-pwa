@@ -1,0 +1,887 @@
+[
+  {
+    "key": "native_cocaine_flamingos",
+    "group": "exploration",
+    "icon": "cocaine_flamingos_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "flamingo_001",
+        "screenshot": "media/gtavi/flamingo_001.webp",
+        "x": -3771.6513671875,
+        "y": 21.861980438232422,
+        "z": -0.875186026096344
+      },
+      {
+        "key": "flamingo_002",
+        "screenshot": "media/gtavi/flamingo_002.webp",
+        "x": 5.617403984069824,
+        "y": 66.76815795898438,
+        "z": 1.804955005645752
+      },
+      {
+        "key": "flamingo_003",
+        "screenshot": "media/gtavi/flamingo_003.webp",
+        "x": -729.4328002929688,
+        "y": -1168.6749267578125,
+        "z": 5.789459228515625
+      },
+      {
+        "key": "flamingo_004",
+        "screenshot": "media/gtavi/flamingo_004.webp",
+        "x": -1134.7711181640625,
+        "y": -1903.0234375,
+        "z": 2.992577075958252
+      },
+      {
+        "key": "flamingo_005",
+        "screenshot": "media/gtavi/flamingo_005.webp",
+        "x": -1383.6500244140625,
+        "y": -2321.714111328125,
+        "z": 4.136679172515869
+      },
+      {
+        "key": "flamingo_006",
+        "screenshot": "media/gtavi/flamingo_006.webp",
+        "x": -4231.232421875,
+        "y": 9406.90234375,
+        "z": 0.06812699884176254
+      },
+      {
+        "key": "flamingo_007",
+        "screenshot": "media/gtavi/flamingo_007.webp",
+        "x": -5432.5615234375,
+        "y": 8213.9521484375,
+        "z": 0.3892270028591156
+      },
+      {
+        "key": "flamingo_008",
+        "screenshot": "media/gtavi/flamingo_008.webp",
+        "x": -5356.70947265625,
+        "y": 8099.68798828125,
+        "z": 0.5341669917106628
+      },
+      {
+        "key": "flamingo_009",
+        "screenshot": "media/gtavi/flamingo_009.webp",
+        "x": -5292.85888671875,
+        "y": 8104.12255859375,
+        "z": 2.480484962463379
+      },
+      {
+        "key": "flamingo_010",
+        "screenshot": "media/gtavi/flamingo_010.webp",
+        "x": -5260.2802734375,
+        "y": 8109.5078125,
+        "z": 0.3304789960384369
+      },
+      {
+        "key": "flamingo_011",
+        "screenshot": "media/gtavi/flamingo_011.webp",
+        "x": -5444.00830078125,
+        "y": 8327.2783203125,
+        "z": 0.28999999165534973
+      },
+      {
+        "key": "flamingo_012",
+        "screenshot": "media/gtavi/flamingo_012.webp",
+        "x": -5336.9345703125,
+        "y": 8089.970703125,
+        "z": 1.037827968597412
+      },
+      {
+        "key": "flamingo_013",
+        "screenshot": "media/gtavi/flamingo_013.webp",
+        "x": -5318.57177734375,
+        "y": 8096.52880859375,
+        "z": 0.39026200771331787
+      },
+      {
+        "key": "flamingo_014",
+        "screenshot": "media/gtavi/flamingo_014.webp",
+        "x": -4701.96630859375,
+        "y": 8014.48193359375,
+        "z": 1.0969589948654175
+      },
+      {
+        "key": "flamingo_015",
+        "screenshot": "media/gtavi/flamingo_016.webp",
+        "x": -3055.38916015625,
+        "y": 8370.8779296875,
+        "z": 0.6000000238418579
+      },
+      {
+        "key": "flamingo_016",
+        "screenshot": "media/gtavi/flamingo_016.webp",
+        "x": -3052.334228515625,
+        "y": 8369.6640625,
+        "z": 0.9918479919433594
+      },
+      {
+        "key": "flamingo_017",
+        "screenshot": "media/gtavi/flamingo_017.webp",
+        "x": -5500.3505859375,
+        "y": 6976.0537109375,
+        "z": 3.9232161045074463
+      },
+      {
+        "key": "flamingo_018",
+        "screenshot": "media/gtavi/flamingo_018.webp",
+        "x": -3548.117431640625,
+        "y": 6565.5146484375,
+        "z": 238.1552276611328
+      },
+      {
+        "key": "flamingo_019",
+        "screenshot": "media/gtavi/flamingo_019.webp",
+        "x": -3812.6044921875,
+        "y": 7439.32958984375,
+        "z": 37.78217697143555
+      },
+      {
+        "key": "flamingo_020",
+        "screenshot": "media/gtavi/flamingo_020.webp",
+        "x": -3845.687744140625,
+        "y": 7463.4345703125,
+        "z": 38.059303283691406
+      },
+      {
+        "key": "flamingo_021",
+        "screenshot": "media/gtavi/flamingo_021.webp",
+        "x": -2569.783447265625,
+        "y": 8089.24462890625,
+        "z": 0.669867992401123
+      },
+      {
+        "key": "flamingo_022",
+        "screenshot": "media/gtavi/flamingo_022.webp",
+        "x": -4074.2158203125,
+        "y": 8538.9560546875,
+        "z": 0.675000011920929
+      },
+      {
+        "key": "flamingo_023",
+        "screenshot": "media/gtavi/flamingo_023.webp",
+        "x": -2847.4345703125,
+        "y": 717.7788696289062,
+        "z": 2.819171905517578
+      },
+      {
+        "key": "flamingo_024",
+        "screenshot": "media/gtavi/flamingo_024.webp",
+        "x": -2829.034423828125,
+        "y": 824.580810546875,
+        "z": 2.7118890285491943
+      },
+      {
+        "key": "flamingo_025",
+        "screenshot": "media/gtavi/flamingo_025.webp",
+        "x": -2888.7568359375,
+        "y": 726.28955078125,
+        "z": 3.8146159648895264
+      },
+      {
+        "key": "flamingo_026",
+        "screenshot": "media/gtavi/flamingo_026.webp",
+        "x": -2766.41650390625,
+        "y": 606.685791015625,
+        "z": 2.8442580699920654
+      },
+      {
+        "key": "flamingo_027",
+        "screenshot": "media/gtavi/flamingo_027.webp",
+        "x": -2130.369384765625,
+        "y": -5192.36962890625,
+        "z": 3.9875550270080566
+      },
+      {
+        "key": "flamingo_028",
+        "screenshot": "media/gtavi/flamingo_028.webp",
+        "x": -2181.852783203125,
+        "y": -5796.93115234375,
+        "z": 3.5643060207366943
+      },
+      {
+        "key": "flamingo_029",
+        "screenshot": "media/gtavi/flamingo_029.webp",
+        "x": -2757.340087890625,
+        "y": -6105.0791015625,
+        "z": 2.320297956466675
+      },
+      {
+        "key": "flamingo_030",
+        "screenshot": "media/gtavi/flamingo_030.webp",
+        "x": -2897.476806640625,
+        "y": -6539.2529296875,
+        "z": 1.7347520589828491
+      },
+      {
+        "key": "flamingo_031",
+        "screenshot": "media/gtavi/flamingo_031.webp",
+        "x": -3000.02783203125,
+        "y": -6317.224609375,
+        "z": 0.01620600000023842
+      },
+      {
+        "key": "flamingo_032",
+        "screenshot": "media/gtavi/flamingo_032.webp",
+        "x": -5800.8955078125,
+        "y": 4871.04345703125,
+        "z": 0.21069000661373138
+      },
+      {
+        "key": "flamingo_033",
+        "screenshot": "media/gtavi/flamingo_033.webp",
+        "x": -2049.480712890625,
+        "y": 5101.5576171875,
+        "z": 20.789939880371094
+      },
+      {
+        "key": "flamingo_034",
+        "screenshot": "media/gtavi/flamingo_034.webp",
+        "x": -2872.520751953125,
+        "y": 2938.987060546875,
+        "z": 1.5867500305175781
+      },
+      {
+        "key": "flamingo_035",
+        "screenshot": "media/gtavi/flamingo_035.webp",
+        "x": -8077.26806640625,
+        "y": 4282.83984375,
+        "z": 35.44445037841797
+      },
+      {
+        "key": "flamingo_036",
+        "screenshot": "media/gtavi/flamingo_036.webp",
+        "x": -1229.3338623046875,
+        "y": 1595.47021484375,
+        "z": 1.908663034439087
+      },
+      {
+        "key": "flamingo_037",
+        "screenshot": "media/gtavi/flamingo_037.webp",
+        "x": -2287.651123046875,
+        "y": 3354.820068359375,
+        "z": 18.040863037109375
+      },
+      {
+        "key": "flamingo_038",
+        "screenshot": "media/gtavi/flamingo_038.webp",
+        "x": -4834.67431640625,
+        "y": 217.3218994140625,
+        "z": 1.8941999673843384
+      },
+      {
+        "key": "flamingo_039",
+        "screenshot": "media/gtavi/native_flamingo_1ef6cf57.webp",
+        "x": -1939.218017578125,
+        "y": -3827.358642578125,
+        "z": -0.1585649996995926
+      },
+      {
+        "key": "flamingo_040",
+        "screenshot": "media/gtavi/flamingo_040.webp",
+        "x": -3528.280517578125,
+        "y": -3379.431640625,
+        "z": 0.20000000298023224
+      },
+      {
+        "key": "flamingo_041",
+        "screenshot": "media/gtavi/flamingo_041.webp",
+        "x": -3503.18359375,
+        "y": -3369.7314453125,
+        "z": 0.5105999708175659
+      },
+      {
+        "key": "flamingo_042",
+        "screenshot": "media/gtavi/flamingo_042.webp",
+        "x": -3861.323974609375,
+        "y": -4969.93408203125,
+        "z": 1.4906560182571411
+      },
+      {
+        "key": "flamingo_043",
+        "screenshot": "media/gtavi/flamingo_043.webp",
+        "x": -3992.4462890625,
+        "y": -3076.70849609375,
+        "z": 4.291164875030518
+      },
+      {
+        "key": "flamingo_044",
+        "screenshot": "media/gtavi/flamingo_044.webp",
+        "x": -2225.242431640625,
+        "y": -2417.287841796875,
+        "z": 3.306199073791504
+      },
+      {
+        "key": "flamingo_045",
+        "screenshot": "media/gtavi/flamingo_045.webp",
+        "x": -3854.936279296875,
+        "y": 1346.302490234375,
+        "z": 2.3783910274505615
+      },
+      {
+        "key": "flamingo_046",
+        "screenshot": "media/gtavi/flamingo_046.webp",
+        "x": -3902.761962890625,
+        "y": 1390.7120361328125,
+        "z": 1.3926010131835938
+      },
+      {
+        "key": "flamingo_047",
+        "screenshot": "media/gtavi/card_flamingos_harold_toye_pink.webp",
+        "x": 810.255615234375,
+        "y": 3509.538330078125,
+        "z": 6.691755771636963
+      },
+      {
+        "key": "flamingo_048",
+        "screenshot": "media/gtavi/flamingo_048.webp",
+        "x": 874.9136962890625,
+        "y": 3539.228515625,
+        "z": 5.6537628173828125
+      },
+      {
+        "key": "flamingo_049",
+        "screenshot": "media/gtavi/flamingo_049.webp",
+        "x": 1597.250244140625,
+        "y": 2024.501953125,
+        "z": 4.065838813781738
+      },
+      {
+        "key": "flamingo_050",
+        "screenshot": "media/gtavi/flamingo_050.webp",
+        "x": 4.910600185394287,
+        "y": 3423.315185546875,
+        "z": 2.7388319969177246
+      },
+      {
+        "key": "flamingo_051",
+        "screenshot": "media/gtavi/flamingo_051.webp",
+        "x": 111.52462005615234,
+        "y": 3814.541748046875,
+        "z": 2.744049072265625
+      },
+      {
+        "key": "flamingo_052",
+        "screenshot": "media/gtavi/flamingo_052.webp",
+        "x": 11.825665473937988,
+        "y": 3422.384033203125,
+        "z": 2.6867809295654297
+      },
+      {
+        "key": "flamingo_053",
+        "screenshot": "media/gtavi/flamingo_053.webp",
+        "x": 105.73905181884766,
+        "y": 3291.342529296875,
+        "z": 0.3580330014228821
+      },
+      {
+        "key": "flamingo_054",
+        "screenshot": "media/gtavi/flamingo_054.webp",
+        "x": -49.69990921020508,
+        "y": 5767.984375,
+        "z": 0.6012309789657593
+      },
+      {
+        "key": "flamingo_055",
+        "screenshot": "media/gtavi/flamingo_055.webp",
+        "x": -66.06556701660156,
+        "y": 5744.80517578125,
+        "z": 0.8809869885444641
+      },
+      {
+        "key": "flamingo_056",
+        "screenshot": "media/gtavi/flamingo_056.webp",
+        "x": 638.8168334960938,
+        "y": 6122.8173828125,
+        "z": 0.6410049796104431
+      },
+      {
+        "key": "flamingo_057",
+        "screenshot": "media/gtavi/flamingo_057.webp",
+        "x": 633.1544799804688,
+        "y": 6114.4560546875,
+        "z": 1.8615909814834595
+      },
+      {
+        "key": "flamingo_058",
+        "screenshot": "media/gtavi/flamingo_058.webp",
+        "x": -272.6230773925781,
+        "y": 2158.34765625,
+        "z": 14.702227592468262
+      },
+      {
+        "key": "flamingo_059",
+        "screenshot": "media/gtavi/flamingo_059.webp",
+        "x": -560.6708374023438,
+        "y": 1033.5179443359375,
+        "z": 2.564342975616455
+      },
+      {
+        "key": "flamingo_060",
+        "screenshot": "media/gtavi/flamingo_060.webp",
+        "x": -720.4932250976562,
+        "y": 954.9387817382812,
+        "z": 2.3588650226593018
+      },
+      {
+        "key": "flamingo_061",
+        "screenshot": "media/gtavi/flamingo_061.webp",
+        "x": -402.5352783203125,
+        "y": 803.878173828125,
+        "z": 22.504636764526367
+      },
+      {
+        "key": "flamingo_062",
+        "screenshot": "media/gtavi/flamingo_062.webp",
+        "x": 1666.8280029296875,
+        "y": 661.5613403320312,
+        "z": 7.6136698722839355
+      },
+      {
+        "key": "flamingo_063",
+        "screenshot": "media/gtavi/flamingo_063.webp",
+        "x": 1679.8587646484375,
+        "y": 108.18414306640625,
+        "z": 2.1439759731292725
+      },
+      {
+        "key": "flamingo_064",
+        "screenshot": "media/gtavi/flamingo_064.webp",
+        "x": 1558.7545166015625,
+        "y": 1120.7850341796875,
+        "z": 4.017427921295166
+      },
+      {
+        "key": "flamingo_065",
+        "screenshot": "media/gtavi/flamingo_065.webp",
+        "x": -699.11328125,
+        "y": 1837.1787109375,
+        "z": 3.8577001094818115
+      },
+      {
+        "key": "flamingo_066",
+        "screenshot": "media/gtavi/flamingo_066.webp",
+        "x": -878.4991455078125,
+        "y": 1474.0103759765625,
+        "z": 2.7609200477600098
+      },
+      {
+        "key": "flamingo_067",
+        "screenshot": "media/gtavi/flamingo_067.webp",
+        "x": -913.202880859375,
+        "y": 1242.3270263671875,
+        "z": 3.1386919021606445
+      },
+      {
+        "key": "flamingo_068",
+        "screenshot": "media/gtavi/flamingo_068.webp",
+        "x": -1729.6429443359375,
+        "y": 905.213623046875,
+        "z": 0.949999988079071
+      },
+      {
+        "key": "flamingo_069",
+        "screenshot": "media/gtavi/flamingo_069.webp",
+        "x": -1184.51220703125,
+        "y": 696.7918701171875,
+        "z": 2.9039299488067627
+      },
+      {
+        "key": "flamingo_070",
+        "screenshot": "media/gtavi/flamingo_070.webp",
+        "x": -1276.8116455078125,
+        "y": -23.446115493774414,
+        "z": 2.090219020843506
+      },
+      {
+        "key": "flamingo_071",
+        "screenshot": "media/gtavi/flamingo_071.webp",
+        "x": -1151.4661865234375,
+        "y": -591.5090942382812,
+        "z": 2.33154296875
+      },
+      {
+        "key": "flamingo_072",
+        "screenshot": "media/gtavi/flamingo_072.webp",
+        "x": -1356.5391845703125,
+        "y": -798.7782592773438,
+        "z": 2.469696044921875
+      },
+      {
+        "key": "flamingo_073",
+        "screenshot": "media/gtavi/flamingo_073.webp",
+        "x": -1717.0380859375,
+        "y": -1918.423828125,
+        "z": 4.0125861167907715
+      },
+      {
+        "key": "flamingo_074",
+        "screenshot": "media/gtavi/flamingo_074.webp",
+        "x": -1953.6295166015625,
+        "y": -1960.4755859375,
+        "z": 3.9979989528656006
+      },
+      {
+        "key": "flamingo_075",
+        "screenshot": "media/gtavi/flamingo_075.webp",
+        "x": -1864.6920166015625,
+        "y": -2173.087158203125,
+        "z": 5.0975341796875
+      },
+      {
+        "key": "flamingo_076",
+        "screenshot": "media/gtavi/flamingo_076.webp",
+        "x": -6159.28369140625,
+        "y": -6977.54296875,
+        "z": 3.0916900634765625
+      },
+      {
+        "key": "flamingo_077",
+        "screenshot": "media/gtavi/flamingo_077.webp",
+        "x": -6173.40283203125,
+        "y": -6991.154296875,
+        "z": -0.013036999851465225
+      },
+      {
+        "key": "flamingo_078",
+        "screenshot": "media/gtavi/flamingo_078.webp",
+        "x": -8046.79345703125,
+        "y": -6789.98095703125,
+        "z": 2.7620790004730225
+      },
+      {
+        "key": "flamingo_079",
+        "screenshot": "media/gtavi/flamingo_079.webp",
+        "x": -7977.08984375,
+        "y": -502.47808837890625,
+        "z": 30.13420295715332
+      },
+      {
+        "key": "flamingo_080",
+        "screenshot": "media/gtavi/flamingo_080.webp",
+        "x": -8671.771484375,
+        "y": -370.2286071777344,
+        "z": 0.8799999952316284
+      },
+      {
+        "key": "flamingo_081",
+        "screenshot": "media/gtavi/flamingo_081.webp",
+        "x": -8644.7353515625,
+        "y": -344.1884460449219,
+        "z": 0.8999999761581421
+      },
+      {
+        "key": "flamingo_082",
+        "screenshot": "media/gtavi/flamingo_082.webp",
+        "x": -8004.455078125,
+        "y": -512.99853515625,
+        "z": 1.8347729444503784
+      },
+      {
+        "key": "flamingo_083",
+        "screenshot": "media/gtavi/flamingo_083.webp",
+        "x": -7882.3642578125,
+        "y": -496.4877624511719,
+        "z": 1.6529940366744995
+      },
+      {
+        "key": "flamingo_084",
+        "screenshot": "media/gtavi/flamingo_084.webp",
+        "x": -8749.6708984375,
+        "y": 488.4757995605469,
+        "z": 0.30972400307655334
+      },
+      {
+        "key": "flamingo_085",
+        "screenshot": "media/gtavi/flamingo_085.webp",
+        "x": -8756.9150390625,
+        "y": 498.68450927734375,
+        "z": 0.3451850116252899
+      },
+      {
+        "key": "flamingo_086",
+        "screenshot": "media/gtavi/flamingo_086.webp",
+        "x": -8357.8271484375,
+        "y": -327.09820556640625,
+        "z": 0.11807499825954437
+      },
+      {
+        "key": "flamingo_087",
+        "screenshot": "media/gtavi/flamingo_087.webp",
+        "x": -8643.638671875,
+        "y": -331.99261474609375,
+        "z": 0.8897340297698975
+      },
+      {
+        "key": "flamingo_088",
+        "screenshot": "media/gtavi/flamingo_088.webp",
+        "x": -7977.89013671875,
+        "y": -518.8041381835938,
+        "z": 1.8228460550308228
+      },
+      {
+        "key": "flamingo_089",
+        "screenshot": "media/gtavi/flamingo_089.webp",
+        "x": -1637.58984375,
+        "y": -4849.4521484375,
+        "z": 0.2162259966135025
+      },
+      {
+        "key": "flamingo_090",
+        "screenshot": "media/gtavi/flamingo_090.webp",
+        "x": -5925.65087890625,
+        "y": -6177.5517578125,
+        "z": 0.7758319973945618
+      },
+      {
+        "key": "flamingo_091",
+        "screenshot": "media/gtavi/flamingo_091.webp",
+        "x": -4137.56982421875,
+        "y": -7423.4208984375,
+        "z": 1.0475200414657593
+      },
+      {
+        "key": "flamingo_092",
+        "screenshot": "media/gtavi/flamingo_092.webp",
+        "x": -6451.1708984375,
+        "y": 2828.02197265625,
+        "z": 6.303524971008301
+      },
+      {
+        "key": "flamingo_093",
+        "screenshot": "media/gtavi/flamingo_093.webp",
+        "x": -6473.85009765625,
+        "y": 3356.718994140625,
+        "z": 3.469794988632202
+      },
+      {
+        "key": "flamingo_094",
+        "screenshot": "media/gtavi/flamingo_094.webp",
+        "x": -6511.96240234375,
+        "y": 3717.3466796875,
+        "z": 7.299013137817383
+      },
+      {
+        "key": "flamingo_095",
+        "screenshot": "media/gtavi/flamingo_095.webp",
+        "x": -6455.32373046875,
+        "y": 4174.4853515625,
+        "z": 10.636930465698242
+      },
+      {
+        "key": "flamingo_096",
+        "screenshot": "media/gtavi/flamingo_096.webp",
+        "x": -6413.94580078125,
+        "y": 4039.05078125,
+        "z": 15.156859397888184
+      },
+      {
+        "key": "flamingo_097",
+        "screenshot": "media/gtavi/flamingo_097.webp",
+        "x": -6310.94189453125,
+        "y": 4432.18359375,
+        "z": 14.271733283996582
+      },
+      {
+        "key": "flamingo_098",
+        "screenshot": "media/gtavi/flamingo_098.webp",
+        "x": -6760.99267578125,
+        "y": 3936.30859375,
+        "z": 2.1885199546813965
+      },
+      {
+        "key": "flamingo_099",
+        "screenshot": "media/gtavi/native_flamingo_2d990c6f.webp",
+        "x": -6951.61328125,
+        "y": 3722.1298828125,
+        "z": 2.469943046569824
+      },
+      {
+        "key": "flamingo_100",
+        "screenshot": "media/gtavi/flamingo_100.webp",
+        "x": -6285.904296875,
+        "y": 3626.46728515625,
+        "z": 8.059796333312988
+      },
+      {
+        "key": "flamingo_101",
+        "screenshot": "media/gtavi/flamingo_101.webp",
+        "x": -2735.639892578125,
+        "y": -3063.15625,
+        "z": 8.831559181213379
+      },
+      {
+        "key": "flamingo_102",
+        "screenshot": "media/gtavi/flamingo_102.webp",
+        "x": -2697.890380859375,
+        "y": -3280.041259765625,
+        "z": 4.508473873138428
+      },
+      {
+        "key": "flamingo_103",
+        "screenshot": "media/gtavi/flamingo_103.webp",
+        "x": -2702.123779296875,
+        "y": -3559.955322265625,
+        "z": 6.546966075897217
+      },
+      {
+        "key": "flamingo_104",
+        "screenshot": "media/gtavi/flamingo_104.webp",
+        "x": -3410.964111328125,
+        "y": 4149.43896484375,
+        "z": 30.895252227783203
+      },
+      {
+        "key": "flamingo_105",
+        "screenshot": "media/gtavi/flamingo_105.webp",
+        "x": -3306.534423828125,
+        "y": 4015.40185546875,
+        "z": 28.44428253173828
+      },
+      {
+        "key": "flamingo_106",
+        "screenshot": "media/gtavi/flamingo_106.webp",
+        "x": -2666.535400390625,
+        "y": 4274.06298828125,
+        "z": 22.13564109802246
+      },
+      {
+        "key": "flamingo_107",
+        "screenshot": "media/gtavi/flamingo_107.webp",
+        "x": -2322.0830078125,
+        "y": 3813.2373046875,
+        "z": 24.404802322387695
+      },
+      {
+        "key": "flamingo_108",
+        "screenshot": "media/gtavi/flamingo_108.webp",
+        "x": -7200.2841796875,
+        "y": 618.8564453125,
+        "z": 3.0122690200805664
+      },
+      {
+        "key": "flamingo_109",
+        "screenshot": "media/gtavi/native_flamingo_912d658e.webp",
+        "x": -7055.5087890625,
+        "y": 134.4805450439453,
+        "z": 6.135980129241943
+      },
+      {
+        "key": "flamingo_110",
+        "screenshot": "media/gtavi/flamingo_110.webp",
+        "x": -7115.5390625,
+        "y": 583.2491455078125,
+        "z": 0.6000000238418579
+      },
+      {
+        "key": "flamingo_111",
+        "screenshot": "media/gtavi/flamingo_111.webp",
+        "x": -6996.4033203125,
+        "y": 598.707763671875,
+        "z": 1.2863240242004395
+      },
+      {
+        "key": "flamingo_112",
+        "screenshot": "media/gtavi/flamingo_112.webp",
+        "x": -7130.9755859375,
+        "y": 441.7869567871094,
+        "z": 4.308639049530029
+      },
+      {
+        "key": "flamingo_113",
+        "screenshot": "media/gtavi/native_flamingo_8d7c7ec7.webp",
+        "x": -6654.1240234375,
+        "y": 48.66218948364258,
+        "z": 8.226194381713867
+      },
+      {
+        "key": "flamingo_114",
+        "screenshot": "media/gtavi/flamingo_114.webp",
+        "x": -1305.6666259765625,
+        "y": 2987.033203125,
+        "z": 13.800654411315918
+      },
+      {
+        "key": "flamingo_115",
+        "screenshot": "media/gtavi/flamingo_115.webp",
+        "x": -1415.77685546875,
+        "y": 2707.5263671875,
+        "z": 10.259754180908203
+      },
+      {
+        "key": "flamingo_116",
+        "screenshot": "media/gtavi/flamingo_116.webp",
+        "x": -4755.73876953125,
+        "y": -2409.3349609375,
+        "z": -0.131632000207901
+      },
+      {
+        "key": "flamingo_117",
+        "screenshot": "media/gtavi/flamingo_117.webp",
+        "x": -5089.81494140625,
+        "y": -3028.448486328125,
+        "z": 2.0963120460510254
+      },
+      {
+        "key": "flamingo_118",
+        "screenshot": "media/gtavi/flamingo_118.webp",
+        "x": -5169.14111328125,
+        "y": -3479.4296875,
+        "z": 3.4328160285949707
+      },
+      {
+        "key": "flamingo_119",
+        "screenshot": "media/gtavi/flamingo_119.webp",
+        "x": -4771.25439453125,
+        "y": -3418.131591796875,
+        "z": -2.178725004196167
+      },
+      {
+        "key": "flamingo_120",
+        "screenshot": "media/gtavi/flamingo_120.webp",
+        "x": -4936.31884765625,
+        "y": -2977.282470703125,
+        "z": 2.301898956298828
+      },
+      {
+        "key": "flamingo_121",
+        "screenshot": "media/gtavi/flamingo_121.webp",
+        "x": -4774.88232421875,
+        "y": -2984.56689453125,
+        "z": 4.851057052612305
+      },
+      {
+        "key": "flamingo_122",
+        "screenshot": "media/gtavi/flamingo_122.webp",
+        "x": 665.919677734375,
+        "y": 1051.7724609375,
+        "z": 0.644527018070221
+      },
+      {
+        "key": "flamingo_123",
+        "screenshot": "media/gtavi/flamingo_123.webp",
+        "x": 809.9609375,
+        "y": -1498.7330322265625,
+        "z": 0.2647329866886139
+      },
+      {
+        "key": "flamingo_124",
+        "screenshot": "media/gtavi/flamingo_124.webp",
+        "x": 16.97071075439453,
+        "y": -1648.2515869140625,
+        "z": 3.2216060161590576
+      },
+      {
+        "key": "flamingo_125",
+        "screenshot": "media/gtavi/flamingo_125.webp",
+        "x": 14.057498931884766,
+        "y": -1648.7259521484375,
+        "z": 3.242703914642334
+      }
+    ]
+  }
+]

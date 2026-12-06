@@ -1,0 +1,3571 @@
+[
+  {
+    "key": "native_cards_jack_of_hearts",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 36,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_jack_of_hearts_lexi_campbell_gold",
+        "screenshot": "media/gtavi/native_card_514c6370.webp",
+        "x": -6533.7744140625,
+        "y": 3974.046142578125,
+        "z": 9.213489532470703
+      },
+      {
+        "key": "card_jack_of_hearts_vanessa_gold",
+        "screenshot": "media/gtavi/card_jack_of_hearts_vanessa_gold.webp",
+        "x": -398.8111572265625,
+        "y": 1273.0478515625,
+        "z": 2.9114279747009277
+      },
+      {
+        "key": "card_jack_of_hearts_kadisha_pink",
+        "screenshot": "media/gtavi/card_jack_of_hearts_kadisha_pink.webp",
+        "x": -1495.7294399365594,
+        "y": -638.7465108404162,
+        "z": 3.360176049984898
+      },
+      {
+        "key": "card_jack_of_hearts_brianna_blue_deep_red",
+        "x": -4110.79541015625,
+        "y": -3774.4296875,
+        "z": 1.1525510549545288
+      },
+      {
+        "key": "card_jack_of_hearts_kadisha_deep_red",
+        "screenshot": "media/gtavi/native_card_106d0e1a.webp",
+        "x": -4097.64208984375,
+        "y": -1679.3494873046875,
+        "z": 9.685127258300781
+      },
+      {
+        "key": "card_jack_of_hearts_lexi_campbell_bronze",
+        "screenshot": "media/gtavi/card_jack_of_hearts_lexi_campbell_bronze.webp",
+        "x": -2159.15625,
+        "y": 6138.49072265625,
+        "z": 80.5656509399414
+      },
+      {
+        "key": "card_jack_of_hearts_malena_deep_red",
+        "screenshot": "media/gtavi/native_card_79c3abc4.webp",
+        "x": -1585.1680619792564,
+        "y": 2950.273980861594,
+        "z": 16.150033180136234
+      },
+      {
+        "key": "card_jack_of_hearts_jada_watts_bronze",
+        "x": -6918.870673108329,
+        "y": 3772.7704536094907,
+        "z": 3.636522569839144
+      },
+      {
+        "key": "card_jack_of_hearts_jada_watts_silver",
+        "screenshot": "media/gtavi/native_card_6b6f10f7.webp",
+        "x": -5548.33154296875,
+        "y": -3063.145751953125,
+        "z": 1.1846280097961426
+      },
+      {
+        "key": "card_jack_of_hearts_zaria_ri_ri_luckett_silver",
+        "screenshot": "media/gtavi/native_card_6a66b4b9.webp",
+        "x": -6575.536274868178,
+        "y": 3497.5669027524423,
+        "z": 4.97892599133445
+      },
+      {
+        "key": "card_jack_of_hearts_vanessa_bronze",
+        "screenshot": "media/gtavi/card_jack_of_hearts_vanessa_bronze.webp",
+        "x": -2311.0919828481738,
+        "y": 5983.862069194802,
+        "z": 73.49303422260284
+      },
+      {
+        "key": "card_jack_of_hearts_zaria_ri_ri_luckett_bronze",
+        "screenshot": "media/gtavi/card_jack_of_hearts_zaria_ri_ri_luckett_bronze.webp",
+        "x": -2012.1335551309035,
+        "y": 804.8958741902173,
+        "z": 18.46660703420639
+      },
+      {
+        "key": "card_jack_of_hearts_jada_watts_gold",
+        "screenshot": "media/gtavi/native_card_16d5af68.webp",
+        "x": -5253.251887947923,
+        "y": 3082.9608841020445,
+        "z": 156.27506828308105
+      },
+      {
+        "key": "card_jack_of_hearts_malena_pink",
+        "screenshot": "media/gtavi/card_jack_of_hearts_malena_pink.webp",
+        "x": -3056.978015422821,
+        "y": 7102.295887231827,
+        "z": 179.45504808425903
+      },
+      {
+        "key": "card_jack_of_hearts_monali_a_silver",
+        "screenshot": "media/gtavi/card_jack_of_hearts_monali_a_silver.webp",
+        "x": -5239.835442066193,
+        "y": 8139.731449604034,
+        "z": 41.798089027404785
+      },
+      {
+        "key": "card_jack_of_hearts_christel_deep_red",
+        "screenshot": "media/gtavi/card_jack_of_hearts_christel_deep_red.webp",
+        "x": -841.2683999636145,
+        "y": 1403.0372702599718,
+        "z": 25.89164447784424
+      },
+      {
+        "key": "card_jack_of_hearts_vanessa_silver",
+        "screenshot": "media/gtavi/card_jack_of_hearts_vanessa_silver.webp",
+        "x": -1364.554440498352,
+        "y": -1166.2149639129639,
+        "z": 55.34794616699219
+      },
+      {
+        "key": "card_jack_of_hearts_pricilla_pace_gold",
+        "screenshot": "media/gtavi/native_card_3b6d2154.webp",
+        "x": -6390.6142578125,
+        "y": 504.10284423828125,
+        "z": 22.191009521484375
+      },
+      {
+        "key": "card_jack_of_hearts_jemila_purple",
+        "screenshot": "media/gtavi/card_jack_of_hearts_jemila_purple.webp",
+        "x": 1846.1400439453125,
+        "y": 987.4810498046875,
+        "z": 10.732199668884277
+      },
+      {
+        "key": "card_jack_of_hearts_brianna_blue_purple",
+        "screenshot": "media/gtavi/native_card_b95194d0.webp",
+        "x": -6543.463039354693,
+        "y": -190.68098269968212,
+        "z": 10.008884906768799
+      },
+      {
+        "key": "card_jack_of_hearts_christel_pink",
+        "screenshot": "media/gtavi/card_jack_of_hearts_christel_pink.webp",
+        "x": -1969.580867325264,
+        "y": 179.25732035509128,
+        "z": 2.4972179003907513
+      },
+      {
+        "key": "card_jack_of_hearts_kelly_pink",
+        "screenshot": "media/gtavi/native_card_331a3317.webp",
+        "x": -1421.9632230477073,
+        "y": 2524.808920563135,
+        "z": 13.73922095465241
+      },
+      {
+        "key": "card_jack_of_hearts_lexi_campbell_silver",
+        "screenshot": "media/gtavi/native_card_3df219a7.webp",
+        "x": -3338.016529664907,
+        "y": 863.1039082666073,
+        "z": 5.9125978527226835
+      },
+      {
+        "key": "card_jack_of_hearts_kelly_deep_red",
+        "screenshot": "media/gtavi/native_card_4ee46f64.webp",
+        "x": -6430.290885731379,
+        "y": 4383.969039981021,
+        "z": 9.881277084350586
+      },
+      {
+        "key": "card_jack_of_hearts_monali_a_bronze",
+        "screenshot": "media/gtavi/native_card_2ea8be21.webp",
+        "x": -5373.90019144455,
+        "y": 256.79687982130037,
+        "z": 4.481357078999281
+      },
+      {
+        "key": "card_jack_of_hearts_malena_purple",
+        "screenshot": "media/gtavi/native_card_e49629b7.webp",
+        "x": -3170.151349544525,
+        "y": 1806.3305705785751,
+        "z": 9.328467845916748
+      },
+      {
+        "key": "card_jack_of_hearts_kelly_purple",
+        "screenshot": "media/gtavi/card_jack_of_hearts_kelly_purple.webp",
+        "x": -1171.4350016051724,
+        "y": -960.2060266376238,
+        "z": 7.8842406811086985
+      },
+      {
+        "key": "card_jack_of_hearts_brianna_blue_pink",
+        "screenshot": "media/gtavi/card_jack_of_hearts_brianna_blue_pink.webp",
+        "x": -3558.163091659546,
+        "y": 8148.70996761322,
+        "z": 83.28683710098267
+      },
+      {
+        "key": "card_jack_of_hearts_monali_a_gold",
+        "screenshot": "media/gtavi/native_card_55600f1e.webp",
+        "x": -3606.395751953125,
+        "y": -7918.80712890625,
+        "z": 1.2846239805221558
+      },
+      {
+        "key": "card_jack_of_hearts_pricilla_pace_bronze",
+        "screenshot": "media/gtavi/card_jack_of_hearts_pricilla_pace_bronze.webp",
+        "x": -2803.7749901046755,
+        "y": 7471.78444078064,
+        "z": 71.71064787292481
+      },
+      {
+        "key": "card_jack_of_hearts_christel_purple",
+        "screenshot": "media/gtavi/card_jack_of_hearts_christel_purple.webp",
+        "x": 1627.179370880127,
+        "y": 322.8460350036621,
+        "z": 29.041397094726562
+      },
+      {
+        "key": "card_jack_of_hearts_jemila_pink",
+        "screenshot": "media/gtavi/card_jack_of_hearts_jemila_pink.webp",
+        "x": -1421.9954376220703,
+        "y": -2033.649736404419,
+        "z": 13.38730239868164
+      },
+      {
+        "key": "card_jack_of_hearts_kadisha_purple",
+        "screenshot": "media/gtavi/native_card_c1b9a927.webp",
+        "x": -5652.875433339631,
+        "y": 3309.013748562078,
+        "z": 71.77167975902557
+      },
+      {
+        "key": "card_jack_of_hearts_jemila_deep_red",
+        "screenshot": "media/gtavi/card_jack_of_hearts_jemila_deep_red.webp",
+        "x": -1275.44,
+        "y": 1047.18,
+        "z": 8.081848344756835
+      },
+      {
+        "key": "card_jack_of_hearts_zaria_ri_ri_luckett_gold",
+        "screenshot": "media/gtavi/card_jack_of_hearts_zaria_ri_ri_luckett_gold.webp",
+        "x": 234.44726943969727,
+        "y": 5653.955812454224,
+        "z": 0.30936765670776367
+      },
+      {
+        "key": "card_jack_of_hearts_pricilla_pace_silver",
+        "screenshot": "media/gtavi/native_card_1510a096.webp",
+        "x": -5902.510604426321,
+        "y": -6154.001094155556,
+        "z": 1.3556796941467009
+      }
+    ]
+  },
+  {
+    "key": "native_cards_corkers",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 24,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_corkers_anthony_herndon_gold",
+        "screenshot": "media/gtavi/card_corkers_anthony_herndon_gold.webp",
+        "x": -949.8739013671875,
+        "y": -940.718994140625,
+        "z": 2.856092929840088
+      },
+      {
+        "key": "card_corkers_anthony_herndon_bronze",
+        "screenshot": "media/gtavi/native_card_fa9daf56.webp",
+        "x": -5106.02880859375,
+        "y": 4250.08056640625,
+        "z": 14.422025680541992
+      },
+      {
+        "key": "card_corkers_franklin_turner_gold",
+        "screenshot": "media/gtavi/card_corkers_franklin_turner_gold.webp",
+        "x": -7353.82254584653,
+        "y": 298.10035095974234,
+        "z": 6.22868520533666
+      },
+      {
+        "key": "card_corkers_terrence_jackson_navy_blue",
+        "screenshot": "media/gtavi/native_card_3dacd128.webp",
+        "x": -4361.5869140625,
+        "y": -1898.5955810546875,
+        "z": 19.899276733398438
+      },
+      {
+        "key": "card_corkers_samuel_buono_navy_blue",
+        "screenshot": "media/gtavi/native_card_77e5e66a.webp",
+        "x": -4434.080078125,
+        "y": -3293.96533203125,
+        "z": 6.3010640144348145
+      },
+      {
+        "key": "card_corkers_jonah_clemmons_silver",
+        "screenshot": "media/gtavi/native_card_7fb140e2.webp",
+        "x": -4632.424306517453,
+        "y": -3180.2672645199636,
+        "z": 6.55787992477417
+      },
+      {
+        "key": "card_corkers_terrence_jackson_deep_red",
+        "screenshot": "media/gtavi/native_card_176224ac.webp",
+        "x": -581.1453247070312,
+        "y": 2641.073486328125,
+        "z": 8.410747528076172
+      },
+      {
+        "key": "card_corkers_samuel_buono_silver",
+        "screenshot": "media/gtavi/native_card_75e96e06.webp",
+        "x": -4004.811279296875,
+        "y": -2416.3251953125,
+        "z": 89.7450180053711
+      },
+      {
+        "key": "card_corkers_xavier_gomez_standard",
+        "screenshot": "media/gtavi/native_card_af4edfa8.webp",
+        "x": -3006.3172802233566,
+        "y": -3244.9609732232357,
+        "z": 9.362373352050781
+      },
+      {
+        "key": "card_corkers_franklin_turner_bronze",
+        "screenshot": "media/gtavi/native_card_2fdd616b.webp",
+        "x": -1670.3335947314354,
+        "y": 2876.2400550595758,
+        "z": 15.61545842885971
+      },
+      {
+        "key": "card_corkers_si_woo_choo_standard",
+        "screenshot": "media/gtavi/card_corkers_si_woo_choo_standard.webp",
+        "x": 1700.8585205078125,
+        "y": 2575.664306640625,
+        "z": 2.6750199794769287
+      },
+      {
+        "key": "card_corkers_carlos_larios_gold",
+        "screenshot": "media/gtavi/card_corkers_carlos_larios_gold.webp",
+        "x": -1024.097412109375,
+        "y": 794.703125,
+        "z": 14.688881874084473
+      },
+      {
+        "key": "card_corkers_carlos_larios_silver",
+        "screenshot": "media/gtavi/card_corkers_carlos_larios_silver.webp",
+        "x": -2154.713223766368,
+        "y": 442.15950967125775,
+        "z": 3.6901960372924805
+      },
+      {
+        "key": "card_corkers_terrence_jackson_silver",
+        "screenshot": "media/gtavi/card_corkers_terrence_jackson_silver.webp",
+        "x": -1185.4488014167252,
+        "y": 7023.453124574318,
+        "z": 27.713229706687144
+      },
+      {
+        "key": "card_corkers_victor_maravilla_standard",
+        "x": -3362.5233726501465,
+        "y": 4129.505311965942,
+        "z": 29.781488478183746
+      },
+      {
+        "key": "card_corkers_franklin_turner_silver",
+        "screenshot": "media/gtavi/card_corkers_franklin_turner_silver.webp",
+        "x": 253.44872748939991,
+        "y": 3913.608322046888,
+        "z": 3.2030680775642395
+      },
+      {
+        "key": "card_corkers_anthony_herndon_silver",
+        "screenshot": "media/gtavi/card_corkers_anthony_herndon_silver.webp",
+        "x": -2342.9059788804775,
+        "y": -796.6768186616255,
+        "z": 10.190255251213483
+      },
+      {
+        "key": "card_corkers_jesus_de_fuente_standard",
+        "screenshot": "media/gtavi/native_card_2feda9f6.webp",
+        "x": -2527.429443359375,
+        "y": -3295.19580078125,
+        "z": 14.29672622680664
+      },
+      {
+        "key": "card_corkers_jonah_clemmons_navy_blue",
+        "screenshot": "media/gtavi/native_card_59c57d17.webp",
+        "x": -1929.483154296875,
+        "y": -2414.853759765625,
+        "z": 9.190267562866211
+      },
+      {
+        "key": "card_corkers_miguel_ayala_standard",
+        "screenshot": "media/gtavi/card_corkers_miguel_ayala_standard.webp",
+        "x": -2807.554764762878,
+        "y": 8016.681074401856,
+        "z": 5.794413166999817
+      },
+      {
+        "key": "card_corkers_samuel_buono_deep_red",
+        "screenshot": "media/gtavi/card_corkers_samuel_buono_deep_red.webp",
+        "x": -837.42431640625,
+        "y": -806.49560546875,
+        "z": 22.330379486083984
+      },
+      {
+        "key": "card_corkers_aoi_watanabe_standard",
+        "screenshot": "media/gtavi/card_corkers_aoi_watanabe_standard.webp",
+        "x": -1318.4547705714876,
+        "y": -1610.024472869002,
+        "z": 26.793577194213867
+      },
+      {
+        "key": "card_corkers_carlos_larios_bronze",
+        "screenshot": "media/gtavi/card_corkers_carlos_larios_bronze.webp",
+        "x": 1437.1218017578126,
+        "y": 1007.122978515625,
+        "z": 4.300126037597656
+      },
+      {
+        "key": "card_corkers_jonah_clemmons_deep_red",
+        "screenshot": "media/gtavi/card_corkers_jonah_clemmons_deep_red.webp",
+        "x": -1359.8592529296875,
+        "y": -996.3961791992188,
+        "z": 4.001267910003662
+      }
+    ]
+  },
+  {
+    "key": "native_cards_panic",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 24,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_panic_quinton_allen_bronze",
+        "screenshot": "media/gtavi/card_panic_quinton_allen_bronze.webp",
+        "x": -2202.30517578125,
+        "y": 7970.28564453125,
+        "z": 4.314062118530273
+      },
+      {
+        "key": "card_panic_quinton_allen_gold",
+        "screenshot": "media/gtavi/native_card_2643e352.webp",
+        "x": -4084.390380859375,
+        "y": 2038.57421875,
+        "z": 11.137758255004883
+      },
+      {
+        "key": "card_panic_quinton_allen_silver",
+        "screenshot": "media/gtavi/native_card_2e054e23.webp",
+        "x": -2807.823486328125,
+        "y": 4507.3115234375,
+        "z": 23.696697235107422,
+        "mapAnchor": {
+          "x": -2807.823486328125,
+          "y": 4508.3115234375,
+          "z": 23.696697235107422
+        }
+      },
+      {
+        "key": "card_panic_lloyd_robinson_standard",
+        "screenshot": "media/gtavi/native_card_5db33c04.webp",
+        "x": -532.9947159633476,
+        "y": -698.2368904153938,
+        "z": 13.932991027832031
+      },
+      {
+        "key": "card_panic_carl_camp_standard",
+        "screenshot": "media/gtavi/native_card_571f0c03.webp",
+        "x": -2957.390869140625,
+        "y": 4368.97119140625,
+        "z": 22.77079963684082
+      },
+      {
+        "key": "card_panic_damarion_carter_yellow",
+        "screenshot": "media/gtavi/card_panic_damarion_carter_yellow.webp",
+        "x": 154.2775645517396,
+        "y": 4058.463877803349,
+        "z": 18.071128845214844
+      },
+      {
+        "key": "card_panic_jakob_markic_yellow",
+        "screenshot": "media/gtavi/card_panic_jakob_markic_yellow.webp",
+        "x": -1185.3332803644691,
+        "y": 7132.305542480484,
+        "z": 30.78759645470536
+      },
+      {
+        "key": "card_panic_santiago_lopez_standard",
+        "screenshot": "media/gtavi/native_card_ff358ccb.webp",
+        "x": -2392.0578175777696,
+        "y": -5576.969388488622,
+        "z": 3.7404959201812744
+      },
+      {
+        "key": "card_panic_chibuike_bello_bronze",
+        "screenshot": "media/gtavi/native_card_b5484e80.webp",
+        "x": -3103.3179979216848,
+        "y": 3901.3744864183377,
+        "z": 23.214473724365234
+      },
+      {
+        "key": "card_panic_damarion_carter_purple",
+        "screenshot": "media/gtavi/card_panic_damarion_carter_purple.webp",
+        "x": 1477.6,
+        "y": 643.15,
+        "z": 9.032512187957764
+      },
+      {
+        "key": "card_panic_terrance_ericks_gold",
+        "screenshot": "media/gtavi/native_card_82e1fe79.webp",
+        "x": -1357.848445892334,
+        "y": -504.2512607574463,
+        "z": 45.38870322704315
+      },
+      {
+        "key": "card_panic_marquise_bernard_standard",
+        "x": -2011.880126953125,
+        "y": -5704.61328125,
+        "z": 1.2394020557403564
+      },
+      {
+        "key": "card_panic_oluwa_mohammed_standard",
+        "screenshot": "media/gtavi/card_panic_oluwa_mohammed_standard.webp",
+        "x": -1207.251050233841,
+        "y": 801.0138635635376,
+        "z": 4.757638023925779
+      },
+      {
+        "key": "card_panic_chibuike_bello_gold",
+        "screenshot": "media/gtavi/card_panic_chibuike_bello_gold.webp",
+        "x": 184.18504201460775,
+        "y": 4865.117167032599,
+        "z": 4.642479625109031
+      },
+      {
+        "key": "card_panic_nikkander_orlov_purple",
+        "screenshot": "media/gtavi/card_panic_nikkander_orlov_purple.webp",
+        "x": -21.027988397817257,
+        "y": 3626.4695788131626,
+        "z": 3.6425710320472717
+      },
+      {
+        "key": "card_panic_terrance_ericks_bronze",
+        "screenshot": "media/gtavi/card_panic_terrance_ericks_bronze.webp",
+        "x": -987.6297194957733,
+        "y": 1352.7711486816406,
+        "z": 3.6380279064178467
+      },
+      {
+        "key": "card_panic_terrance_ericks_silver",
+        "screenshot": "media/gtavi/card_panic_terrance_ericks_silver.webp",
+        "x": -383.03845150383074,
+        "y": 2242.939011209584,
+        "z": 2.1308329105377197
+      },
+      {
+        "key": "card_panic_jakob_markic_silver",
+        "screenshot": "media/gtavi/native_card_67dc8559.webp",
+        "x": -1425.418701171875,
+        "y": 385.9665222167969,
+        "z": 2.6402199268341064
+      },
+      {
+        "key": "card_panic_nikkander_orlov_silver",
+        "screenshot": "media/gtavi/native_card_00f01fa2.webp",
+        "x": -3906.440185546875,
+        "y": -3038.363525390625,
+        "z": 2.669377088546753
+      },
+      {
+        "key": "card_panic_nikkander_orlov_yellow",
+        "screenshot": "media/gtavi/native_card_30c0b846.webp",
+        "x": -1695.2529048919678,
+        "y": -2006.7937216758728,
+        "z": 4.6802486181259155
+      },
+      {
+        "key": "card_panic_chibuike_bello_silver",
+        "screenshot": "media/gtavi/native_card_c9d2ce29.webp",
+        "x": -1288.8826580047607,
+        "y": 455.84168815612793,
+        "z": 11.796116352081299
+      },
+      {
+        "key": "card_panic_jackson_belton_standard",
+        "screenshot": "media/gtavi/native_card_41d0bdf5.webp",
+        "x": -1101.4353076171874,
+        "y": 304.95536376953123,
+        "z": 6.680440902709961
+      },
+      {
+        "key": "card_panic_damarion_carter_silver",
+        "screenshot": "media/gtavi/card_panic_damarion_carter_silver.webp",
+        "x": 1322.575851583201,
+        "y": 2454.2617933860565,
+        "z": 20.619379997253418
+      },
+      {
+        "key": "card_panic_jakob_markic_purple",
+        "screenshot": "media/gtavi/native_card_34ddead6.webp",
+        "x": -905.5225582362766,
+        "y": -1215.4802929716525,
+        "z": 11.775578498840332
+      }
+    ]
+  },
+  {
+    "key": "native_cards_narcos",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 24,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_narcos_leroy_rook_silver",
+        "screenshot": "media/gtavi/native_card_351ae1d5.webp",
+        "x": -1837.9638671875,
+        "y": -2879.410400390625,
+        "z": 4.748158931732178
+      },
+      {
+        "key": "card_narcos_leroy_rook_gold",
+        "screenshot": "media/gtavi/native_card_7f0a9519.webp",
+        "x": -1182.0540771484375,
+        "y": 2642.460205078125,
+        "z": 11.207537651062012
+      },
+      {
+        "key": "card_narcos_leroy_rook_bronze",
+        "screenshot": "media/gtavi/native_card_dc287a59.webp",
+        "x": -4575.43994140625,
+        "y": -3234.643798828125,
+        "z": 8.651016235351562
+      },
+      {
+        "key": "card_narcos_andre_stevenson_standard",
+        "screenshot": "media/gtavi/card_narcos_andre_stevenson_standard.webp",
+        "x": -43.85661315917969,
+        "y": 4015.41845703125,
+        "z": 6.361763954162598
+      },
+      {
+        "key": "card_narcos_dylan_ezequiel_mack_jr_gold",
+        "screenshot": "media/gtavi/card_narcos_dylan_ezequiel_mack_jr_gold.webp",
+        "x": 1868.93994140625,
+        "y": 1768.5487060546875,
+        "z": 33.88897705078125
+      },
+      {
+        "key": "card_narcos_nicky_mcvee_silver",
+        "screenshot": "media/gtavi/native_card_9fea54ae.webp",
+        "x": -4500.264902217475,
+        "y": -3344.033226493645,
+        "z": 2.629951000213623
+      },
+      {
+        "key": "card_narcos_kyle_lewicki_teal",
+        "screenshot": "media/gtavi/card_narcos_kyle_lewicki_teal.webp",
+        "x": -358.71540280570014,
+        "y": 1502.6186266974537,
+        "z": 2.631066321885807
+      },
+      {
+        "key": "card_narcos_kyle_lewicki_silver",
+        "screenshot": "media/gtavi/native_card_431072a0.webp",
+        "x": -6425.3701171875,
+        "y": 4204.89990234375,
+        "z": 10.510100364685059
+      },
+      {
+        "key": "card_narcos_kyle_lewicki_orange",
+        "screenshot": "media/gtavi/native_card_c0172b83.webp",
+        "x": -6927.2177734375,
+        "y": 170.6584930419922,
+        "z": 17.9885311126709
+      },
+      {
+        "key": "card_narcos_beck_r_heffer_teal",
+        "screenshot": "media/gtavi/native_card_66f11953.webp",
+        "x": -640.39306640625,
+        "y": 366.97283935546875,
+        "z": 13.048637390136719
+      },
+      {
+        "key": "card_narcos_nicky_mcvee_gold",
+        "screenshot": "media/gtavi/card_narcos_nicky_mcvee_gold.webp",
+        "x": 1273.0400390625,
+        "y": 1063.469970703125,
+        "z": 19.456600189208984
+      },
+      {
+        "key": "card_narcos_beck_r_heffer_orange",
+        "screenshot": "media/gtavi/native_card_4405a8d8.webp",
+        "x": -6238.8444185223125,
+        "y": 3479.209890426601,
+        "z": 9.207439064979553
+      },
+      {
+        "key": "card_narcos_dylan_ezequiel_mack_jr_bronze",
+        "screenshot": "media/gtavi/native_card_bfd206fb.webp",
+        "x": -223.33714032173157,
+        "y": 430.7539596557617,
+        "z": 6.470937252044678
+      },
+      {
+        "key": "card_narcos_christoph_schulz_standard",
+        "screenshot": "media/gtavi/native_card_db26cc1d.webp",
+        "x": -209.24876356124878,
+        "y": 406.0824899673462,
+        "z": 6.252167850732803
+      },
+      {
+        "key": "card_narcos_dylan_ezequiel_mack_jr_silver",
+        "screenshot": "media/gtavi/native_card_1d782bea.webp",
+        "x": -6643.847890725036,
+        "y": -81.88851012649238,
+        "z": 7.4841108322143555
+      },
+      {
+        "key": "card_narcos_otis_adams_orange",
+        "screenshot": "media/gtavi/card_narcos_otis_adams_orange.webp",
+        "x": 1635.45,
+        "y": 2042.93,
+        "z": 9.39493703842163
+      },
+      {
+        "key": "card_narcos_bryson_powers_standard",
+        "screenshot": "media/gtavi/card_narcos_bryson_powers_standard.webp",
+        "x": 2206.117919921875,
+        "y": 1222.233154296875,
+        "z": 5.545024156570435
+      },
+      {
+        "key": "card_narcos_antoine_bello_standard",
+        "screenshot": "media/gtavi/card_narcos_antoine_bello_standard.webp",
+        "x": -1135.7149658203125,
+        "y": -772.4833984375,
+        "z": 1.8563100099563599
+      },
+      {
+        "key": "card_narcos_beck_r_heffer_silver",
+        "screenshot": "media/gtavi/native_card_45c614ed.webp",
+        "x": -2572.833740234375,
+        "y": -3520.781005859375,
+        "z": 15.250176429748535
+      },
+      {
+        "key": "card_narcos_branko_roncevic_standard",
+        "screenshot": "media/gtavi/card_narcos_branko_roncevic_standard.webp",
+        "x": -912.3565673828125,
+        "y": 1218.044,
+        "z": 4.931
+      },
+      {
+        "key": "card_narcos_nicky_mcvee_bronze",
+        "screenshot": "media/gtavi/card_narcos_nicky_mcvee_bronze.webp",
+        "x": -1311,
+        "y": -1889.55,
+        "z": 19.165016174316406
+      },
+      {
+        "key": "card_narcos_otis_adams_silver",
+        "x": -863.24547123909,
+        "y": -112.39473152160645,
+        "z": 2.0701498985290527
+      },
+      {
+        "key": "card_narcos_carl_kasey_standard",
+        "screenshot": "media/gtavi/native_card_08fb3d65.webp",
+        "x": -2332.09912109375,
+        "y": -5926.71533203125,
+        "z": 1.9126360416412354
+      },
+      {
+        "key": "card_narcos_otis_adams_teal",
+        "screenshot": "media/gtavi/card_narcos_otis_adams_teal.webp",
+        "x": -2313.57958984375,
+        "y": -748.3134155273438,
+        "z": 38.24416732788086
+      }
+    ]
+  },
+  {
+    "key": "native_cards_manatees",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 24,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_manatees_dominic_brizzolato_bronze",
+        "screenshot": "media/gtavi/card_manatees_dominic_brizzolato_bronze.webp",
+        "x": 1792.0311279296875,
+        "y": 305.6899108886719,
+        "z": 3.7480900287628174
+      },
+      {
+        "key": "card_manatees_maleek_rivers_gold",
+        "screenshot": "media/gtavi/card_manatees_maleek_rivers_gold.webp",
+        "x": 2035.0263671875,
+        "y": -499.7414855957031,
+        "z": 3.052140951156616
+      },
+      {
+        "key": "card_manatees_tusi_taufua_green",
+        "screenshot": "media/gtavi/card_manatees_tusi_taufua_green.webp",
+        "x": -5371.162693519161,
+        "y": 6977.118639568357,
+        "z": 17.055585205554962
+      },
+      {
+        "key": "card_manatees_reggie_pierce_standard",
+        "screenshot": "media/gtavi/card_manatees_reggie_pierce_standard.webp",
+        "x": -1551.56884765625,
+        "y": 1148.7786865234375,
+        "z": 17.975666046142578
+      },
+      {
+        "key": "card_manatees_maleek_rivers_silver",
+        "screenshot": "media/gtavi/native_card_2b282f5d.webp",
+        "x": -2762.4767876141227,
+        "y": 4416.218931949264,
+        "z": 66.75559997558594
+      },
+      {
+        "key": "card_manatees_delord_nathan_alford_standard",
+        "screenshot": "media/gtavi/native_card_1db04e77.webp",
+        "x": -2046.7647551908285,
+        "y": 3794.5745533161435,
+        "z": 27.093591690063477
+      },
+      {
+        "key": "card_manatees_anthony_ross_silver",
+        "screenshot": "media/gtavi/card_manatees_anthony_ross_silver.webp",
+        "x": -624.1871449978889,
+        "y": 1136.4406933530138,
+        "z": 5.224068985320628
+      },
+      {
+        "key": "card_manatees_georgie_macklerath_bronze",
+        "screenshot": "media/gtavi/native_card_386b274a.webp",
+        "x": -135.90762329101562,
+        "y": -3306.79296875,
+        "z": 5.132646083831787
+      },
+      {
+        "key": "card_manatees_ali_zeidan_standard",
+        "screenshot": "media/gtavi/card_manatees_ali_zeidan_standard.webp",
+        "x": -854.6399207243636,
+        "y": 1516.500723908851,
+        "z": 5.307853937149048
+      },
+      {
+        "key": "card_manatees_gouwan_marcus_standard",
+        "screenshot": "media/gtavi/native_card_e02065d5.webp",
+        "x": -6435.028248106399,
+        "y": -64.60757713917545,
+        "z": 25.119966506958008
+      },
+      {
+        "key": "card_manatees_georgie_macklerath_silver",
+        "screenshot": "media/gtavi/native_card_36e8d5b3.webp",
+        "x": -2262.0931763347694,
+        "y": -5919.589501631788,
+        "z": 5.65856409072876
+      },
+      {
+        "key": "card_manatees_manniken_stills_standard",
+        "screenshot": "media/gtavi/native_card_bdb9f6d0.webp",
+        "x": -4274.144364078055,
+        "y": -349.77374583194563,
+        "z": 13.055789470672607
+      },
+      {
+        "key": "card_manatees_jacob_schneeman_standard",
+        "screenshot": "media/gtavi/card_manatees_jacob_schneeman_standard.webp",
+        "x": -1428.51,
+        "y": 1043.98,
+        "z": 22.507705688476562
+      },
+      {
+        "key": "card_manatees_dominic_brizzolato_gold",
+        "screenshot": "media/gtavi/native_card_8d7539a8.webp",
+        "x": 61.874979972839355,
+        "y": -1727.9429683685303,
+        "z": 4.923248529434204
+      },
+      {
+        "key": "card_manatees_anthony_ross_dusty_pink",
+        "screenshot": "media/gtavi/card_manatees_anthony_ross_dusty_pink.webp",
+        "x": 508.8375397808977,
+        "y": 1158.45909698724,
+        "z": 3.3251879811286926
+      },
+      {
+        "key": "card_manatees_maleek_rivers_bronze",
+        "screenshot": "media/gtavi/native_card_1448d99e.webp",
+        "x": -2567.5065218078557,
+        "y": 4249.711906322259,
+        "z": 22.964451730251312
+      },
+      {
+        "key": "card_manatees_tusi_taufua_dusty_pink",
+        "screenshot": "media/gtavi/card_manatees_tusi_taufua_dusty_pink.webp",
+        "x": -1030.8441778755216,
+        "y": -1279.724190104312,
+        "z": 40.7381554543972
+      },
+      {
+        "key": "card_manatees_dominic_brizzolato_silver",
+        "screenshot": "media/gtavi/native_card_e1b971f4.webp",
+        "x": -5530.856053737241,
+        "y": -590.3723796090179,
+        "z": 2.922044038772583
+      },
+      {
+        "key": "card_manatees_anthony_ross_green",
+        "screenshot": "media/gtavi/native_card_ff938ecf.webp",
+        "x": -4433.02392578125,
+        "y": -4032.879638671875,
+        "z": 1.1787199974060059
+      },
+      {
+        "key": "card_manatees_john_morgan_silver",
+        "screenshot": "media/gtavi/card_manatees_john_morgan_silver.webp",
+        "x": 17.219972610473633,
+        "y": 3784.389892578125,
+        "z": 2.633963108062744
+      },
+      {
+        "key": "card_manatees_georgie_macklerath_gold",
+        "screenshot": "media/gtavi/native_card_91de8e2a.webp",
+        "x": -3182.995152481929,
+        "y": 3751.5595382601223,
+        "z": 23.85062517712413
+      },
+      {
+        "key": "card_manatees_tusi_taufua_silver",
+        "screenshot": "media/gtavi/card_manatees_tusi_taufua_silver.webp",
+        "x": -1185.8142957010255,
+        "y": 7620.910401333479,
+        "z": 4.232257083873032
+      },
+      {
+        "key": "card_manatees_john_morgan_green",
+        "screenshot": "media/gtavi/card_manatees_john_morgan_green.webp",
+        "x": 890.8189362231036,
+        "y": 1290.210094950836,
+        "z": 2.363675117492676
+      },
+      {
+        "key": "card_manatees_john_morgan_dusty_pink",
+        "screenshot": "media/gtavi/card_manatees_john_morgan_green.webp",
+        "x": 891.0542097173627,
+        "y": 1289.047708494288,
+        "z": 3.1128340216513526
+      }
+    ]
+  },
+  {
+    "key": "native_cards_wrath",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 24,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_wrath_robbie_stine_gold",
+        "x": -665.9550170898438,
+        "y": 1544.04345703125,
+        "z": 3.8613688945770264
+      },
+      {
+        "key": "card_wrath_james_bowery_deep_red",
+        "screenshot": "media/gtavi/native_card_d41f1c72.webp",
+        "x": -1570.9976806640625,
+        "y": -1954.507568359375,
+        "z": 4.582071781158447
+      },
+      {
+        "key": "card_wrath_anthony_poke_ii_deep_red",
+        "screenshot": "media/gtavi/card_wrath_anthony_poke_ii_deep_red.webp",
+        "x": 1410.3880882263184,
+        "y": 1746.556895941496,
+        "z": 17.843048095703125
+      },
+      {
+        "key": "card_wrath_christian_yee_silver",
+        "screenshot": "media/gtavi/native_card_90e341ef.webp",
+        "x": -6348.322265625,
+        "y": -193.62083435058594,
+        "z": 12.203805923461914
+      },
+      {
+        "key": "card_wrath_bryan_barnett_gold",
+        "screenshot": "media/gtavi/card_wrath_bryan_barnett_gold.webp",
+        "x": -1231.8683186707046,
+        "y": 876.689605661941,
+        "z": 22.801448345184326
+      },
+      {
+        "key": "card_wrath_armando_ibarra_jr_standard",
+        "screenshot": "media/gtavi/native_card_5b41c467.webp",
+        "x": 644.2841186523438,
+        "y": -2162.510498046875,
+        "z": 5.018074989318848
+      },
+      {
+        "key": "card_wrath_bryan_barnett_silver",
+        "screenshot": "media/gtavi/native_card_2ff95c91.webp",
+        "x": -6532.2138671875,
+        "y": -1180.3062744140625,
+        "z": 0.8386790156364441
+      },
+      {
+        "key": "card_wrath_bryan_barnett_bronze",
+        "screenshot": "media/gtavi/card_wrath_bryan_barnett_bronze.webp",
+        "x": -631.251724689184,
+        "y": 1296.4523605685104,
+        "z": 12.209360420703888
+      },
+      {
+        "key": "card_wrath_thien_trinh_silver",
+        "screenshot": "media/gtavi/native_card_2f98ba8e.webp",
+        "x": -4977.879925831871,
+        "y": 2429.75,
+        "z": 27.56450843811035
+      },
+      {
+        "key": "card_wrath_robbie_stine_bronze",
+        "screenshot": "media/gtavi/native_card_398583c2.webp",
+        "x": -249.06474342516694,
+        "y": -2547.09600685427,
+        "z": 2.180799063993618
+      },
+      {
+        "key": "card_wrath_james_bowery_navy_blue",
+        "screenshot": "media/gtavi/card_wrath_james_bowery_navy_blue.webp",
+        "x": 18.522512851912467,
+        "y": 3320.418371551875,
+        "z": 3.6822139620780945
+      },
+      {
+        "key": "card_wrath_tayson_briggs_standard",
+        "screenshot": "media/gtavi/card_wrath_tayson_briggs_standard.webp",
+        "x": -1349.139440536499,
+        "y": -675.6220741271973,
+        "z": 7.854291915893555
+      },
+      {
+        "key": "card_wrath_thien_trinh_gold",
+        "screenshot": "media/gtavi/native_card_407d7114.webp",
+        "x": -5253.163934707642,
+        "y": -3366.568778991699,
+        "z": 20.10301113128662
+      },
+      {
+        "key": "card_wrath_dartanyon_pearson_standard",
+        "screenshot": "media/gtavi/native_card_2a1f8754_2.webp",
+        "x": -2829.638975261068,
+        "y": -6214.757899866706,
+        "z": 6.240623831748962
+      },
+      {
+        "key": "card_wrath_thien_trinh_bronze",
+        "screenshot": "media/gtavi/card_wrath_thien_trinh_bronze.webp",
+        "x": -5481.429325320733,
+        "y": 6899.059005333324,
+        "z": 17.29563265913251
+      },
+      {
+        "key": "card_wrath_anthony_poke_ii_silver",
+        "screenshot": "media/gtavi/card_wrath_anthony_poke_ii_silver.webp",
+        "x": 1980.396728515625,
+        "y": 2229.56201171875,
+        "z": 5.204198837280273
+      },
+      {
+        "key": "card_wrath_atonga_alaalatoa_standard",
+        "screenshot": "media/gtavi/native_card_50f1e1ad.webp",
+        "x": -1656.580467224121,
+        "y": 2760.20308303833,
+        "z": 19.829968452453613
+      },
+      {
+        "key": "card_wrath_bruce_goosen_standard",
+        "screenshot": "media/gtavi/native_card_0f292365.webp",
+        "x": 552.07,
+        "y": -561.1,
+        "z": 5.611855682074661
+      },
+      {
+        "key": "card_wrath_robbie_stine_silver",
+        "screenshot": "media/gtavi/card_wrath_robbie_stine_silver.webp",
+        "x": -4046.200556486752,
+        "y": 6902.250625894632,
+        "z": 106.02586364746094
+      },
+      {
+        "key": "card_wrath_christian_yee_deep_red",
+        "screenshot": "media/gtavi/native_card_9878a8d4.webp",
+        "x": -2208.8598798260914,
+        "y": -3180.336857041127,
+        "z": 10.171408166885376
+      },
+      {
+        "key": "card_wrath_anthony_poke_ii_navy_blue",
+        "screenshot": "media/gtavi/card_wrath_anthony_poke_ii_navy_blue.webp",
+        "x": -1445.2081031799316,
+        "y": -2266.6311264038086,
+        "z": 7.545959830284119
+      },
+      {
+        "key": "card_wrath_christian_yee_navy_blue",
+        "screenshot": "media/gtavi/card_wrath_christian_yee_navy_blue.webp",
+        "x": 1542.8203716278076,
+        "y": 569.5243463516235,
+        "z": 5.937390327453613
+      },
+      {
+        "key": "card_wrath_james_bowery_silver",
+        "screenshot": "media/gtavi/card_wrath_james_bowery_silver.webp",
+        "x": 1841.469970703125,
+        "y": 222.88699340820312,
+        "z": 10.039061546325684
+      },
+      {
+        "key": "card_wrath_alvin_orlowski_standard",
+        "screenshot": "media/gtavi/card_wrath_alvin_orlowski_standard.webp",
+        "x": -980.59,
+        "y": 1484.61,
+        "z": 10.29
+      }
+    ]
+  },
+  {
+    "key": "native_cards_pounders",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 24,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_pounders_laki_maivia_bronze",
+        "screenshot": "media/gtavi/native_card_1f241309.webp",
+        "x": -3841.07568359375,
+        "y": -4955.83154296875,
+        "z": 3.1974079608917236
+      },
+      {
+        "key": "card_pounders_maximus_goldbart_deep_red",
+        "screenshot": "media/gtavi/card_pounders_maximus_goldbart_deep_red.webp",
+        "x": -1422.995849609375,
+        "y": -1136.5400390625,
+        "z": 3.862818956375122
+      },
+      {
+        "key": "card_pounders_rider_butler_bronze",
+        "screenshot": "media/gtavi/card_pounders_rider_butler_bronze.webp",
+        "x": -2725.4543194851203,
+        "y": 490.69782095042194,
+        "z": 3.3508450984954834
+      },
+      {
+        "key": "card_pounders_dravy_mease_deep_red",
+        "screenshot": "media/gtavi/native_card_305ea4a2.webp",
+        "x": -2601.294189453125,
+        "y": -3897.712158203125,
+        "z": 1.6399140357971191
+      },
+      {
+        "key": "card_pounders_sione_apa_silver",
+        "screenshot": "media/gtavi/card_pounders_sione_apa_silver.webp",
+        "x": -998.957714839259,
+        "y": 1076.7781255845014,
+        "z": 11.06104092462158
+      },
+      {
+        "key": "card_pounders_randolph_topolski_silver",
+        "screenshot": "media/gtavi/card_pounders_randolph_topolski_silver.webp",
+        "x": -5828.4091796875,
+        "y": 5258.41748046875,
+        "z": 74.58924865722656
+      },
+      {
+        "key": "card_pounders_rider_butler_silver",
+        "screenshot": "media/gtavi/card_pounders_rider_butler_silver.webp",
+        "x": -753.6591796875,
+        "y": 6198.8837890625,
+        "z": 19.620380401611328
+      },
+      {
+        "key": "card_pounders_maximus_goldbart_silver",
+        "screenshot": "media/gtavi/native_card_14bd4f01.webp",
+        "x": -6295.66552734375,
+        "y": -6371.703125,
+        "z": 1.5392119884490967
+      },
+      {
+        "key": "card_pounders_randolph_topolski_gold",
+        "screenshot": "media/gtavi/native_card_df3c54c5.webp",
+        "x": -604.0069039612159,
+        "y": -924.0217074950391,
+        "z": 144.16278421878815
+      },
+      {
+        "key": "card_pounders_dravy_mease_yellow",
+        "x": 2004.7363077218859,
+        "y": 393.12299428726493,
+        "z": 4.347755592048143
+      },
+      {
+        "key": "card_pounders_lionel_taber_standard",
+        "screenshot": "media/gtavi/native_card_049e23a3.webp",
+        "x": -1860.4477407947427,
+        "y": -5338.604743442294,
+        "z": 6.765999794006348
+      },
+      {
+        "key": "card_pounders_sione_apa_deep_red",
+        "screenshot": "media/gtavi/card_pounders_sione_apa_deep_red.webp",
+        "x": -1027.576447359448,
+        "y": -981.4488721952159,
+        "z": 35.95524597167969
+      },
+      {
+        "key": "card_pounders_dravy_mease_silver",
+        "screenshot": "media/gtavi/card_pounders_dravy_mease_silver.webp",
+        "x": 1228.2398573316104,
+        "y": 2659.643058828021,
+        "z": 5.556081295013428
+      },
+      {
+        "key": "card_pounders_granian_beach_standard",
+        "screenshot": "media/gtavi/native_card_4bccff6b.webp",
+        "x": -4967.995405146039,
+        "y": -2902.645617303661,
+        "z": 5.25342993042068
+      },
+      {
+        "key": "card_pounders_maximus_goldbart_yellow",
+        "x": 610.3637173001231,
+        "y": 3785.0803718551897,
+        "z": 4.610943976789713
+      },
+      {
+        "key": "card_pounders_laki_maivia_gold",
+        "screenshot": "media/gtavi/card_pounders_laki_maivia_gold.webp",
+        "x": 813.3945271910272,
+        "y": 1411.415195280508,
+        "z": 7.226270027160645
+      },
+      {
+        "key": "card_pounders_rider_butler_gold",
+        "screenshot": "media/gtavi/card_pounders_rider_butler_gold.webp",
+        "x": 1468.4932689666748,
+        "y": 760.9407348930836,
+        "z": 5.439650774002075
+      },
+      {
+        "key": "card_pounders_benjamin_quintana_standard",
+        "screenshot": "media/gtavi/native_card_500f931f.webp",
+        "x": -2764.3622159957886,
+        "y": 4629.615175247192,
+        "z": 24.807158708572388
+      },
+      {
+        "key": "card_pounders_laki_maivia_silver",
+        "screenshot": "media/gtavi/card_pounders_laki_maivia_silver.webp",
+        "x": 1762.33,
+        "y": 26.88,
+        "z": 8.887499184972487
+      },
+      {
+        "key": "card_pounders_sione_apa_yellow",
+        "screenshot": "media/gtavi/card_pounders_sione_apa_yellow.webp",
+        "x": -5667.871529846191,
+        "y": 6832.000667556763,
+        "z": 6.79050704574585
+      },
+      {
+        "key": "card_pounders_zander_paton_standard",
+        "screenshot": "media/gtavi/card_pounders_zander_paton_standard.webp",
+        "x": 277.8121910095215,
+        "y": 5111.49489402771,
+        "z": 6.4018919467926025
+      },
+      {
+        "key": "card_pounders_tyson_brooks_standard",
+        "screenshot": "media/gtavi/card_pounders_tyson_brooks_standard.webp",
+        "x": -982.7360413758609,
+        "y": 5990.56496171493,
+        "z": 48.795925119400025
+      },
+      {
+        "key": "card_pounders_randolph_topolski_bronze",
+        "screenshot": "media/gtavi/native_card_7c92a41b.webp",
+        "x": -2736.974592626316,
+        "y": -2594.916054967323,
+        "z": 2.672328233718872
+      },
+      {
+        "key": "card_pounders_bingo_johnson_standard",
+        "screenshot": "media/gtavi/native_card_afc55da3.webp",
+        "x": -6773.051096714908,
+        "y": 3898.1955367413757,
+        "z": 2.931238889694214
+      }
+    ]
+  },
+  {
+    "key": "native_cards_nine1nine",
+    "group": "collectible_cards",
+    "icon": "nine1nine_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 36,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_nine1nine_lenora_deep_red",
+        "screenshot": "media/gtavi/native_card_fff7d795.webp",
+        "x": -290.7827453613281,
+        "y": -1050.20166015625,
+        "z": 2.74678111076355
+      },
+      {
+        "key": "card_nine1nine_clarissa_gold",
+        "screenshot": "media/gtavi/native_card_5140ad28.webp",
+        "x": -4766.20751953125,
+        "y": -1417.8016357421875,
+        "z": 69.9830093383789
+      },
+      {
+        "key": "card_nine1nine_lavinia_purple",
+        "screenshot": "media/gtavi/card_nine1nine_lavinia_purple.webp",
+        "x": -3805.413818359375,
+        "y": 7450.5224609375,
+        "z": 40.09461975097656
+      },
+      {
+        "key": "card_nine1nine_meghan_bronze",
+        "screenshot": "media/gtavi/card_nine1nine_meghan_bronze.webp",
+        "x": -664.252642889775,
+        "y": 1173.114857855751,
+        "z": 6.1179577908933425
+      },
+      {
+        "key": "card_nine1nine_louise_silver",
+        "screenshot": "media/gtavi/native_card_b70f8a81.webp",
+        "x": -1574.156163231502,
+        "y": 4331.11733012493,
+        "z": 26.39855194091797
+      },
+      {
+        "key": "card_nine1nine_meghan_silver",
+        "screenshot": "media/gtavi/card_nine1nine_meghan_silver.webp",
+        "x": 997.1797485351562,
+        "y": 3407.409423828125,
+        "z": 1.9825279712677002
+      },
+      {
+        "key": "card_nine1nine_braelynn_purple",
+        "screenshot": "media/gtavi/card_nine1nine_braelynn_purple.webp",
+        "x": -1345.18359375,
+        "y": 6528.1484375,
+        "z": 38.10056686401367
+      },
+      {
+        "key": "card_nine1nine_serena_silver",
+        "screenshot": "media/gtavi/card_nine1nine_serena_silver.webp",
+        "x": -5889.71435546875,
+        "y": 6573.09375,
+        "z": 1.4233969449996948
+      },
+      {
+        "key": "card_nine1nine_aimie_purple",
+        "screenshot": "media/gtavi/card_nine1nine_aimie_purple.webp",
+        "x": -7190.30419921875,
+        "y": 621.0081176757812,
+        "z": 6.372321128845215
+      },
+      {
+        "key": "card_nine1nine_serena_bronze",
+        "screenshot": "media/gtavi/card_nine1nine_serena_bronze.webp",
+        "x": -2440.91455078125,
+        "y": 6472.171875,
+        "z": 174.74212646484375
+      },
+      {
+        "key": "card_nine1nine_lenora_pink",
+        "screenshot": "media/gtavi/card_nine1nine_lenora_pink.webp",
+        "x": -995.4710549499877,
+        "y": 1054.1072074062233,
+        "z": 11.060930298400876
+      },
+      {
+        "key": "card_nine1nine_clarissa_bronze",
+        "screenshot": "media/gtavi/native_card_828862ba.webp",
+        "x": -1127.8292236328125,
+        "y": -208.32147216796875,
+        "z": 22.69880485534668
+      },
+      {
+        "key": "card_nine1nine_braelynn_deep_red",
+        "screenshot": "media/gtavi/card_nine1nine_braelynn_deep_red.webp",
+        "x": -4426.48193359375,
+        "y": 5359.98486328125,
+        "z": 172.1316680908203
+      },
+      {
+        "key": "card_nine1nine_julia_silver",
+        "screenshot": "media/gtavi/card_nine1nine_julia_silver.webp",
+        "x": -1260.481544571251,
+        "y": -1685.7123351783189,
+        "z": 21.065349758534737
+      },
+      {
+        "key": "card_nine1nine_louise_gold",
+        "screenshot": "media/gtavi/card_nine1nine_louise_gold.webp",
+        "x": -2414.537389755249,
+        "y": 425.6703414916992,
+        "z": 25.923036575317383
+      },
+      {
+        "key": "card_nine1nine_chrissie_purple",
+        "screenshot": [
+          "media/gtavi/card_nine1nine_chrissie_purple_exterior.webp",
+          "media/gtavi/card_nine1nine_chrissie_purple.webp"
+        ],
+        "x": -5204.671875,
+        "y": 5297.95947265625,
+        "z": 128.67645263671875
+      },
+      {
+        "key": "card_nine1nine_georgia_pink",
+        "screenshot": "media/gtavi/card_nine1nine_georgia_pink.webp",
+        "x": -1163.2711240347649,
+        "y": 1313.7764048494726,
+        "z": 4.565307661890984
+      },
+      {
+        "key": "card_nine1nine_aimie_pink",
+        "x": -2244.138804492642,
+        "y": -5266.115447308129,
+        "z": 2.9615941047668457
+      },
+      {
+        "key": "card_nine1nine_georgia_purple",
+        "screenshot": "media/gtavi/native_card_8a0d4170.webp",
+        "x": -2481.1543671985755,
+        "y": -6011.0828157679625,
+        "z": 3.6486240699887276
+      },
+      {
+        "key": "card_nine1nine_chrissie_pink",
+        "screenshot": "media/gtavi/native_card_8a56e7a3.webp",
+        "x": -6495.45592255887,
+        "y": 3870.487693081927,
+        "z": 10.04434871673584
+      },
+      {
+        "key": "card_nine1nine_jesenia_gold",
+        "screenshot": "media/gtavi/card_nine1nine_jesenia_gold.webp",
+        "x": 428.0031126384537,
+        "y": 1418.5065259572739,
+        "z": 7.19709312915802
+      },
+      {
+        "key": "card_nine1nine_lavinia_deep_red",
+        "screenshot": "media/gtavi/native_card_9a0d66b5.webp",
+        "x": -7515.88177991025,
+        "y": 5394.026197650968,
+        "z": 5.6514058113098145
+      },
+      {
+        "key": "card_nine1nine_meghan_gold",
+        "screenshot": [
+          "media/gtavi/native_card_21224c7f.webp",
+          "media/gtavi/card_nine1nine_meghan_gold_2.webp"
+        ],
+        "x": -5293.296325683594,
+        "y": 1176.624828338623,
+        "z": 89.60483360290527
+      },
+      {
+        "key": "card_nine1nine_louise_bronze",
+        "screenshot": "media/gtavi/card_nine1nine_louise_bronze.webp",
+        "x": -1145.20708984375,
+        "y": -636.8045556640625,
+        "z": 9.539839744567871
+      },
+      {
+        "key": "card_nine1nine_aimie_deep_red",
+        "screenshot": "media/gtavi/native_card_814bde98.webp",
+        "x": -4096.2709403038025,
+        "y": 1263.4759035110474,
+        "z": 2.8466657400131226
+      },
+      {
+        "key": "card_nine1nine_georgia_deep_red",
+        "screenshot": "media/gtavi/card_nine1nine_georgia_deep_red.webp",
+        "x": -934.0626831054688,
+        "y": 6336.70751953125,
+        "z": 20.415782928466797
+      },
+      {
+        "key": "card_nine1nine_julia_bronze",
+        "screenshot": "media/gtavi/native_card_8c307541.webp",
+        "x": -7243.999206530862,
+        "y": 3420.0014038300146,
+        "z": 5.849583647496151
+      },
+      {
+        "key": "card_nine1nine_jesenia_bronze",
+        "screenshot": "media/gtavi/native_card_b59983a5.webp",
+        "x": -1494.7678289413452,
+        "y": 1516.761929988861,
+        "z": 18.990707397460938
+      },
+      {
+        "key": "card_nine1nine_clarissa_silver",
+        "screenshot": "media/gtavi/card_nine1nine_clarissa_silver.webp",
+        "x": -7339.850293750178,
+        "y": 692.1090006261587,
+        "z": 3.319304922103882
+      },
+      {
+        "key": "card_nine1nine_lavinia_pink",
+        "screenshot": "media/gtavi/card_nine1nine_lavinia_pink.webp",
+        "x": -1129.6254169683887,
+        "y": 6429.033217689711,
+        "z": 31.026279985904694
+      },
+      {
+        "key": "card_nine1nine_braelynn_pink",
+        "screenshot": "media/gtavi/native_card_b51c2cef.webp",
+        "x": -6639.7162890434265,
+        "y": 1725.5591354370117,
+        "z": 51.039546489715576
+      },
+      {
+        "key": "card_nine1nine_julia_gold",
+        "screenshot": "media/gtavi/card_nine1nine_julia_gold.webp",
+        "x": 1548.04,
+        "y": 541.38,
+        "z": 7.104712009429932
+      },
+      {
+        "key": "card_nine1nine_jesenia_silver",
+        "screenshot": "media/gtavi/native_card_ddb0cb10.webp",
+        "x": -5535.87890625,
+        "y": -5971.78125,
+        "z": 1.17678701877594
+      },
+      {
+        "key": "card_nine1nine_chrissie_deep_red",
+        "screenshot": "media/gtavi/card_nine1nine_chrissie_deep_red.webp",
+        "x": -3806.4084396362305,
+        "y": 7728.02423286438,
+        "z": 102.15463829040527
+      },
+      {
+        "key": "card_nine1nine_lenora_purple",
+        "screenshot": "media/gtavi/card_nine1nine_lenora_purple.webp",
+        "x": -1025.0547790527344,
+        "y": -806.221155166626,
+        "z": 5.857374906539917
+      },
+      {
+        "key": "card_nine1nine_serena_gold",
+        "x": -1097.0168483744208,
+        "y": -2775.2362649326283,
+        "z": 2.9031442403793335
+      }
+    ]
+  },
+  {
+    "key": "native_cards_delights",
+    "group": "collectible_cards",
+    "icon": "delights_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 18,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_delights_amber_standard",
+        "screenshot": "media/gtavi/native_card_5eab2610.webp",
+        "x": -1858.44482421875,
+        "y": 1565.985595703125,
+        "z": 13.118829727172852
+      },
+      {
+        "key": "card_delights_kandi_standard",
+        "screenshot": "media/gtavi/native_card_b60960ed.webp",
+        "x": -1209.4377137006823,
+        "y": -39.597642334750894,
+        "z": 5.798092888427732
+      },
+      {
+        "key": "card_delights_harley_standard",
+        "screenshot": "media/gtavi/native_card_bb862ca0.webp",
+        "x": -6364.8948632294905,
+        "y": 3577.3089776049005,
+        "z": 7.128957778215408
+      },
+      {
+        "key": "card_delights_cyrus_standard",
+        "screenshot": "media/gtavi/native_card_c95e17b4.webp",
+        "x": -1642.4747305654712,
+        "y": -577.4022416341684,
+        "z": 11.275759086944163
+      },
+      {
+        "key": "card_delights_chip_standard",
+        "screenshot": "media/gtavi/native_card_badd9b00.webp",
+        "x": -4930.339585460892,
+        "y": -2993.321648228771,
+        "z": 6.805092811584473
+      },
+      {
+        "key": "card_delights_lance_standard",
+        "screenshot": "media/gtavi/card_delights_lance_standard.webp",
+        "x": 2179.498779296875,
+        "y": -495.88250732421875,
+        "z": 5.482463836669922
+      },
+      {
+        "key": "card_delights_lucky_standard",
+        "screenshot": "media/gtavi/card_delights_lucky_standard.webp",
+        "x": -734.9556069918441,
+        "y": 1575.2215657712661,
+        "z": 3.2902719974517822
+      },
+      {
+        "key": "card_delights_nevaeh_standard",
+        "screenshot": "media/gtavi/card_delights_nevaeh_standard.webp",
+        "x": -3903.080338716507,
+        "y": 8336.511741638184,
+        "z": 49.54722833633423
+      },
+      {
+        "key": "card_delights_daisy_standard",
+        "screenshot": "media/gtavi/card_delights_daisy_standard.webp",
+        "x": -612.7933881912278,
+        "y": 1917.8056162767527,
+        "z": 3.523888945579529
+      },
+      {
+        "key": "card_delights_officer_xxx_standard",
+        "screenshot": "media/gtavi/native_card_1ef84be7.webp",
+        "x": -6380.344587591798,
+        "y": 3586.0367944371237,
+        "z": 7.096236974000931
+      },
+      {
+        "key": "card_delights_thelma_standard",
+        "x": -2644.026431083679,
+        "y": -6032.78267121315,
+        "z": 44.26805305480957
+      },
+      {
+        "key": "card_delights_mario_standard",
+        "screenshot": "media/gtavi/native_card_a8f8a6b2.webp",
+        "x": -2157.9160137176514,
+        "y": -1876.0535879135132,
+        "z": 8.662402629852295
+      },
+      {
+        "key": "card_delights_tracy_standard",
+        "screenshot": "media/gtavi/native_card_22364108.webp",
+        "x": -1241.7854222413566,
+        "y": -411.62107768031143,
+        "z": 11.336517810821533
+      },
+      {
+        "key": "card_delights_cleo_standard",
+        "screenshot": "media/gtavi/card_delights_cleo_standard.webp",
+        "x": -2883.2469522519123,
+        "y": 6550.017483612797,
+        "z": 115.74564899236732
+      },
+      {
+        "key": "card_delights_vicki_standard",
+        "x": -1841.149745941162,
+        "y": -2043.4199285507202,
+        "z": 9.165348052978516
+      },
+      {
+        "key": "card_delights_crystal_standard",
+        "screenshot": "media/gtavi/native_card_721099cd.webp",
+        "x": -484.37506103515625,
+        "y": -161.75874519348145,
+        "z": 4.936249256134033
+      },
+      {
+        "key": "card_delights_nicole_standard",
+        "screenshot": "media/gtavi/native_card_24d59d1c.webp",
+        "x": -2692.198999579134,
+        "y": -3174.795379108469,
+        "z": 9.363292396068573
+      },
+      {
+        "key": "card_delights_perla_standard",
+        "screenshot": "media/gtavi/native_card_352aec78.webp",
+        "x": -2335.9194146739014,
+        "y": 1471.9430052532948,
+        "z": 29.803550859025428
+      }
+    ]
+  },
+  {
+    "key": "native_cards_flamingos",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 24,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_flamingos_harold_toye_silver",
+        "screenshot": "media/gtavi/card_flamingos_harold_toye_silver.webp",
+        "x": -5653.68603515625,
+        "y": 6755.63671875,
+        "z": 17.92489242553711
+      },
+      {
+        "key": "card_flamingos_angel_cienfuegos_silver",
+        "screenshot": "media/gtavi/native_card_5f09452e.webp",
+        "x": -1201.620610080612,
+        "y": 2967.455606332212,
+        "z": 12.658988952636719
+      },
+      {
+        "key": "card_flamingos_elias_delgado_silver",
+        "screenshot": "media/gtavi/native_card_a90e42dc.webp",
+        "x": -5018.157666683526,
+        "y": -3066.801495835094,
+        "z": 1.8709240593016148
+      },
+      {
+        "key": "card_flamingos_sammy_woodsworth_standard",
+        "screenshot": "media/gtavi/native_card_73d11232.webp",
+        "x": -6483.725428345005,
+        "y": 3617.9741634766424,
+        "z": 4.936137114651501
+      },
+      {
+        "key": "card_flamingos_ulysses_whitlock_gold",
+        "screenshot": "media/gtavi/native_card_9bbd9a9c.webp",
+        "x": -3256.881732643749,
+        "y": 4194.078649882607,
+        "z": 56.13856887817383
+      },
+      {
+        "key": "card_flamingos_mateo_caballero_gold",
+        "screenshot": "media/gtavi/native_card_c3f6e7a3.webp",
+        "x": -4917.17333984375,
+        "y": -3237.72802734375,
+        "z": 46.832942962646484
+      },
+      {
+        "key": "card_flamingos_ulysses_whitlock_bronze",
+        "screenshot": "media/gtavi/card_flamingos_ulysses_whitlock_bronze.webp",
+        "x": -6891.991977016145,
+        "y": 285.77877834463817,
+        "z": 13.990511775016785
+      },
+      {
+        "key": "card_flamingos_julian_cruz_gold",
+        "screenshot": "media/gtavi/native_card_0d803ab7.webp",
+        "x": -1248.6574746092942,
+        "y": 79.80035737821731,
+        "z": 1.5675110444426537
+      },
+      {
+        "key": "card_flamingos_angel_cienfuegos_light_blue",
+        "screenshot": "media/gtavi/native_card_9ecc9b92.webp",
+        "x": -3552.662564277649,
+        "y": 839.8099455833435,
+        "z": 3.4895219802856445
+      },
+      {
+        "key": "card_flamingos_julian_hall_standard",
+        "x": -2757.8064698744556,
+        "y": 907.7829821330155,
+        "z": 4.057320952415466
+      },
+      {
+        "key": "card_flamingos_mateo_caballero_bronze",
+        "screenshot": "media/gtavi/native_card_1a078da5.webp",
+        "x": -4462.049,
+        "y": 3906.262,
+        "z": 20.166823856532574
+      },
+      {
+        "key": "card_flamingos_bill_norton_standard",
+        "screenshot": "media/gtavi/native_card_77f0b5cc.webp",
+        "x": -1966.2197265625,
+        "y": -2053.8974609375,
+        "z": 8.58902359008789
+      },
+      {
+        "key": "card_flamingos_elias_delgado_pink",
+        "screenshot": "media/gtavi/card_flamingos_elias_delgado_pink.webp",
+        "x": 1474.1199951171875,
+        "y": 608.2520141601562,
+        "z": 3.4417901039123535
+      },
+      {
+        "key": "card_flamingos_thunder_lee_standard",
+        "screenshot": "media/gtavi/native_card_1d4206b7.webp",
+        "x": -1137.233705997467,
+        "y": 2718.3551054000854,
+        "z": 10.24271011352539
+      },
+      {
+        "key": "card_flamingos_elias_delgado_light_blue",
+        "screenshot": "media/gtavi/native_card_f86da63b.webp",
+        "x": -4399.373120100722,
+        "y": 2494.700614901462,
+        "z": 7.691718608024285
+      },
+      {
+        "key": "card_flamingos_jude_flores_standard",
+        "screenshot": "media/gtavi/native_card_f0c56036.webp",
+        "x": -2587.9688453674316,
+        "y": -5936.166954040527,
+        "z": 2.2486424446105957
+      },
+      {
+        "key": "card_flamingos_julian_cruz_bronze",
+        "x": -6853.970573683554,
+        "y": 3879.378422814852,
+        "z": 4.8451831340789795
+      },
+      {
+        "key": "card_flamingos_harold_toye_pink",
+        "screenshot": "media/gtavi/card_flamingos_harold_toye_pink.webp",
+        "x": 811.2525928652293,
+        "y": 3509.7977199427273,
+        "z": 6.695532866958053
+      },
+      {
+        "key": "card_flamingos_mateo_caballero_silver",
+        "screenshot": "media/gtavi/card_flamingos_mateo_caballero_silver.webp",
+        "x": -1126.2969831136813,
+        "y": 1352.764065405361,
+        "z": 6.078706979751587
+      },
+      {
+        "key": "card_flamingos_ulysses_whitlock_silver",
+        "screenshot": "media/gtavi/native_card_cfdb45fa.webp",
+        "x": -737.1249389648438,
+        "y": -1271.14208984375,
+        "z": 92.49515533447266
+      },
+      {
+        "key": "card_flamingos_angel_cienfuegos_pink",
+        "screenshot": "media/gtavi/native_card_15dd4bcb.webp",
+        "x": -5117.140550613403,
+        "y": -7348.573305130005,
+        "z": 4.808691740036011
+      },
+      {
+        "key": "card_flamingos_harold_toye_light_blue",
+        "screenshot": "media/gtavi/card_flamingos_harold_toye_light_blue.webp",
+        "x": -1218.0421142578125,
+        "y": -1859.137451171875,
+        "z": 2.973529100418091
+      },
+      {
+        "key": "card_flamingos_julian_cruz_silver",
+        "screenshot": "media/gtavi/native_card_8cffb5bf.webp",
+        "x": -4859.95947265625,
+        "y": -3421.336181640625,
+        "z": 10.772306442260742
+      },
+      {
+        "key": "card_flamingos_charlie_spears_standard",
+        "screenshot": "media/gtavi/native_card_cf7537e3.webp",
+        "x": -1252.2770000002347,
+        "y": 26.066499648499303,
+        "z": 2.863512098789215
+      }
+    ]
+  },
+  {
+    "key": "native_cards_swingers",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 24,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_swingers_blake_balls_silver",
+        "screenshot": "media/gtavi/card_swingers_blake_balls_silver.webp",
+        "x": -7161.784526591641,
+        "y": 455.6949967921506,
+        "z": 4.648954191684723
+      },
+      {
+        "key": "card_swingers_christian_freeman_deep_red",
+        "screenshot": "media/gtavi/native_card_ad78c423.webp",
+        "x": -830.791,
+        "y": 49.3497,
+        "z": 26.543148040771484
+      },
+      {
+        "key": "card_swingers_garth_buxton_standard",
+        "screenshot": "media/gtavi/native_card_afa41321.webp",
+        "x": -4746.74951171875,
+        "y": -3336.54833984375,
+        "z": 2.036374092102051
+      },
+      {
+        "key": "card_swingers_lalo_velasco_bronze",
+        "screenshot": "media/gtavi/native_card_a12d802f.webp",
+        "x": -3155.447265625,
+        "y": 4031.118408203125,
+        "z": 24.839799880981445
+      },
+      {
+        "key": "card_swingers_duke_king_silver",
+        "screenshot": "media/gtavi/native_card_dacfae14.webp",
+        "x": -4269.613334124511,
+        "y": -858.3416820170752,
+        "z": 5.28643798828125
+      },
+      {
+        "key": "card_swingers_ichiro_yamada_gold",
+        "screenshot": "media/gtavi/card_swingers_ichiro_yamada_gold.webp",
+        "x": 76.16734211976521,
+        "y": 3673.097162539766,
+        "z": 2.6595869391785527
+      },
+      {
+        "key": "card_swingers_christian_delgado_standard",
+        "screenshot": "media/gtavi/native_card_5ecd5d10.webp",
+        "x": -2533.47998046875,
+        "y": -4588.3701171875,
+        "z": 1.554260015487671
+      },
+      {
+        "key": "card_swingers_seo_jun_kim_standard",
+        "screenshot": "media/gtavi/card_swingers_seo_jun_kim_standard.webp",
+        "x": 1435.2501602172852,
+        "y": 1071.3329639434814,
+        "z": 13.08273458480835
+      },
+      {
+        "key": "card_swingers_blake_balls_gold",
+        "screenshot": "media/gtavi/native_card_855fa773.webp",
+        "x": -3258.607980449541,
+        "y": 4043.606823276352,
+        "z": 28.476312935352325
+      },
+      {
+        "key": "card_swingers_duke_king_deep_red",
+        "screenshot": "media/gtavi/native_card_0a211716.webp",
+        "x": -2626.848467045945,
+        "y": 4184.264831565752,
+        "z": 23.154308450073586
+      },
+      {
+        "key": "card_swingers_lalo_velasco_gold",
+        "screenshot": "media/gtavi/native_card_bd3486bd.webp",
+        "x": -6809.67317682322,
+        "y": -257.9492429190396,
+        "z": 2.4648430347442627
+      },
+      {
+        "key": "card_swingers_christian_freeman_silver",
+        "screenshot": "media/gtavi/native_card_dfdfbb20.webp",
+        "x": -6332.665079116821,
+        "y": 3969.6321215629578,
+        "z": 23.73440170288086
+      },
+      {
+        "key": "card_swingers_christian_freeman_navy_blue",
+        "screenshot": "media/gtavi/native_card_33e24a63.webp",
+        "x": -5126.582897186279,
+        "y": -3241.711754798889,
+        "z": 3.0105974674224854
+      },
+      {
+        "key": "card_swingers_steven_kendricks_standard",
+        "screenshot": "media/gtavi/card_swingers_steven_kendricks_standard.webp",
+        "x": 1894.1710098866092,
+        "y": 574.0196431074755,
+        "z": 35.456125259399414
+      },
+      {
+        "key": "card_swingers_mario_rugama_silver",
+        "screenshot": "media/gtavi/card_swingers_mario_rugama_silver.webp",
+        "x": -1269.8876328120996,
+        "y": 6359.7732665216545,
+        "z": 40.00026988983154
+      },
+      {
+        "key": "card_swingers_ichiro_yamada_bronze",
+        "screenshot": "media/gtavi/card_swingers_ichiro_yamada_bronze.webp",
+        "x": 550.1545875810582,
+        "y": 1055.5552174024363,
+        "z": 2.324599027633667
+      },
+      {
+        "key": "card_swingers_mario_rugama_navy_blue",
+        "screenshot": "media/gtavi/native_card_7bff2e99.webp",
+        "x": -137.24915669118062,
+        "y": 3353.420738809631,
+        "z": 3.868388056755066
+      },
+      {
+        "key": "card_swingers_ichiro_yamada_silver",
+        "screenshot": "media/gtavi/native_card_2703387e.webp",
+        "x": 235.9170722360198,
+        "y": -321.95428504502274,
+        "z": 4.012020111083984
+      },
+      {
+        "key": "card_swingers_juan_carlos_garcia_standard",
+        "screenshot": "media/gtavi/native_card_20736295.webp",
+        "x": -674.5115966796875,
+        "y": -170.27537536621094,
+        "z": 2.478677988052368
+      },
+      {
+        "key": "card_swingers_blake_balls_bronze",
+        "screenshot": "media/gtavi/card_swingers_blake_balls_bronze.webp",
+        "x": -1171.8604736328125,
+        "y": 7148.37548828125,
+        "z": 30.727882385253906
+      },
+      {
+        "key": "card_swingers_lalo_velasco_silver",
+        "screenshot": "media/gtavi/card_swingers_lalo_velasco_silver.webp",
+        "x": 1915.4301738489496,
+        "y": 393.28753412792355,
+        "z": 10.560023744406898
+      },
+      {
+        "key": "card_swingers_mario_rugama_deep_red",
+        "screenshot": "media/gtavi/card_swingers_mario_rugama_deep_red.webp",
+        "x": 1434.9079222679138,
+        "y": 1825.0530643463135,
+        "z": 11.337020874023438
+      },
+      {
+        "key": "card_swingers_duke_king_navy_blue",
+        "screenshot": "media/gtavi/native_card_ba057c5c.webp",
+        "x": -2340.20103263855,
+        "y": -3259.516269683838,
+        "z": 13.751739501953125
+      },
+      {
+        "key": "card_swingers_ricardo_zamudio_standard",
+        "x": -2765.4956599585953,
+        "y": 746.2289498218117,
+        "z": 3.72876638174057
+      }
+    ]
+  },
+  {
+    "key": "native_cards_penetrators",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 24,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_penetrators_dangelou_miles_standard",
+        "screenshot": "media/gtavi/card_penetrators_dangelou_miles_standard.webp",
+        "x": 255.30300903320312,
+        "y": 4001.801025390625,
+        "z": 9.868976593017578
+      },
+      {
+        "key": "card_penetrators_wenyen_deng_standard",
+        "screenshot": "media/gtavi/native_card_e3f4df6e.webp",
+        "x": -5135.99169921875,
+        "y": -3524.441162109375,
+        "z": 3.798340082168579
+      },
+      {
+        "key": "card_penetrators_lamont_berry_standard",
+        "screenshot": "media/gtavi/native_card_263f5855.webp",
+        "x": -1344.687010425344,
+        "y": 275.0587554225575,
+        "z": 1.7918319702148438
+      },
+      {
+        "key": "card_penetrators_dimitri_petrov_standard",
+        "screenshot": "media/gtavi/native_card_aab63b7d.webp",
+        "x": -1294.4156494140625,
+        "y": 3159.0654296875,
+        "z": 20.196115493774414
+      },
+      {
+        "key": "card_penetrators_rion_yapa_silver",
+        "screenshot": "media/gtavi/card_penetrators_rion_yapa_silver.webp",
+        "x": -917.0013039416195,
+        "y": 887.5928899527902,
+        "z": 3.5168700218200684
+      },
+      {
+        "key": "card_penetrators_noah_marcus_gold",
+        "screenshot": "media/gtavi/native_card_79a860b4.webp",
+        "x": -8096.647055562684,
+        "y": -6627.991941215783,
+        "z": 14.323272705078125
+      },
+      {
+        "key": "card_penetrators_rion_yapa_navy_blue",
+        "screenshot": "media/gtavi/card_penetrators_rion_yapa_navy_blue.webp",
+        "x": 1087.6058349609375,
+        "y": 2192.3837890625,
+        "z": 2.3108620643615723
+      },
+      {
+        "key": "card_penetrators_noah_marcus_bronze",
+        "screenshot": "media/gtavi/card_penetrators_noah_marcus_bronze.webp",
+        "x": 611.641418512993,
+        "y": 1219.4897441994117,
+        "z": 2.3194890485534643
+      },
+      {
+        "key": "card_penetrators_lev_volkov_silver",
+        "screenshot": "media/gtavi/card_penetrators_lev_volkov_silver.webp",
+        "x": -7330.137083845977,
+        "y": 521.1504907951529,
+        "z": 3.1660771031379698
+      },
+      {
+        "key": "card_penetrators_taylor_blanc_standard",
+        "screenshot": "media/gtavi/native_card_f1d4484b.webp",
+        "x": -1679.0606897419116,
+        "y": -2179.442090891017,
+        "z": 4.338907195495608
+      },
+      {
+        "key": "card_penetrators_asher_rodriguez_standard",
+        "screenshot": "media/gtavi/card_penetrators_asher_rodriguez_standard.webp",
+        "x": -955.9889526367188,
+        "y": -1091.042236328125,
+        "z": 21.78469467163086
+      },
+      {
+        "key": "card_penetrators_noah_marcus_silver",
+        "screenshot": "media/gtavi/native_card_445f338f.webp",
+        "x": -280.9775390625,
+        "y": -806.1763916015625,
+        "z": 10.925100326538086
+      },
+      {
+        "key": "card_penetrators_remy_herbert_silver",
+        "screenshot": "media/gtavi/native_card_f2cc2369.webp",
+        "x": -1140.5505615716982,
+        "y": 207.63753633627707,
+        "z": 5.414058179128915
+      },
+      {
+        "key": "card_penetrators_alexander_avain_navy_blue",
+        "screenshot": "media/gtavi/native_card_bfdb61e1.webp",
+        "x": -2578.936153615516,
+        "y": -3057.8059450743044,
+        "z": 10.987825274467468
+      },
+      {
+        "key": "card_penetrators_demario_richardson_gold",
+        "x": -6436.685352952265,
+        "y": 3064.5170058918347,
+        "z": 4.798653787902822
+      },
+      {
+        "key": "card_penetrators_remy_herbert_navy_blue",
+        "screenshot": "media/gtavi/card_penetrators_remy_herbert_navy_blue.webp",
+        "x": -7093.44903794629,
+        "y": 443.5808773179373,
+        "z": 5.261725902557373
+      },
+      {
+        "key": "card_penetrators_demario_richardson_bronze",
+        "screenshot": "media/gtavi/card_penetrators_demario_richardson_bronze.webp",
+        "x": -1322.711575320767,
+        "y": -895.9983865665703,
+        "z": 3.2065204843476414
+      },
+      {
+        "key": "card_penetrators_lev_volkov_bronze",
+        "screenshot": "media/gtavi/card_penetrators_lev_volkov_bronze.webp",
+        "x": -842.9876204170498,
+        "y": 1394.498083226374,
+        "z": 9.142989158630371
+      },
+      {
+        "key": "card_penetrators_alexander_avain_bright_orange",
+        "screenshot": "media/gtavi/card_penetrators_alexander_avain_bright_orange.webp",
+        "x": 1374.265625,
+        "y": 419.5458679199219,
+        "z": 8.332954406738281
+      },
+      {
+        "key": "card_penetrators_demario_richardson_silver",
+        "screenshot": "media/gtavi/card_penetrators_demario_richardson_silver.webp",
+        "x": 1708.2085205078124,
+        "y": 1169.2025165557861,
+        "z": 17.673632621765137
+      },
+      {
+        "key": "card_penetrators_alexander_avain_silver",
+        "screenshot": "media/gtavi/card_penetrators_alexander_avain_silver.webp",
+        "x": -756.9772098698195,
+        "y": 1245.6540581466827,
+        "z": 8.159715107725788
+      },
+      {
+        "key": "card_penetrators_remy_herbert_bright_orange",
+        "screenshot": "media/gtavi/native_card_69818e68.webp",
+        "x": -2777.55,
+        "y": -6437.45,
+        "z": 4.252989768981934
+      },
+      {
+        "key": "card_penetrators_rion_yapa_bright_orange",
+        "screenshot": "media/gtavi/card_penetrators_rion_yapa_bright_orange.webp",
+        "x": 748.7523334026337,
+        "y": 3265.732409954071,
+        "z": 3.573395252227783
+      },
+      {
+        "key": "card_penetrators_lev_volkov_gold",
+        "screenshot": "media/gtavi/card_penetrators_lev_volkov_gold.webp",
+        "x": 867.991455078125,
+        "y": 2401.09130859375,
+        "z": 3.410952091217041
+      }
+    ]
+  },
+  {
+    "key": "native_cards_clubfutbol",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 30,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_futbol_ayokunumi_kasimu_standard",
+        "screenshot": "media/gtavi/native_card_cbbb99ae.webp",
+        "x": -6838.052955627441,
+        "y": 3617.9342708587646,
+        "z": 6.962100505828857
+      },
+      {
+        "key": "card_futbol_anne_florence_teal",
+        "screenshot": "media/gtavi/native_card_50cdf5cf.webp",
+        "x": -843.0368772863122,
+        "y": -554.162837013754,
+        "z": 2.421075329903033
+      },
+      {
+        "key": "card_futbol_ellie_burke_teal",
+        "screenshot": "media/gtavi/native_card_13947c0a.webp",
+        "x": -1164.6471291505068,
+        "y": -201.2732339107201,
+        "z": 5.083434925414622
+      },
+      {
+        "key": "card_futbol_oskar_wolff_teal",
+        "screenshot": "media/gtavi/native_card_673ef516.webp",
+        "x": -36.87125015258789,
+        "y": 3235.869873046875,
+        "z": 2.9818780422210693
+      },
+      {
+        "key": "card_futbol_lupin_juarez_standard",
+        "x": -2166.911420622516,
+        "y": -5276.171524670353,
+        "z": 3.1889560222625732
+      },
+      {
+        "key": "card_futbol_renata_vasquez_dusty_pink",
+        "screenshot": "media/gtavi/card_futbol_renata_vasquez_dusty_pink.webp",
+        "x": -273.08002337646485,
+        "y": 2275.9400919342042,
+        "z": 15.32400369644165
+      },
+      {
+        "key": "card_futbol_emma_croydon_gold",
+        "screenshot": "media/gtavi/native_card_e31bef60.webp",
+        "x": -766.5482034683228,
+        "y": 412.66676330566406,
+        "z": 26.76875066757202
+      },
+      {
+        "key": "card_futbol_badge_bronze",
+        "screenshot": "media/gtavi/native_card_3828bd3a.webp",
+        "x": -590.5542602539062,
+        "y": -728.2965698242188,
+        "z": 13.686327934265137
+      },
+      {
+        "key": "card_futbol_emma_croydon_dusty_pink",
+        "screenshot": "media/gtavi/card_futbol_emma_croydon_dusty_pink.webp",
+        "x": 1606.1599124139175,
+        "y": 387.69424533843994,
+        "z": 3.770870896987617
+      },
+      {
+        "key": "card_futbol_gerry_northgate_standard",
+        "screenshot": "media/gtavi/card_futbol_gerry_northgate_standard.webp",
+        "x": 2159.335,
+        "y": -703.004,
+        "z": 5.365549564361572
+      },
+      {
+        "key": "card_futbol_anne_florence_dusty_pink",
+        "screenshot": "media/gtavi/native_card_e23e1294.webp",
+        "x": -195.1069244540656,
+        "y": -38.29329659904386,
+        "z": 3.2549579871069207
+      },
+      {
+        "key": "card_futbol_badge_silver",
+        "screenshot": "media/gtavi/card_futbol_badge_silver.webp",
+        "x": -3278.023986339569,
+        "y": 6307.640687465668,
+        "z": 354.2337877750397
+      },
+      {
+        "key": "card_futbol_ian_harris_silver",
+        "screenshot": "media/gtavi/card_futbol_ian_harris_silver.webp",
+        "x": 2179.921025390625,
+        "y": 685.8797973632812,
+        "z": 5.488677024841309
+      },
+      {
+        "key": "card_futbol_badge_dusty_pink",
+        "screenshot": "media/gtavi/card_futbol_badge_dusty_pink.webp",
+        "x": -2658.0148905186256,
+        "y": 463.4706989111243,
+        "z": 3.0927170966751873
+      },
+      {
+        "key": "card_futbol_badge_gold",
+        "x": -1877.4193065529676,
+        "y": 7022.589034989177,
+        "z": 53.20310974121094
+      },
+      {
+        "key": "card_futbol_leon_correo_gold",
+        "screenshot": "media/gtavi/native_card_4d3f38a3.webp",
+        "x": -6645.286698437484,
+        "y": -253.88460539793294,
+        "z": 9.080026745796204
+      },
+      {
+        "key": "card_futbol_ian_harris_dusty_pink",
+        "screenshot": "media/gtavi/card_futbol_ian_harris_dusty_pink.webp",
+        "x": 1508.2172568313383,
+        "y": 1166.5125003758596,
+        "z": 15.134800957275388
+      },
+      {
+        "key": "card_futbol_leon_correo_dusty_pink",
+        "screenshot": "media/gtavi/card_futbol_leon_correo_dusty_pink.webp",
+        "x": 1141.5419273103892,
+        "y": 2312.371818931455,
+        "z": 4.873583078384399
+      },
+      {
+        "key": "card_futbol_ian_harris_gold",
+        "screenshot": "media/gtavi/card_futbol_ian_harris_gold.webp",
+        "x": 168.5423162969559,
+        "y": 2411.674781217112,
+        "z": 3.2890419960021973
+      },
+      {
+        "key": "card_futbol_emma_croydon_silver",
+        "screenshot": "media/gtavi/card_futbol_emma_croydon_silver.webp",
+        "x": 149.7430205494465,
+        "y": 3564.066663530207,
+        "z": 3.7513840198516846
+      },
+      {
+        "key": "card_futbol_leon_correo_silver",
+        "screenshot": "media/gtavi/card_futbol_leon_correo_silver.webp",
+        "x": -1372.1466064453125,
+        "y": -2331.98095703125,
+        "z": 4.881597995758057
+      },
+      {
+        "key": "card_futbol_ellie_burke_dusty_pink",
+        "screenshot": "media/gtavi/native_card_d0a624a5.webp",
+        "x": -2042.6200188489017,
+        "y": 2844.0229792585087,
+        "z": 20.803485870361328
+      },
+      {
+        "key": "card_futbol_sue_prettyman_standard",
+        "screenshot": "media/gtavi/native_card_f10cc09c.webp",
+        "x": -1739.8822021484375,
+        "y": -1878.322509765625,
+        "z": 5.035549163818359,
+        "mapAnchor": {
+          "x": -1739.8822021484375,
+          "y": -1879.822509765625,
+          "z": 5.035549163818359
+        }
+      },
+      {
+        "key": "card_futbol_ellie_burke_silver",
+        "screenshot": "media/gtavi/native_card_42343ab7.webp",
+        "x": -3254.0450986696046,
+        "y": 4058.96085498487,
+        "z": 28.797469744458795
+      },
+      {
+        "key": "card_futbol_renata_vasquez_silver",
+        "screenshot": "media/gtavi/native_card_da632e8f.webp",
+        "x": -2206.05908203125,
+        "y": -2307.467529296875,
+        "z": 3.4555280208587646
+      },
+      {
+        "key": "card_futbol_oskar_wolff_silver",
+        "screenshot": "media/gtavi/card_futbol_oskar_wolff_silver.webp",
+        "x": 1545.36,
+        "y": 1600.79,
+        "z": 4.5691423416137695
+      },
+      {
+        "key": "card_futbol_oskar_wolff_dusty_pink",
+        "screenshot": "media/gtavi/card_futbol_oskar_wolff_dusty_pink.webp",
+        "x": -6655.096556261319,
+        "y": 601.3120824852787,
+        "z": 5.419981061935425
+      },
+      {
+        "key": "card_futbol_renata_vasquez_teal",
+        "screenshot": "media/gtavi/native_card_c30be253.webp",
+        "x": -6190.4345703125,
+        "y": -618.990478515625,
+        "z": 5.436995983123779
+      },
+      {
+        "key": "card_futbol_anne_florence_silver",
+        "screenshot": "media/gtavi/native_card_88b7b6d9.webp",
+        "x": 1186.018,
+        "y": -1506.93,
+        "z": 4.43459279120434
+      },
+      {
+        "key": "card_futbol_badge_teal",
+        "screenshot": "media/gtavi/card_futbol_badge_teal.webp",
+        "x": -866.5065407164914,
+        "y": 1584.2808349989418,
+        "z": 5.361560094757762
+      }
+    ]
+  },
+  {
+    "key": "native_cards_bywrestling",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 12,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_wrestling_chico_bonez_standard",
+        "screenshot": "media/gtavi/native_card_cce23291.webp",
+        "x": -2818.055419921875,
+        "y": -3339.3095703125,
+        "z": 4.801324844360352
+      },
+      {
+        "key": "card_wrestling_shovel_standard",
+        "screenshot": "media/gtavi/native_card_905b2dc8.webp",
+        "x": -7610.876587015698,
+        "y": 3023.7083071681354,
+        "z": 1.9747179746627808
+      },
+      {
+        "key": "card_wrestling_chrissy_deangelo_standard",
+        "screenshot": "media/gtavi/card_wrestling_chrissy_deangelo_standard.webp",
+        "x": -2817.774350715548,
+        "y": 6153.691238623969,
+        "z": 179.21277689064945
+      },
+      {
+        "key": "card_wrestling_cherry_o_glade_standard",
+        "screenshot": "media/gtavi/native_card_627feb34.webp",
+        "x": -3921.88134765625,
+        "y": -2104.394287109375,
+        "z": 24.762388229370117
+      },
+      {
+        "key": "card_wrestling_danny_mclean_standard",
+        "screenshot": "media/gtavi/native_card_341ce88d.webp",
+        "x": -4361.09033203125,
+        "y": -3070.0078125,
+        "z": 1.8044010400772095
+      },
+      {
+        "key": "card_wrestling_luke_x_standard",
+        "screenshot": "media/gtavi/card_wrestling_luke_x_standard.webp",
+        "x": -5621.135195390319,
+        "y": 6307.659758712371,
+        "z": 87.41423034667969
+      },
+      {
+        "key": "card_wrestling_judas_sterling_standard",
+        "screenshot": "media/gtavi/native_card_4cb81f91.webp",
+        "x": 580.8037786483765,
+        "y": -1832.3008298873901,
+        "z": 16.85983371734619
+      },
+      {
+        "key": "card_wrestling_blood_smith_standard",
+        "screenshot": "media/gtavi/native_card_133604f0.webp",
+        "x": -5470.857421875,
+        "y": 4847.866725087166,
+        "z": 1.739365816116333
+      },
+      {
+        "key": "card_wrestling_katie_k_standard",
+        "screenshot": "media/gtavi/card_wrestling_katie_k_standard.webp",
+        "x": -1483.47,
+        "y": 881.985,
+        "z": 25.447679206693152
+      },
+      {
+        "key": "card_wrestling_lheavy_standard",
+        "screenshot": "media/gtavi/native_card_4de89038.webp",
+        "x": -5255.635553587685,
+        "y": -2894.54735128271,
+        "z": 2.440392851829529
+      },
+      {
+        "key": "card_wrestling_jd_wild_standard",
+        "screenshot": "media/gtavi/native_card_4f1062af.webp",
+        "x": -2955.8876953125,
+        "y": -4079.450927734375,
+        "z": 1.5771349668502808
+      },
+      {
+        "key": "card_wrestling_axel_hughes_standard",
+        "screenshot": "media/gtavi/native_card_c0216890.webp",
+        "x": -3071.0830078125,
+        "y": 4027.75146484375,
+        "z": 22.995393753051758
+      }
+    ]
+  },
+  {
+    "key": "native_cards_hooker",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 24,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_top_hooker_kalvyn_standard",
+        "screenshot": "media/gtavi/card_top_hooker_kalvyn_standard.webp",
+        "x": 1738.9660000001313,
+        "y": -35.15117040858604,
+        "z": 5.751734913399648
+      },
+      {
+        "key": "card_top_hooker_kalisha_bronze",
+        "screenshot": "media/gtavi/card_top_hooker_kalisha_bronze.webp",
+        "x": -2679.983642578125,
+        "y": 6541.58740234375,
+        "z": 174.17691040039062
+      },
+      {
+        "key": "card_top_hooker_boris_silver",
+        "screenshot": "media/gtavi/card_top_hooker_boris_silver.webp",
+        "x": -1048.443700605774,
+        "y": 6222.903237412262,
+        "z": 45.85736221923828
+      },
+      {
+        "key": "card_top_hooker_kalisha_gold",
+        "screenshot": "media/gtavi/native_card_5d52749e.webp",
+        "x": -6350.60009765625,
+        "y": -25.70159912109375,
+        "z": 53.355228424072266
+      },
+      {
+        "key": "card_top_hooker_sapphire_silver",
+        "screenshot": "media/gtavi/card_top_hooker_sapphire_silver.webp",
+        "x": -3812.63818359375,
+        "y": 7694.48095703125,
+        "z": 99.31954193115234
+      },
+      {
+        "key": "card_top_hooker_beverly_bronze",
+        "screenshot": "media/gtavi/native_card_9243f182.webp",
+        "x": -2064.5507777186967,
+        "y": 3311.2961335003256,
+        "z": 116.50706100463867
+      },
+      {
+        "key": "card_top_hooker_boris_bronze",
+        "screenshot": "media/gtavi/card_top_hooker_boris_bronze.webp",
+        "x": 935.4363055427109,
+        "y": 2916.494607871174,
+        "z": 5.57000278747546
+      },
+      {
+        "key": "card_top_hooker_beverly_silver",
+        "screenshot": "media/gtavi/native_card_f694607c.webp",
+        "x": -2950.1093405354427,
+        "y": -1693.7724293095494,
+        "z": 1.9319620076566935
+      },
+      {
+        "key": "card_top_hooker_crystal_standard",
+        "screenshot": "media/gtavi/card_top_hooker_crystal_standard.webp",
+        "x": -3730.9723464678973,
+        "y": 5603.712595437653,
+        "z": 74.45888183638453
+      },
+      {
+        "key": "card_top_hooker_drake_silver",
+        "screenshot": "media/gtavi/native_card_2d2fae79.webp",
+        "x": -2229.69921875,
+        "y": -6350.05517578125,
+        "z": 0.9123160243034363
+      },
+      {
+        "key": "card_top_hooker_angel_bronze",
+        "screenshot": "media/gtavi/native_card_ddb90a80.webp",
+        "x": -9278.961460113525,
+        "y": 3916.1880116462708,
+        "z": 2.921384572982788
+      },
+      {
+        "key": "card_top_hooker_sapphire_gold",
+        "screenshot": "media/gtavi/native_card_192e1dd8.webp",
+        "x": -5110.025390625,
+        "y": -2425.71435546875,
+        "z": 12.809941291809082
+      },
+      {
+        "key": "card_top_hooker_chastity_standard",
+        "screenshot": "media/gtavi/card_top_hooker_chastity_standard.webp",
+        "relatedMarkerKey": "card_top_hooker_chastity_standard_02",
+        "x": -1168.2800335318,
+        "y": -702.8948013084912,
+        "z": 3.5514102604082476
+      },
+      {
+        "key": "card_top_hooker_chastity_standard_02",
+        "relatedMarkerKey": "card_top_hooker_chastity_standard",
+        "x": -189.10718919930065,
+        "y": 2026.8848198771254,
+        "z": 2.959417939186096
+      },
+      {
+        "key": "card_top_hooker_sapphire_bronze",
+        "screenshot": "media/gtavi/native_card_4050b116.webp",
+        "x": -3762.1402294622894,
+        "y": 4212.4077134251975,
+        "z": 44.3533864365163
+      },
+      {
+        "key": "card_top_hooker_diego_standard",
+        "screenshot": "media/gtavi/native_card_2bf4af29.webp",
+        "x": -784.6097197004904,
+        "y": -739.690643524707,
+        "z": 8.173791036009789
+      },
+      {
+        "key": "card_top_hooker_angel_silver",
+        "screenshot": "media/gtavi/native_card_81c6da2c.webp",
+        "x": -4755.835431575775,
+        "y": -1752.3032360076904,
+        "z": 17.661027908325195
+      },
+      {
+        "key": "card_top_hooker_bambi_standard",
+        "screenshot": "media/gtavi/card_top_hooker_bambi_standard.webp",
+        "x": 1352.7940710977075,
+        "y": 598.2768150645862,
+        "z": 4.989171981811523
+      },
+      {
+        "key": "card_top_hooker_boris_gold",
+        "screenshot": "media/gtavi/native_card_2a4de7b5.webp",
+        "x": -3432.22021484375,
+        "y": -2369.482666015625,
+        "z": 2.465522050857544
+      },
+      {
+        "key": "card_top_hooker_drake_gold",
+        "screenshot": "media/gtavi/card_top_hooker_drake_gold.webp",
+        "x": -3872.682123184204,
+        "y": 7918.6088807582855,
+        "z": 107.85560607910156
+      },
+      {
+        "key": "card_top_hooker_kalisha_silver",
+        "screenshot": "media/gtavi/card_top_hooker_kalisha_silver.webp",
+        "x": -4469.200207916259,
+        "y": 8211.821293568612,
+        "z": 3.543854334831238
+      },
+      {
+        "key": "card_top_hooker_drake_bronze",
+        "screenshot": "media/gtavi/card_top_hooker_drake_bronze.webp",
+        "x": -4753.563784139808,
+        "y": 5467.440663989782,
+        "z": 98.53595733642578
+      },
+      {
+        "key": "card_top_hooker_skyla_standard",
+        "screenshot": "media/gtavi/card_top_hooker_skyla_standard.webp",
+        "x": -1130.29931640625,
+        "y": -977.135498046875,
+        "z": 1.4429620504379272
+      },
+      {
+        "key": "card_top_hooker_angel_gold",
+        "screenshot": "media/gtavi/card_top_hooker_angel_gold.webp",
+        "x": 238.6844957417642,
+        "y": 1248.444000526941,
+        "z": 12.753418792551646
+      },
+      {
+        "key": "card_top_hooker_beverly_gold",
+        "screenshot": "media/gtavi/native_card_b071fa32.webp",
+        "x": -7992.873914702068,
+        "y": -5407.37352559701,
+        "z": 1.2500185754453417
+      }
+    ]
+  },
+  {
+    "key": "native_cards_ratface",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 36,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_ratface_todd_lang_maroon",
+        "screenshot": "media/gtavi/card_ratface_todd_lang_maroon.webp",
+        "x": -405.7846374511719,
+        "y": 4285.283203125,
+        "z": 3.750430107116699
+      },
+      {
+        "key": "card_ratface_todd_lang_purple",
+        "screenshot": "media/gtavi/card_ratface_todd_lang_purple.webp",
+        "x": -117.06460531371758,
+        "y": 5257.4448793212,
+        "z": 39.505533631625774
+      },
+      {
+        "key": "card_ratface_wokester_purple",
+        "screenshot": "media/gtavi/card_ratface_wokester_purple.webp",
+        "x": -831.6415745069783,
+        "y": 1713.4591379186404,
+        "z": 5.542216850328259
+      },
+      {
+        "key": "card_ratface_illuminaughty_blue",
+        "screenshot": "media/gtavi/native_card_2ffc0d8f.webp",
+        "x": -2743.606910754797,
+        "y": -3169.2283953679043,
+        "z": 8.431862221099436
+      },
+      {
+        "key": "card_ratface_silver_age_betrayal_blue",
+        "screenshot": "media/gtavi/card_ratface_silver_age_betrayal_blue.webp",
+        "x": 1604.5567775669324,
+        "y": 113.86816239219127,
+        "z": 3.4868080615997314
+      },
+      {
+        "key": "card_ratface_diddler_purple",
+        "screenshot": "media/gtavi/card_ratface_diddler_purple.webp",
+        "x": -678.8794800669516,
+        "y": 852.6395970335741,
+        "z": 18.96182084083557
+      },
+      {
+        "key": "card_ratface_swallow_purple",
+        "x": -6760.143079184562,
+        "y": 3797.2160511796715,
+        "z": 3.6114389896392822
+      },
+      {
+        "key": "card_ratface_swallow_maroon",
+        "screenshot": "media/gtavi/card_ratface_swallow_maroon.webp",
+        "x": -2208.0302734375,
+        "y": 153.7930145263672,
+        "z": 13.239030838012695
+      },
+      {
+        "key": "card_ratface_wokester_maroon",
+        "screenshot": "media/gtavi/native_card_b6e7969f.webp",
+        "x": -4849.0034298726905,
+        "y": -3369.8469263746874,
+        "z": 2.19566011428833
+      },
+      {
+        "key": "card_ratface_disastrous_duo_maroon",
+        "screenshot": "media/gtavi/native_card_7a2ad505.webp",
+        "x": -6981.6298828125,
+        "y": 926.6563720703125,
+        "z": 2.6013829708099365
+      },
+      {
+        "key": "card_ratface_diddler_maroon",
+        "screenshot": "media/gtavi/native_card_b994ccef.webp",
+        "x": -5899.49072265625,
+        "y": -67.40203094482422,
+        "z": 13.288641929626465
+      },
+      {
+        "key": "card_ratface_death_of_swallow_purple",
+        "screenshot": "media/gtavi/card_ratface_death_of_swallow_purple.webp",
+        "x": -644.6749367565565,
+        "y": 657.7250366210938,
+        "z": 5.7721357345581055
+      },
+      {
+        "key": "card_ratface_silver_age_betrayal_purple",
+        "screenshot": "media/gtavi/native_card_f6895f6b.webp",
+        "x": -4482.764205563581,
+        "y": -3038.6994367599177,
+        "z": 3.357105016708374
+      },
+      {
+        "key": "card_ratface_ifred_maroon",
+        "screenshot": "media/gtavi/native_card_bc824dfc.webp",
+        "x": -4912.27734375,
+        "y": -2879.07470703125,
+        "z": 4.593286991119385
+      },
+      {
+        "key": "card_ratface_ratface_maroon",
+        "screenshot": "media/gtavi/card_ratface_ratface_maroon.webp",
+        "x": -7481.542944908142,
+        "y": 352.50865030288696,
+        "z": 4.668214797973633
+      },
+      {
+        "key": "card_ratface_the_ratster_blue",
+        "screenshot": "media/gtavi/card_ratface_the_ratster_blue.webp",
+        "x": -6837.748486648382,
+        "y": 545.6498202790435,
+        "z": 2.580537974834442
+      },
+      {
+        "key": "card_ratface_captain_kreuks_maroon",
+        "screenshot": "media/gtavi/native_card_aaf44d24.webp",
+        "x": -992.2563429373813,
+        "y": -4033.9433552439323,
+        "z": 1.989179560541466
+      },
+      {
+        "key": "card_ratface_silver_age_betrayal_maroon",
+        "screenshot": "media/gtavi/native_card_8e68a5d2.webp",
+        "x": -6777.0078125,
+        "y": -1043.54833984375,
+        "z": 4.197166919708252
+      },
+      {
+        "key": "card_ratface_captain_kreuks_blue",
+        "screenshot": "media/gtavi/card_ratface_captain_kreuks_blue.webp",
+        "x": -1064.07919999992,
+        "y": 1477.7079402277013,
+        "z": 35.81
+      },
+      {
+        "key": "card_ratface_ifred_blue",
+        "screenshot": "media/gtavi/native_card_6d5f84e8.webp",
+        "x": -24.970515251159668,
+        "y": 96.19099617004395,
+        "z": 6.114066123962402
+      },
+      {
+        "key": "card_ratface_the_ratster_purple",
+        "screenshot": "media/gtavi/native_card_1012f014.webp",
+        "x": -3838.1192474365234,
+        "y": 1638.7053027153015,
+        "z": 27.625224113464355
+      },
+      {
+        "key": "card_ratface_swallow_blue",
+        "screenshot": "media/gtavi/card_ratface_swallow_blue.webp",
+        "x": -1418.9354248046875,
+        "y": -1246.166015625,
+        "z": 3.900938034057617
+      },
+      {
+        "key": "card_ratface_death_of_swallow_maroon",
+        "screenshot": "media/gtavi/native_card_08c8f7c2.webp",
+        "x": -1871.9434814453125,
+        "y": -1921.990966796875,
+        "z": 5.497799873352051
+      },
+      {
+        "key": "card_ratface_ifred_purple",
+        "screenshot": "media/gtavi/card_ratface_ifred_purple.webp",
+        "x": -2652.140435439457,
+        "y": 640.249107410746,
+        "z": 3.686529576778412
+      },
+      {
+        "key": "card_ratface_todd_lang_blue",
+        "screenshot": "media/gtavi/card_ratface_todd_lang_blue.webp",
+        "x": -1112.325264218053,
+        "y": -875.0252746928301,
+        "z": 2.1761437374041264
+      },
+      {
+        "key": "card_ratface_ratface_blue",
+        "screenshot": "media/gtavi/native_card_dd3d61eb.webp",
+        "x": -3559.12109375,
+        "y": -2861.45263671875,
+        "z": 3.2398500442504883
+      },
+      {
+        "key": "card_ratface_disastrous_duo_purple",
+        "screenshot": "media/gtavi/native_card_6940ca38.webp",
+        "x": -5620.4482421875,
+        "y": 156.54701232910156,
+        "z": 3.273387908935547
+      },
+      {
+        "key": "card_ratface_disastrous_duo_blue",
+        "screenshot": "media/gtavi/native_card_e1d7e82f.webp",
+        "x": -3197.031527042389,
+        "y": 4072.2800159454346,
+        "z": 35.71299481391907
+      },
+      {
+        "key": "card_ratface_wokester_blue",
+        "screenshot": "media/gtavi/native_card_5c5ff1a6.webp",
+        "x": -2934.891644716263,
+        "y": -6393.660366535187,
+        "z": 3.470372796058655
+      },
+      {
+        "key": "card_ratface_illuminaughty_maroon",
+        "screenshot": "media/gtavi/card_ratface_illuminaughty_maroon.webp",
+        "x": -362.42,
+        "y": 1827.8,
+        "z": 7.451677680015564
+      },
+      {
+        "key": "card_ratface_the_ratster_maroon",
+        "screenshot": "media/gtavi/card_ratface_the_ratster_maroon.webp",
+        "x": -1318.2777960900253,
+        "y": 6934.0618790719855,
+        "z": 15.240737915039062
+      },
+      {
+        "key": "card_ratface_death_of_swallow_blue",
+        "screenshot": "media/gtavi/native_card_6e1772d4.webp",
+        "x": -2576.35,
+        "y": -6290.43,
+        "z": 7.515921115875244
+      },
+      {
+        "key": "card_ratface_illuminaughty_purple",
+        "screenshot": "media/gtavi/native_card_15b41cd5.webp",
+        "x": -1497.5533292666364,
+        "y": 2985.7778927103013,
+        "z": 15.984927833080292
+      },
+      {
+        "key": "card_ratface_captain_kreuks_purple",
+        "screenshot": "media/gtavi/card_ratface_captain_kreuks_purple.webp",
+        "x": -1178.76,
+        "y": 1368.59,
+        "z": 4.2398313789437445
+      },
+      {
+        "key": "card_ratface_diddler_blue",
+        "screenshot": "media/gtavi/native_card_9f0d8320.webp",
+        "x": 556.0574340820312,
+        "y": -1852.9393310546875,
+        "z": 1.9706130027770996
+      },
+      {
+        "key": "card_ratface_ratface_purple",
+        "screenshot": "media/gtavi/card_ratface_ratface_purple.webp",
+        "x": -1173.2043849754334,
+        "y": 7188.2416734695435,
+        "z": 31.861558846473695
+      }
+    ]
+  },
+  {
+    "key": "native_cards_amhero",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 36,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_americas_hero_right_wing_red",
+        "screenshot": "media/gtavi/native_card_9da2089c.webp",
+        "x": -4099.836673265501,
+        "y": -2358.6595242846483,
+        "z": 27.31633640098572
+      },
+      {
+        "key": "card_americas_hero_right_wing_red_02",
+        "screenshot": "media/gtavi/card_americas_hero_right_wing_red_02.webp",
+        "x": -468.42430325630204,
+        "y": 1236.2004819877357,
+        "z": 3.698662471805549
+      },
+      {
+        "key": "card_americas_hero_great_uncle_sam_red",
+        "screenshot": "media/gtavi/card_americas_hero_great_uncle_sam_red.webp",
+        "x": 1653.7447084319592,
+        "y": 1736.880172685537,
+        "z": 3.2215169933776906
+      },
+      {
+        "key": "card_americas_hero_red_white_boom_blue",
+        "screenshot": "media/gtavi/card_americas_hero_red_white_boom_blue.webp",
+        "x": -1857.176025390625,
+        "y": 446.0478820800781,
+        "z": 8.14673137664795
+      },
+      {
+        "key": "card_americas_hero_right_wing_blue",
+        "screenshot": "media/gtavi/native_card_4ce552cf.webp",
+        "x": -5937.302282626389,
+        "y": 1443.996222167542,
+        "z": 81.01675033569336
+      },
+      {
+        "key": "card_americas_hero_they_red",
+        "screenshot": "media/gtavi/card_americas_hero_they_red.webp",
+        "x": -2824.1843916989383,
+        "y": 551.2934464342949,
+        "z": 19.952449798583984
+      },
+      {
+        "key": "card_americas_hero_immigrantasma_blue",
+        "screenshot": "media/gtavi/native_card_5c8e41ce.webp",
+        "x": -2989.563871860504,
+        "y": 4244.631875514984,
+        "z": 92.00994491577148
+      },
+      {
+        "key": "card_americas_hero_right_vs_left_red",
+        "screenshot": "media/gtavi/native_card_61928faa.webp",
+        "x": -6552.975112915039,
+        "y": 3225.615015029907,
+        "z": 3.682586908340454
+      },
+      {
+        "key": "card_americas_hero_the_educated_woman_blue",
+        "screenshot": "media/gtavi/card_americas_hero_the_educated_woman_blue.webp",
+        "x": -774.2652831488998,
+        "y": 660.4405497147142,
+        "z": 2.881873905658722
+      },
+      {
+        "key": "card_americas_hero_great_uncle_sam_white",
+        "screenshot": "media/gtavi/native_card_9a2458bb.webp",
+        "x": -2454.338785171509,
+        "y": 4219.11328125,
+        "z": 23.638212203979492
+      },
+      {
+        "key": "card_americas_hero_right_wings_truck_white",
+        "screenshot": "media/gtavi/native_card_c8ea9878.webp",
+        "x": -2863.400390625,
+        "y": -1576.392333984375,
+        "z": 2.6631040573120117
+      },
+      {
+        "key": "card_americas_hero_president_quinn_blue",
+        "screenshot": "media/gtavi/card_americas_hero_president_quinn_blue.webp",
+        "x": -1846.9895996563646,
+        "y": 7615.42751653839,
+        "z": 52.598520278930664
+      },
+      {
+        "key": "card_americas_hero_they_blue",
+        "screenshot": "media/gtavi/native_card_a31a4dd7.webp",
+        "x": -1062.140329360962,
+        "y": 216.77800798416138,
+        "z": 2.231672041778438
+      },
+      {
+        "key": "card_americas_hero_red_white_boom_red",
+        "screenshot": "media/gtavi/native_card_8dfec2d8.webp",
+        "x": -4008.9446279118106,
+        "y": 2124.4342906036613,
+        "z": 5.00034187361598
+      },
+      {
+        "key": "card_americas_hero_right_vs_left_blue",
+        "screenshot": "media/gtavi/native_card_f55317af.webp",
+        "x": -4986.494140625,
+        "y": -3290.142822265625,
+        "z": 2.362173080444336
+      },
+      {
+        "key": "card_americas_hero_red_white_boom_white",
+        "screenshot": "media/gtavi/native_card_cd135d16.webp",
+        "x": -6380.614305652766,
+        "y": 4198.927272225607,
+        "z": 13.911277235019952
+      },
+      {
+        "key": "card_americas_hero_right_vs_left_white",
+        "screenshot": "media/gtavi/card_americas_hero_right_vs_left_white.webp",
+        "x": -1428.5437126167403,
+        "y": 6812.553244317817,
+        "z": 33.28142166137695
+      },
+      {
+        "key": "card_americas_hero_president_quinn_red",
+        "screenshot": "media/gtavi/native_card_9ac312b5.webp",
+        "x": -2947.78125,
+        "y": -3148.30126953125,
+        "z": 16.738618850708008
+      },
+      {
+        "key": "card_americas_hero_right_wing_white",
+        "screenshot": "media/gtavi/card_americas_hero_right_wing_white.webp",
+        "x": -3157.033935464886,
+        "y": 6965.1736137950365,
+        "z": 140.1512453610897
+      },
+      {
+        "key": "card_americas_hero_the_educated_woman_white",
+        "screenshot": "media/gtavi/native_card_71eaf1c2.webp",
+        "x": -2341.3282961785385,
+        "y": -5640.329694666911,
+        "z": 3.080850899219513
+      },
+      {
+        "key": "card_americas_hero_president_blunt_blue",
+        "screenshot": "media/gtavi/native_card_776dea32.webp",
+        "x": -6250.59423828125,
+        "y": 4745.0546875,
+        "z": 5.766532897949219
+      },
+      {
+        "key": "card_americas_hero_burning_desire_white",
+        "screenshot": "media/gtavi/card_americas_hero_burning_desire_white.webp",
+        "x": -64.88893085665109,
+        "y": 3662.9487807023065,
+        "z": 4.862441897392273
+      },
+      {
+        "key": "card_americas_hero_immigrantasma_red",
+        "screenshot": "media/gtavi/native_card_1f9efe8f.webp",
+        "x": -5245.818267718161,
+        "y": -7310.680714268119,
+        "z": 2.1426847930037827
+      },
+      {
+        "key": "card_americas_hero_immigrantasma_white",
+        "screenshot": "media/gtavi/card_americas_hero_immigrantasma_white.webp",
+        "x": -869.5190565380867,
+        "y": 1568.5664580095797,
+        "z": 4.478401184082031
+      },
+      {
+        "key": "card_americas_hero_they_white",
+        "screenshot": "media/gtavi/card_americas_hero_they_white.webp",
+        "x": -1414.0524778434924,
+        "y": -1957.8959681778174,
+        "z": 4.110716950744973
+      },
+      {
+        "key": "card_americas_hero_president_quinn_white",
+        "screenshot": "media/gtavi/card_americas_hero_president_quinn_white.webp",
+        "x": -4751.873610446578,
+        "y": 5972.14157095634,
+        "z": 227.9903564453125
+      },
+      {
+        "key": "card_americas_hero_flamer_blue",
+        "screenshot": "media/gtavi/native_card_0de8779b.webp",
+        "x": 1.856793999671936,
+        "y": -1440.320068359375,
+        "z": 2.1836531162261963
+      },
+      {
+        "key": "card_americas_hero_burning_desire_red",
+        "screenshot": "media/gtavi/card_americas_hero_burning_desire_red.webp",
+        "x": -6621.1387109375,
+        "y": 493.88219970703125,
+        "z": 19.843418411254884
+      },
+      {
+        "key": "card_americas_hero_president_blunt_white",
+        "screenshot": "media/gtavi/card_americas_hero_president_blunt_white.webp",
+        "x": -6864.061664962768,
+        "y": 622.8152587127686,
+        "z": 2.073424024581909
+      },
+      {
+        "key": "card_americas_hero_right_wings_truck_red",
+        "screenshot": "media/gtavi/native_card_8233cd45.webp",
+        "x": -3974.8671275270453,
+        "y": 4994.960580599235,
+        "z": 33.200456619262695
+      },
+      {
+        "key": "card_americas_hero_the_educated_woman_red",
+        "screenshot": "media/gtavi/card_americas_hero_the_educated_woman_red.webp",
+        "x": -256.43,
+        "y": 1773.82,
+        "z": 7.549196243286133
+      },
+      {
+        "key": "card_americas_hero_great_uncle_sam_blue",
+        "screenshot": "media/gtavi/card_americas_hero_great_uncle_sam_blue.webp",
+        "x": -2463.64892578125,
+        "y": 5863.05322265625,
+        "z": 68.2591781616211
+      },
+      {
+        "key": "card_americas_hero_president_blunt_red",
+        "screenshot": "media/gtavi/native_card_a267245f.webp",
+        "x": -6231.398441314697,
+        "y": 3325.9338495731354,
+        "z": 50.02970242500305
+      },
+      {
+        "key": "card_americas_hero_right_wings_truck_blue",
+        "screenshot": "media/gtavi/native_card_a6eea6bc.webp",
+        "x": -2996.25439453125,
+        "y": 4649.04150390625,
+        "z": 24.183679580688477
+      },
+      {
+        "key": "card_americas_hero_flamer_red",
+        "screenshot": "media/gtavi/card_americas_hero_flamer_red.webp",
+        "x": -5600.179617874145,
+        "y": 6852.683831466675,
+        "z": 12.314404088020325
+      },
+      {
+        "key": "card_americas_hero_flamer_white",
+        "screenshot": "media/gtavi/native_card_dd120c4f.webp",
+        "x": -4050.2529296875,
+        "y": -3054.2841796875,
+        "z": 5.579660892486572
+      },
+      {
+        "key": "card_americas_hero_burning_desire_blue",
+        "screenshot": "media/gtavi/native_card_fb848249.webp",
+        "x": -2661.0057830595597,
+        "y": 4165.610219095489,
+        "z": 23.538509368896484
+      }
+    ]
+  },
+  {
+    "key": "native_cards_eduni",
+    "group": "collectible_cards",
+    "icon": "jack_of_hearts_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 36,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "card_ed_comics_capsule_light_blue",
+        "screenshot": "media/gtavi/card_ed_comics_capsule_light_blue.webp",
+        "x": -1118.177001953125,
+        "y": -992.02001953125,
+        "z": 1.7730740308761597
+      },
+      {
+        "key": "card_ed_comics_capsule_pink",
+        "screenshot": "media/gtavi/native_card_43f750a4.webp",
+        "x": -3063.7535984516144,
+        "y": 3866.2957253456116,
+        "z": 21.58048059279099
+      },
+      {
+        "key": "card_ed_comics_fornicator_orange",
+        "screenshot": "media/gtavi/native_card_eeb227a7.webp",
+        "x": -5322.397149499757,
+        "y": 1086.6571807966136,
+        "z": 56.92340068787474
+      },
+      {
+        "key": "card_ed_comics_vaccerine_light_blue",
+        "screenshot": "media/gtavi/native_card_e8031239.webp",
+        "x": -2405.5441546440125,
+        "y": -3391.472650527954,
+        "z": 25.336265087127686
+      },
+      {
+        "key": "card_ed_comics_general_surgeon_orange",
+        "screenshot": "media/gtavi/native_card_f96fde74.webp",
+        "x": -3285.43284953623,
+        "y": -2964.7645851899483,
+        "z": 8.53928291797638
+      },
+      {
+        "key": "card_ed_comics_ratface_gold",
+        "screenshot": "media/gtavi/card_ed_comics_ratface_gold.webp",
+        "x": 1482.0714544468212,
+        "y": 412.9498876946667,
+        "z": 45.68758015473929
+      },
+      {
+        "key": "card_ed_comics_diagnosis_orange",
+        "screenshot": "media/gtavi/native_card_c6d35567.webp",
+        "x": -2649.3212890625,
+        "y": -4723.96728515625,
+        "z": 11.573393821716309
+      },
+      {
+        "key": "card_ed_comics_dr_placebo_pink",
+        "screenshot": "media/gtavi/card_ed_comics_dr_placebo_pink.webp",
+        "x": -61.972966442662454,
+        "y": 1927.990878123963,
+        "z": 3.44200836122036
+      },
+      {
+        "key": "card_ed_comics_femi_nemesis_bronze",
+        "screenshot": "media/gtavi/native_card_ef22a845.webp",
+        "x": -4357.68408203125,
+        "y": -6894.314453125,
+        "z": 11.902485847473145
+      },
+      {
+        "key": "card_ed_comics_ratface_bronze",
+        "screenshot": "media/gtavi/card_ed_comics_ratface_bronze.webp",
+        "x": -1163.9771728515625,
+        "y": 1216.201904296875,
+        "z": 4.326797008514404
+      },
+      {
+        "key": "card_ed_comics_diagnosis_pink",
+        "screenshot": "media/gtavi/native_card_fabee403.webp",
+        "x": -1945.073595839901,
+        "y": -2639.540095703517,
+        "z": 24.736319541931152
+      },
+      {
+        "key": "card_ed_comics_side_effect_orange",
+        "screenshot": "media/gtavi/card_ed_comics_side_effect_orange.webp",
+        "x": -1281.684996042655,
+        "y": 1000.1858880261682,
+        "z": 4.536517918109894
+      },
+      {
+        "key": "card_ed_comics_general_surgeon_pink",
+        "screenshot": "media/gtavi/native_card_e33a6d7a.webp",
+        "x": -6402.168674500158,
+        "y": 2754.991196834464,
+        "z": 10.230449676513672
+      },
+      {
+        "key": "card_ed_comics_femi_nemesis_gold",
+        "screenshot": "media/gtavi/card_ed_comics_femi_nemesis_gold.webp",
+        "x": -1314.1485475634977,
+        "y": 1195.3663140817164,
+        "z": 7.887809753417969
+      },
+      {
+        "key": "card_ed_comics_vaccerine_orange",
+        "screenshot": "media/gtavi/native_card_4af76a4f.webp",
+        "x": -6877.2783203125,
+        "y": 145.1410369873047,
+        "z": 16.80646324157715
+      },
+      {
+        "key": "card_ed_comics_general_surgeon_light_blue",
+        "screenshot": "media/gtavi/native_card_8b433016.webp",
+        "x": -4495.177079823045,
+        "y": 222.2103645699855,
+        "z": 10.832553386688232
+      },
+      {
+        "key": "card_ed_comics_mri_light_blue",
+        "screenshot": "media/gtavi/native_card_ce29e394.webp",
+        "x": -4063.7982175485986,
+        "y": 1028.3178582128426,
+        "z": 3.682184507629656
+      },
+      {
+        "key": "card_ed_comics_right_wing_bronze",
+        "screenshot": "media/gtavi/native_card_e2e8ad2e.webp",
+        "x": -2017.332995414734,
+        "y": -5350.762225151062,
+        "z": 10.735366106033325
+      },
+      {
+        "key": "card_ed_comics_side_effect_pink",
+        "screenshot": "media/gtavi/card_ed_comics_side_effect_pink.webp",
+        "x": -1235.537765109682,
+        "y": 7075.361231522638,
+        "z": 30.376694321632385
+      },
+      {
+        "key": "card_ed_comics_vaccerine_pink",
+        "screenshot": "media/gtavi/native_card_6fc07d27.webp",
+        "x": -6263.4404296875,
+        "y": -709.0986328125,
+        "z": 6.845954895019531
+      },
+      {
+        "key": "card_ed_comics_diagnosis_light_blue",
+        "screenshot": "media/gtavi/card_ed_comics_diagnosis_light_blue.webp",
+        "x": -635.5123069054746,
+        "y": 1575.2230187484595,
+        "z": 3.972379982471466
+      },
+      {
+        "key": "card_ed_comics_dr_placebo_light_blue",
+        "screenshot": "media/gtavi/card_ed_comics_dr_placebo_light_blue.webp",
+        "x": -1180.3369113899241,
+        "y": 1191.3425709172454,
+        "z": 3.903870927230855
+      },
+      {
+        "key": "card_ed_comics_side_effect_light_blue",
+        "screenshot": "media/gtavi/native_card_06c445b2.webp",
+        "x": -6512.66435934646,
+        "y": 3807.637243977068,
+        "z": 10.027237892150879
+      },
+      {
+        "key": "card_ed_comics_dr_placebo_orange",
+        "screenshot": "media/gtavi/native_card_2ea8a406.webp",
+        "x": -4233.384765625,
+        "y": -102.51655578613281,
+        "z": 37.913841247558594
+      },
+      {
+        "key": "card_ed_comics_right_wing_silver",
+        "screenshot": "media/gtavi/card_ed_comics_right_wing_silver.webp",
+        "x": -1249.04931640625,
+        "y": -1743.421875,
+        "z": 2.971406936645508
+      },
+      {
+        "key": "card_ed_comics_funny_bones_orange",
+        "x": -6342.448370456696,
+        "y": 4543.0904712677,
+        "z": 39.03684902191162
+      },
+      {
+        "key": "card_ed_comics_capsule_orange",
+        "screenshot": "media/gtavi/native_card_d1c83399.webp",
+        "x": 173.75890350341797,
+        "y": 2878.204391479492,
+        "z": 3.409852623939514
+      },
+      {
+        "key": "card_ed_comics_mri_pink",
+        "screenshot": "media/gtavi/card_ed_comics_mri_pink.webp",
+        "x": -148.95,
+        "y": 2029.51,
+        "z": 17.17057232957976
+      },
+      {
+        "key": "card_ed_comics_fornicator_light_blue",
+        "screenshot": "media/gtavi/native_card_ebd4f621.webp",
+        "x": -3826.6347145214304,
+        "y": 705.1368195389531,
+        "z": 15.045215991631189
+      },
+      {
+        "key": "card_ed_comics_fornicator_pink",
+        "screenshot": "media/gtavi/native_card_2df1f57b.webp",
+        "x": -7444.40966796875,
+        "y": 2169.71533203125,
+        "z": 3.486067056655884
+      },
+      {
+        "key": "card_ed_comics_ratface_silver",
+        "screenshot": "media/gtavi/native_card_8c87e1d5.webp",
+        "x": -2567.767578125,
+        "y": -3431.60986328125,
+        "z": 12.280933380126953
+      },
+      {
+        "key": "card_ed_comics_femi_nemesis_silver",
+        "screenshot": "media/gtavi/card_ed_comics_femi_nemesis_silver.webp",
+        "x": -1515.703330941498,
+        "y": -640.0008892933779,
+        "z": 3.8685655516920816
+      },
+      {
+        "key": "card_ed_comics_mri_orange",
+        "screenshot": "media/gtavi/native_card_2e58cad9.webp",
+        "x": -593.4483680725098,
+        "y": 471.2,
+        "z": 8.620476385179204
+      },
+      {
+        "key": "card_ed_comics_right_wing_gold",
+        "screenshot": "media/gtavi/native_card_7d4b1705.webp",
+        "x": -1665.2668721981236,
+        "y": -558.0166525449229,
+        "z": 2.1656160240527242
+      },
+      {
+        "key": "card_ed_comics_funny_bones_pink",
+        "screenshot": "media/gtavi/native_card_a9660de6.webp",
+        "x": -2825.7195960241047,
+        "y": -3422.1231862705276,
+        "z": 3.686804973578546
+      },
+      {
+        "key": "card_ed_comics_funny_bones_light_blue",
+        "screenshot": "media/gtavi/card_ed_comics_funny_bones_light_blue.webp",
+        "x": -2686.98904405539,
+        "y": 418.16513902590174,
+        "z": 4.289834022521973
+      }
+    ]
+  }
+]

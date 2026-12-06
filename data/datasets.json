@@ -1,0 +1,312 @@
+{
+  "version": "gta-vi-map-1",
+  "datasets": [
+    {
+      "id": "gtavi",
+      "path": "data/gtavi/markers.json",
+      "mode": "base",
+      "type": "generic"
+    },
+    {
+      "id": "native-establishments",
+      "path": "data/gtavi/native-establishments.json",
+      "mode": "base",
+      "type": "native_locations"
+    },
+    {
+      "id": "keypad-doors",
+      "path": "data/gtavi/native-keypad-doors.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-safes-vehicles",
+      "path": "data/gtavi/native-safes-vehicles.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-vehicle-spawns",
+      "path": "data/gtavi/native-vehicle-spawns.json",
+      "mode": "base",
+      "type": "native_points",
+      "defaultDescriptionI18nKey": "native_vehicle_spawn_note"
+    },
+    {
+      "id": "native-contact-vehicles",
+      "path": "data/gtavi/native-contact-vehicles.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-story-standout-vehicles",
+      "path": "data/gtavi/native-story-standout-vehicles.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-vehicle-locations",
+      "path": "data/gtavi/native-vehicle-locations.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-vehicle-rentals",
+      "path": "data/gtavi/native-vehicle-rentals.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-transport-garages",
+      "path": "data/gtavi/native-transport-garages.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-gas-stations",
+      "path": "data/gtavi/native-gas-stations.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-vehicle-services",
+      "path": "data/gtavi/native-vehicle-services.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-shop-regions",
+      "path": "data/gtavi/native-shop-regions.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-food-regions",
+      "path": "data/gtavi/native-food-regions.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-style-regions",
+      "path": "data/gtavi/native-style-regions.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-base-jumps",
+      "path": "data/gtavi/native-base-jumps.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-charger-regions",
+      "path": "data/gtavi/native-charger-regions.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-stunt-jumps",
+      "path": "data/gtavi/native-stunt-jumps.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-additional-vehicle-spawns",
+      "path": "data/gtavi/native-additional-vehicle-spawns.json",
+      "mode": "base",
+      "type": "native_points",
+      "defaultDescriptionI18nKey": "native_vehicle_spawn_note"
+    },
+    {
+      "id": "native-cafes-convenience",
+      "path": "data/gtavi/native-cafes-convenience.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-world-activities",
+      "path": "data/gtavi/native-world-activities.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-easter-eggs",
+      "path": "data/gtavi/native-easter-eggs.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-random-encounters",
+      "path": "data/gtavi/native-random-encounters.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-jewelry-stores",
+      "path": "data/gtavi/native-jewelry-stores.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-shop-name-fallbacks",
+      "path": "data/gtavi/native-shop-name-fallbacks.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-thrift-regions",
+      "path": "data/gtavi/native-thrift-regions.json",
+      "type": "native_points",
+      "mode": "base"
+    },
+    {
+      "id": "native-transport-world-objects",
+      "path": "data/gtavi/native-transport-world-objects.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-operation-regions",
+      "path": "data/gtavi/native-operation-regions.json",
+      "type": "native_points",
+      "mode": "base"
+    },
+    {
+      "id": "native-racing-venues",
+      "path": "data/gtavi/native-racing-venues.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-races",
+      "path": "data/gtavi/native-races.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-minigolf-venues",
+      "path": "data/gtavi/native-minigolf-venues.json",
+      "type": "native_points",
+      "mode": "base"
+    },
+    {
+      "id": "native-golf-courses",
+      "path": "data/gtavi/native-golf-courses.json",
+      "type": "native_points",
+      "mode": "base"
+    },
+    {
+      "id": "native-collectible-cards",
+      "path": "data/gtavi/native-collectible-cards.json",
+      "type": "native_points",
+      "mode": "base",
+      "defaultDescriptionI18nKey": "native_card_fixture"
+    },
+    {
+      "id": "native-book-swaps",
+      "path": "data/gtavi/native-book-swaps.json",
+      "type": "native_points",
+      "mode": "base"
+    },
+    {
+      "id": "native-scanning-collections",
+      "path": "data/gtavi/native-scanning-collections.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-1010-murals",
+      "path": "data/gtavi/native-1010-murals.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-cocaine-flamingos",
+      "path": "data/gtavi/native-cocaine-flamingos.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-style-magazines",
+      "path": "data/gtavi/native-style-magazines.json",
+      "mode": "base",
+      "type": "native_points",
+      "defaultDescriptionI18nKey": "native_style_magazines_area"
+    },
+    {
+      "id": "native-magazine-collections",
+      "path": "data/gtavi/native-magazine-collections.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-luxury-watches",
+      "path": "data/gtavi/native-luxury-watches.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-doubloons",
+      "path": "data/gtavi/native-doubloons.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-scoop-containers",
+      "path": "data/gtavi/native-scoop-containers.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-aerial-stunts",
+      "path": "data/gtavi/native-aerial-stunts.json",
+      "type": "native_points",
+      "mode": "base"
+    },
+    {
+      "id": "native-fishing-hotspots",
+      "path": "data/gtavi/native-fishing-hotspots.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-story-venues",
+      "path": "data/gtavi/native-story-venues.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-criminal-compounds",
+      "path": "data/gtavi/native-criminal-compounds.json",
+      "mode": "base",
+      "type": "native_points"
+    },
+    {
+      "id": "native-vehicle-variants",
+      "path": "data/gtavi/native-vehicle-variants.json",
+      "mode": "base",
+      "type": "native_points",
+      "defaultDescriptionI18nKey": "native_vehicle_spawn_note"
+    },
+    {
+      "id": "native-vehicle-scene-models",
+      "path": "data/gtavi/native-vehicle-scene-models.json",
+      "mode": "base",
+      "type": "native_points",
+      "defaultDescriptionI18nKey": "native_vehicle_spawn_note"
+    },
+    {
+      "id": "native-excavator-spawns",
+      "path": "data/gtavi/native-excavator-spawns.json",
+      "mode": "base",
+      "type": "native_points",
+      "defaultDescriptionI18nKey": "native_vehicle_spawn_note"
+    },
+    {
+      "id": "native-catalog-locations",
+      "path": "data/gtavi/native-catalog-locations.json",
+      "mode": "base",
+      "type": "native_points"
+    }
+  ]
+}

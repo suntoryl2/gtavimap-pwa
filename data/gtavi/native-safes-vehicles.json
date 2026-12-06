@@ -1,0 +1,2808 @@
+[
+  {
+    "key": "native_vehicle_spawns",
+    "group": "vehicles",
+    "icon": "standout_vehicles_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_vehicle_ee41c05995cb5992",
+        "x": -360.68023681640625,
+        "y": -1211.82275390625,
+        "z": 7.739859104156494
+      },
+      {
+        "key": "native_vehicle_0dd261bfb20b24e6",
+        "x": -5388.14404296875,
+        "y": 6977.15234375,
+        "z": 16.44172477722168
+      },
+      {
+        "key": "native_vehicle_41c448da985efeac",
+        "x": -3783.78662109375,
+        "y": 4263.13037109375,
+        "z": 43.64286422729492
+      },
+      {
+        "key": "native_vehicle_ef331fe55d1d5603",
+        "x": -5159.74755859375,
+        "y": 4094.421630859375,
+        "z": 7.826581954956055
+      },
+      {
+        "key": "native_vehicle_5491c6bb6d5d0230",
+        "x": -4738.763671875,
+        "y": 5465.74755859375,
+        "z": 98.53897094726562
+      },
+      {
+        "key": "native_vehicle_6fe46f6745ae2244",
+        "x": -5584.22216796875,
+        "y": -1411.398681640625,
+        "z": 39.37210464477539
+      },
+      {
+        "key": "native_vehicle_87aa45821ed241dc",
+        "x": 813.2589111328125,
+        "y": 3506.296630859375,
+        "z": 5.772902011871338
+      },
+      {
+        "key": "native_vehicle_0de705aec7c16481",
+        "x": 774.7470092773438,
+        "y": 3552.64990234375,
+        "z": 5.501519203186035
+      },
+      {
+        "key": "native_vehicle_ded166d8cfb308ca",
+        "x": 549.5037841796875,
+        "y": 3944.82568359375,
+        "z": 5.112382888793945
+      },
+      {
+        "key": "native_vehicle_828c7d83d249a48b",
+        "x": 582.5317993164062,
+        "y": 2849.909423828125,
+        "z": 3.025434970855713
+      },
+      {
+        "key": "native_vehicle_49a4a08844816056",
+        "x": -1028.0810546875,
+        "y": 6381.52099609375,
+        "z": 30.288583755493164
+      },
+      {
+        "key": "native_vehicle_a54bd32db123cf96",
+        "x": -284.7197570800781,
+        "y": 1772.8927001953125,
+        "z": 2.248608112335205
+      },
+      {
+        "key": "native_vehicle_c160deb24fc93280",
+        "x": -303.19378662109375,
+        "y": 717.57275390625,
+        "z": 1.8471310138702393
+      },
+      {
+        "key": "native_vehicle_c40b6c881e5bdf2d",
+        "x": 1639.4801025390625,
+        "y": -235.2698516845703,
+        "z": 7.560976982116699
+      },
+      {
+        "key": "native_vehicle_e2ff7d5db386b0bf",
+        "x": 1488.45361328125,
+        "y": 1146.9150390625,
+        "z": 3.0401499271392822
+      },
+      {
+        "key": "native_vehicle_745a89ca90e6cefb",
+        "x": 1783.7303466796875,
+        "y": 1223.0228271484375,
+        "z": 19.111217498779297
+      },
+      {
+        "key": "native_vehicle_1ca3b9d4e468c16e",
+        "x": -830.4052734375,
+        "y": 1458.8931884765625,
+        "z": 2.8216590881347656
+      },
+      {
+        "key": "native_vehicle_7202cea30f22dbe4",
+        "x": -1187.427734375,
+        "y": 989.6246948242188,
+        "z": 5.643270015716553
+      },
+      {
+        "key": "native_vehicle_17609877370a2cef",
+        "x": -7946.06689453125,
+        "y": -553.9118041992188,
+        "z": 1.6691429615020752
+      },
+      {
+        "key": "native_vehicle_e45737853655c60c",
+        "x": -6386.37255859375,
+        "y": 2763.394287109375,
+        "z": 9.777106285095215
+      },
+      {
+        "key": "native_vehicle_76e4e385ab9d7066",
+        "x": -6288.07568359375,
+        "y": 4503.50634765625,
+        "z": 10.34499740600586
+      },
+      {
+        "key": "native_vehicle_4d02050b34ed5cb1",
+        "x": -2431.309326171875,
+        "y": 4173.84521484375,
+        "z": 22.51740264892578
+      },
+      {
+        "key": "native_vehicle_efbf8cc30d642db7",
+        "x": -2764.529296875,
+        "y": 4002.7373046875,
+        "z": 23.42613983154297
+      },
+      {
+        "key": "native_vehicle_2bac9a6264acfcc8",
+        "x": -7438.8037109375,
+        "y": 365.7341003417969,
+        "z": 2.56337308883667
+      },
+      {
+        "key": "native_vehicle_f555c1e5e432bfb6",
+        "x": -6856.525390625,
+        "y": 195.90872192382812,
+        "z": 12.459609985351562
+      },
+      {
+        "key": "native_vehicle_d836fc2f98ea0a38",
+        "x": -1466.6920166015625,
+        "y": 2743.760986328125,
+        "z": 10.512166976928711
+      },
+      {
+        "key": "native_vehicle_dd44ca48c2e64de8",
+        "x": 903.4896240234375,
+        "y": 645.29296875,
+        "z": 3.401201009750366
+      },
+      {
+        "key": "native_vehicle_46c13f7b133c7db8",
+        "x": 704.873779296875,
+        "y": 337.0914306640625,
+        "z": 3.2274200916290283
+      }
+    ]
+  },
+  {
+    "key": "native_keypad_safes",
+    "group": "robberies",
+    "icon": "safes_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_safe_c47d33c70487bffc",
+        "x": -1437.3924560546875,
+        "y": 178.677490234375,
+        "z": 2.156846046447754,
+        "descriptionI18nKey": "native_safe_code_42c59aef"
+      },
+      {
+        "key": "native_safe_1bbf83f77a10eabe",
+        "x": 116.35525512695312,
+        "y": 360.3970031738281,
+        "z": 6.137409210205078,
+        "descriptionI18nKey": "native_safe_code_1c9030a2"
+      },
+      {
+        "key": "native_safe_bdb321e893bdaccf",
+        "x": -2310.4189453125,
+        "y": 703.26025390625,
+        "z": 3.3324480056762695,
+        "descriptionI18nKey": "native_safe_code_d2ce7fd1"
+      },
+      {
+        "key": "native_safe_81bdf82aff407ccc",
+        "x": -1174.59912109375,
+        "y": 3736.99169921875,
+        "z": 37.46914291381836,
+        "descriptionI18nKey": "native_safe_code_380cc64d"
+      },
+      {
+        "key": "native_safe_b3d78fda76f85388",
+        "x": -1139.24853515625,
+        "y": 379.78680419921875,
+        "z": 5.517602920532227,
+        "descriptionI18nKey": "native_safe_code_b67f50d0"
+      },
+      {
+        "key": "native_safe_41979cf27151eb59",
+        "x": -1561.73388671875,
+        "y": 595.695068359375,
+        "z": 7.721492767333984,
+        "descriptionI18nKey": "native_safe_code_71310b7d"
+      },
+      {
+        "key": "native_safe_d4d2b7960994253c",
+        "x": -3475.732421875,
+        "y": -4563.72119140625,
+        "z": 1.4048659801483154,
+        "descriptionI18nKey": "native_safe_code_a0015725"
+      },
+      {
+        "key": "native_safe_30ad574c26d68789",
+        "x": -6858.53515625,
+        "y": 3978.501220703125,
+        "z": 16.100555419921875,
+        "descriptionI18nKey": "native_safe_code_075fce54"
+      },
+      {
+        "key": "native_safe_d093a73b76545ed0",
+        "x": -6368.4326171875,
+        "y": 3225.813720703125,
+        "z": 4.353124141693115,
+        "descriptionI18nKey": "native_safe_code_92cc7be1"
+      },
+      {
+        "key": "native_safe_ec99827a6199ce17",
+        "x": -4574.66064453125,
+        "y": -2929.664794921875,
+        "z": 5.2318949699401855,
+        "descriptionI18nKey": "native_safe_code_b08befbb"
+      },
+      {
+        "key": "native_safe_d0ca4715f71466ce",
+        "x": -2486.0615234375,
+        "y": -3402.21044921875,
+        "z": 8.871533393859863,
+        "descriptionI18nKey": "native_safe_code_15c769fe"
+      },
+      {
+        "key": "native_safe_7dcd239b5a61ebbe",
+        "x": -1423.168212890625,
+        "y": 7147.19384765625,
+        "z": 32.746177673339844,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_00faee5abad56000",
+        "x": -1264.702392578125,
+        "y": 1200.606201171875,
+        "z": 3.4162631034851074,
+        "descriptionI18nKey": "native_safe_code_ad295d03"
+      },
+      {
+        "key": "native_safe_dbb30594eb3a3410",
+        "x": -1808.6153564453125,
+        "y": -1063.1385498046875,
+        "z": 11.161502838134766,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_c2833520a41dae62",
+        "x": -592.8319091796875,
+        "y": -291.2060546875,
+        "z": 2.4437899589538574,
+        "descriptionI18nKey": "native_safe_code_39f5ff37"
+      },
+      {
+        "key": "native_safe_09780faadcb26c02",
+        "x": -719.7608642578125,
+        "y": -154.17422485351562,
+        "z": 1.999927043914795,
+        "descriptionI18nKey": "native_safe_code_acda5a3b"
+      },
+      {
+        "key": "native_safe_3c15423009966b57",
+        "x": -773.503662109375,
+        "y": -227.95767211914062,
+        "z": 3.0176119804382324,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_07bf01f7c63c8628",
+        "x": -614.3037109375,
+        "y": -156.81863403320312,
+        "z": 3.2975339889526367,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_4ef1693e97946acf",
+        "x": -700.0206298828125,
+        "y": -96.66647338867188,
+        "z": 2.001112937927246,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_5ae5c58fe29e87d6",
+        "x": -1282.868896484375,
+        "y": -1687.8687744140625,
+        "z": 2.9861459732055664,
+        "descriptionI18nKey": "native_safe_code_04cdf73a"
+      },
+      {
+        "key": "native_safe_9ca2aa9c07e41d87",
+        "x": -1203.6851806640625,
+        "y": -1708.170166015625,
+        "z": 2.9437460899353027,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_568d56a85d3a94d6",
+        "x": -935.4404907226562,
+        "y": -1089.216552734375,
+        "z": 2.678277015686035,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_98a19f44683a3ca4",
+        "x": -2202.30517578125,
+        "y": 7970.28564453125,
+        "z": 4.314062118530273,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_88f0307099a1725e",
+        "x": -7551.2314453125,
+        "y": 1950.9041748046875,
+        "z": 2.5980429649353027,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_f0463b2b5f12b948",
+        "x": -197.52203369140625,
+        "y": 4077.886474609375,
+        "z": 5.62352991104126,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_4e098cd2ef2cc5da",
+        "x": -126.3425064086914,
+        "y": 3979.611083984375,
+        "z": 5.623260021209717,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_e0dcfed194dc4e99",
+        "x": -361.849609375,
+        "y": 1613.3431396484375,
+        "z": 2.8458189964294434,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_27f72f240d555878",
+        "x": -288.96392822265625,
+        "y": 2214.23974609375,
+        "z": 6.115729808807373,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_b71b4a233545371e",
+        "x": -317.58203125,
+        "y": 2306.96875,
+        "z": 3.468902111053467,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_05c3760eeaa67380",
+        "x": -332.6340637207031,
+        "y": 2278.0830078125,
+        "z": 2.0400309562683105,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_0d39107cd8fdd38b",
+        "x": -454.4263610839844,
+        "y": 1815.9698486328125,
+        "z": 8.461185455322266,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_a3b16f8ecfe1e3b3",
+        "x": -589.274658203125,
+        "y": 1088.8707275390625,
+        "z": 5.682237148284912,
+        "descriptionI18nKey": "native_safe_no_code"
+      },
+      {
+        "key": "native_safe_82ace68a08e913b5",
+        "x": -589.2754516601562,
+        "y": 1088.869873046875,
+        "z": 8.68215560913086,
+        "descriptionI18nKey": "native_safe_no_code"
+      },
+      {
+        "key": "native_safe_fd615314eaf2416d",
+        "x": -733.87939453125,
+        "y": 1223.54833984375,
+        "z": 3.8790431022644043,
+        "descriptionI18nKey": "native_safe_no_code"
+      },
+      {
+        "key": "native_safe_91bc691824dcc396",
+        "x": -769.5227661132812,
+        "y": 888.036376953125,
+        "z": 2.550792932510376,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_dd6f28e7b3d63bcc",
+        "x": -613.6275634765625,
+        "y": 1130.464599609375,
+        "z": 9.157085418701172,
+        "descriptionI18nKey": "native_safe_no_code"
+      },
+      {
+        "key": "native_safe_f1c2ce8f5fdcb855",
+        "x": 1958.4100341796875,
+        "y": 1351.942626953125,
+        "z": 3.276076078414917,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_e28215b7829348d3",
+        "x": 1147.189697265625,
+        "y": 2314.998291015625,
+        "z": 4.740707874298096,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_eca052dcec1fa342",
+        "x": 1506.35693359375,
+        "y": 1834.2828369140625,
+        "z": 4.915363788604736,
+        "descriptionI18nKey": "native_safe_code_4f2631c9"
+      },
+      {
+        "key": "native_safe_2695723a0e556e30",
+        "x": 1776.986328125,
+        "y": 1166.2587890625,
+        "z": 3.090261936187744,
+        "descriptionI18nKey": "native_safe_code_68178d22"
+      },
+      {
+        "key": "native_safe_7a732e75dbd7b982",
+        "x": 1401.024169921875,
+        "y": 367.2977294921875,
+        "z": 3.617258071899414,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_673e8ed90780bcde",
+        "x": 1782.6090087890625,
+        "y": 1015.9378051757812,
+        "z": 3.6048998832702637,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_cf43fae967cb9372",
+        "x": 1759.9471435546875,
+        "y": 1295.7730712890625,
+        "z": 2.8575809001922607,
+        "descriptionI18nKey": "native_safe_code_b2bc3cdb"
+      },
+      {
+        "key": "native_safe_e935f43e4199544a",
+        "x": 1657.2908935546875,
+        "y": 1361.5631103515625,
+        "z": 2.039289951324463,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_45359d2b4680ade4",
+        "x": 1769.7471923828125,
+        "y": 676.9669189453125,
+        "z": 3.2727200984954834,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_03b2f13a7a22e578",
+        "x": 1805.219970703125,
+        "y": 19.896106719970703,
+        "z": 6.10695219039917,
+        "descriptionI18nKey": "native_safe_no_code"
+      },
+      {
+        "key": "native_safe_6a80a289294f57b3",
+        "x": 1557.5780029296875,
+        "y": 230.37850952148438,
+        "z": 7.995550155639648,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_2b359ad9520eb436",
+        "x": 1791.677734375,
+        "y": 314.02679443359375,
+        "z": 3.748100996017456,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_0edc4d3bcbe13a37",
+        "x": 1710.197265625,
+        "y": 54.899070739746094,
+        "z": 2.3727951049804688,
+        "descriptionI18nKey": "native_safe_code_0bbd9e0c"
+      },
+      {
+        "key": "native_safe_30354d367e75de8c",
+        "x": 1621.92529296875,
+        "y": 243.71405029296875,
+        "z": 8.896021842956543,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_e3dab5983e485ac5",
+        "x": 1627.6627197265625,
+        "y": 32.852378845214844,
+        "z": 2.1649889945983887,
+        "descriptionI18nKey": "native_safe_code_d92809be"
+      },
+      {
+        "key": "native_safe_b307ccad842f5eb1",
+        "x": -1176.0487060546875,
+        "y": 1109.5123291015625,
+        "z": 4.32194185256958,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_c252f207491a032a",
+        "x": -1353.577880859375,
+        "y": 622.8507690429688,
+        "z": 26.480749130249023,
+        "descriptionI18nKey": "native_safe_code_b7350190"
+      },
+      {
+        "key": "native_safe_4a465e8c4eae5fe3",
+        "x": -1353.622802734375,
+        "y": 813.6842651367188,
+        "z": 4.562074184417725,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_afd1c23d1e527917",
+        "x": -1044.495849609375,
+        "y": 1610.841552734375,
+        "z": 8.592608451843262,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_997306f28d4ae73c",
+        "x": -863.5335693359375,
+        "y": 1585.0833740234375,
+        "z": 5.0109968185424805,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_7b69d74427384925",
+        "x": -1449.4542236328125,
+        "y": 796.3543090820312,
+        "z": 4.061617851257324,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_429e9e0aa631f592",
+        "x": -1449.4542236328125,
+        "y": 796.3543090820312,
+        "z": 6.912008762359619,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_788faf5042bac3bc",
+        "x": -665.9550170898438,
+        "y": 1544.04345703125,
+        "z": 3.8613688945770264
+      },
+      {
+        "key": "native_safe_aec1fb7522e95f06",
+        "x": -624.0482788085938,
+        "y": 1666.5233154296875,
+        "z": 2.239798069000244,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_94ca98ff223860c0",
+        "x": -1671.48828125,
+        "y": -557.1075439453125,
+        "z": 11.875755310058594,
+        "descriptionI18nKey": "native_safe_no_code"
+      },
+      {
+        "key": "native_safe_8fd385fad15a5b44",
+        "x": -1160.7620849609375,
+        "y": -203.2375946044922,
+        "z": 3.2774410247802734,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_30dc219c89e774bf",
+        "x": -1449.162353515625,
+        "y": -574.060546875,
+        "z": 2.1529650688171387,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_089159a14dcbd375",
+        "x": -1662.739013671875,
+        "y": -2072.508056640625,
+        "z": 4.133488178253174,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_a92c0d1c5930ac1a",
+        "x": -1170.7879638671875,
+        "y": 233.07955932617188,
+        "z": 1.5828449726104736,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_c9fce053f9a64443",
+        "x": -1734.2393798828125,
+        "y": -498.07525634765625,
+        "z": 3.717082977294922,
+        "descriptionI18nKey": "native_safe_code_759da418"
+      },
+      {
+        "key": "native_safe_c70939482fd5b821",
+        "x": -1636.492919921875,
+        "y": -562.0006103515625,
+        "z": 3.2087409496307373,
+        "descriptionI18nKey": "native_safe_no_code"
+      },
+      {
+        "key": "native_safe_4608ac8bf693fd65",
+        "x": -6412.5126953125,
+        "y": -6349.5693359375,
+        "z": 1.722499966621399,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_6d32d4eae793e96c",
+        "x": -2700.743408203125,
+        "y": -6141.42431640625,
+        "z": 3.8844571113586426,
+        "descriptionI18nKey": "native_safe_code_322802f7"
+      },
+      {
+        "key": "native_safe_42c5590b1877e137",
+        "x": -2238.708984375,
+        "y": -5638.8798828125,
+        "z": 4.330284118652344,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_448871add0d716e9",
+        "x": -6348.2734375,
+        "y": 3371.631103515625,
+        "z": 4.897426128387451,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_1a6f73750d90b88a",
+        "x": -6491.443359375,
+        "y": 3792.162841796875,
+        "z": 12.128104209899902,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_beca8990e82941be",
+        "x": -6379.7392578125,
+        "y": 3848.36767578125,
+        "z": 16.679033279418945,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_c5f4c442db17026a",
+        "x": -2740.44140625,
+        "y": -3166.26513671875,
+        "z": 6.616351127624512,
+        "descriptionI18nKey": "native_safe_no_code"
+      },
+      {
+        "key": "native_safe_395b2b01ed7b652f",
+        "x": -2541.61962890625,
+        "y": -3642.64697265625,
+        "z": 8.31197452545166,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_3323597c5211fbd2",
+        "x": -2650.91455078125,
+        "y": -3174.081298828125,
+        "z": 9.844893455505371,
+        "descriptionI18nKey": "native_safe_no_code"
+      },
+      {
+        "key": "native_safe_d4d02f583d348c7c",
+        "x": -2727.88427734375,
+        "y": -3167.372314453125,
+        "z": 9.466592788696289,
+        "descriptionI18nKey": "native_safe_no_code"
+      },
+      {
+        "key": "native_safe_b78f10b2b63cc3c7",
+        "x": -2224.984619140625,
+        "y": -3265.445556640625,
+        "z": 9.43301773071289,
+        "descriptionI18nKey": "native_safe_code_5ed22f53"
+      },
+      {
+        "key": "native_safe_43b75c902c48a4b8",
+        "x": -2769.758544921875,
+        "y": 4383.40625,
+        "z": 23.18098258972168,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_fda58ab5fff9d416",
+        "x": -6940.23583984375,
+        "y": 287.01849365234375,
+        "z": 17.34524154663086,
+        "descriptionI18nKey": "native_safe_code_f5c4fe7d"
+      },
+      {
+        "key": "native_safe_0880d181f0f2068a",
+        "x": -6837.654296875,
+        "y": 221.16392517089844,
+        "z": 12.732797622680664,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_803a6661694c7193",
+        "x": -6858.3515625,
+        "y": 114.89912414550781,
+        "z": 10.867338180541992,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_0d2da30fd8f45bb4",
+        "x": -1406.066162109375,
+        "y": 2801.062255859375,
+        "z": 14.84295654296875,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_e38fa50823f9b8a8",
+        "x": -5062.57470703125,
+        "y": -3283.965576171875,
+        "z": 3.0390329360961914,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_ab4772bca5f0784e",
+        "x": -4575.43994140625,
+        "y": -3234.643798828125,
+        "z": 8.651016235351562,
+        "descriptionI18nKey": "native_safe_code_a38452e4"
+      },
+      {
+        "key": "native_safe_81235eb28c3c5ee1",
+        "x": -4867.86279296875,
+        "y": -3416.5654296875,
+        "z": 2.455296039581299,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_7cdc2e3863eb1725",
+        "x": 424.6490783691406,
+        "y": 1418.139892578125,
+        "z": 6.736752986907959,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_6cd35b185e6ee295",
+        "x": 1092.210205078125,
+        "y": -58.260440826416016,
+        "z": 8.928413391113281,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_cd37edbf60764c17",
+        "x": -363.03253173828125,
+        "y": -2629.421630859375,
+        "z": 6.403367042541504,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_c53d741e0c48c401",
+        "x": 1797.283203125,
+        "y": 520.9532470703125,
+        "z": 3.3630518913269043,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_33f5c6ab83e3d017",
+        "x": -1156.7779541015625,
+        "y": 5334.771484375,
+        "z": 34.3408203125,
+        "descriptionI18nKey": "native_safe_code_7693c9b2"
+      },
+      {
+        "key": "native_safe_dc2b98d54bebded3",
+        "x": -2023.9615478515625,
+        "y": 3915.047607421875,
+        "z": 24.477947235107422,
+        "descriptionI18nKey": "native_safe_code_18b215bf"
+      },
+      {
+        "key": "native_safe_659aecc4cd6ab480",
+        "x": -978.7794189453125,
+        "y": 1494.9814453125,
+        "z": 7.190462112426758,
+        "descriptionI18nKey": "native_safe_code_ab6564f7"
+      },
+      {
+        "key": "native_safe_d00dbc90927dba1d",
+        "x": -2650.1962890625,
+        "y": -3519.1884765625,
+        "z": 9.423999786376953,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_5af6dcb46f761602",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 475.78564453125,
+        "y": 1215.0654296875,
+        "z": 6.806950092315674
+      },
+      {
+        "key": "native_safe_8a391a83cc0cada3",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 481.7687072753906,
+        "y": 1216.6458740234375,
+        "z": 6.806950092315674
+      },
+      {
+        "key": "native_safe_d4e72376108f1c36",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1804.8084716796875,
+        "y": 600.2025146484375,
+        "z": 4.240375995635986
+      },
+      {
+        "key": "native_safe_ad7c361cf183e4eb",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -4961.73095703125,
+        "y": -2548.711181640625,
+        "z": 3.281738042831421
+      },
+      {
+        "key": "native_safe_5444c8ac7b2a57a8",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -5425.4638671875,
+        "y": -1100.48974609375,
+        "z": 51.916526794433594
+      },
+      {
+        "key": "native_safe_06f7a14323d69669",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -4712.49560546875,
+        "y": 4162.02001953125,
+        "z": 43.06136703491211
+      },
+      {
+        "key": "native_safe_6312f8f1a2eee106",
+        "descriptionI18nKey": "native_safe_missing_reference",
+        "x": -2942.2763671875,
+        "y": -2659.188720703125,
+        "z": 9.040923118591309
+      },
+      {
+        "key": "native_safe_7d5bd2270204f2c3",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1437.2147216796875,
+        "y": -1334.1123046875,
+        "z": 4.150216102600098
+      },
+      {
+        "key": "native_safe_fdf6a50578f97112",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2779.37451171875,
+        "y": 4051.0634765625,
+        "z": 23.45610237121582
+      },
+      {
+        "key": "native_safe_d126fd45be56d176",
+        "descriptionI18nKey": "native_safe_missing_reference",
+        "x": -3027.634521484375,
+        "y": 3965.38720703125,
+        "z": 25.015350341796875
+      },
+      {
+        "key": "native_safe_8130e5438f3cff94",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3495.21044921875,
+        "y": -4516.2705078125,
+        "z": 3.2969040870666504
+      },
+      {
+        "key": "native_safe_3262d5fa28aa4cc4",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3464.36865234375,
+        "y": -4473.03955078125,
+        "z": 2.7525970935821533
+      },
+      {
+        "key": "native_safe_2cf7284101bcc063",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3024.542724609375,
+        "y": -4107.310546875,
+        "z": 2.7474849224090576
+      },
+      {
+        "key": "native_safe_4f9c291a3806b37f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3014.734130859375,
+        "y": -4111.94970703125,
+        "z": 2.746994972229004
+      },
+      {
+        "key": "native_safe_50349a0d4ba78227",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -4585.0654296875,
+        "y": -2930.04052734375,
+        "z": 2.1614840030670166
+      },
+      {
+        "key": "native_safe_4d85629473688236",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1423.168212890625,
+        "y": 7147.19384765625,
+        "z": 32.746177673339844
+      },
+      {
+        "key": "native_safe_07ba1656ed174270",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1421.9544677734375,
+        "y": 7149.27734375,
+        "z": 32.81589889526367
+      },
+      {
+        "key": "native_safe_d4e08e9fc8ab50fd",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1365.13623046875,
+        "y": 7121.1015625,
+        "z": 31.984201431274414
+      },
+      {
+        "key": "native_safe_ca0f44c2b2fee404",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1697.2362060546875,
+        "y": -1820.8521728515625,
+        "z": 5.802209854125977
+      },
+      {
+        "key": "native_safe_aee4b155f6fb0ac3",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -398.4045715332031,
+        "y": 1911.0682373046875,
+        "z": 3.3299710750579834
+      },
+      {
+        "key": "native_safe_9d794185946432d1",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1340.1614990234375,
+        "y": 699.9755249023438,
+        "z": 4.344158172607422
+      },
+      {
+        "key": "native_safe_a99d114548ce207c",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -712.05615234375,
+        "y": -167.5410614013672,
+        "z": 2.791728973388672
+      },
+      {
+        "key": "native_safe_cbdf06976745afe1",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -296.3567810058594,
+        "y": 94.26469421386719,
+        "z": 3.2523601055145264
+      },
+      {
+        "key": "native_safe_acc1424e75c0eabd",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -310.3214111328125,
+        "y": 452.8044128417969,
+        "z": 2.1974880695343018
+      },
+      {
+        "key": "native_safe_09ac517f63e15c40",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -294.0516662597656,
+        "y": 174.15353393554688,
+        "z": 3.2529520988464355
+      },
+      {
+        "key": "native_safe_0decde6ac4f54a72",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -883.0177001953125,
+        "y": -135.79522705078125,
+        "z": 2.992011070251465
+      },
+      {
+        "key": "native_safe_837dfe2a0147786e",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -899.9114379882812,
+        "y": 111.6248779296875,
+        "z": 11.88149356842041
+      },
+      {
+        "key": "native_safe_48dfd831f8a858f0",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1055.2864990234375,
+        "y": -1294.42431640625,
+        "z": 2.7751379013061523
+      },
+      {
+        "key": "native_safe_a5772bde722047e8",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1036.5670166015625,
+        "y": -1031.4627685546875,
+        "z": 36.40495300292969
+      },
+      {
+        "key": "native_safe_9b9f9ef9997dae02",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1045.6751708984375,
+        "y": -2669.8603515625,
+        "z": 3.2474770545959473
+      },
+      {
+        "key": "native_safe_cea9d481b3025a25",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1263.6787109375,
+        "y": -1689.115478515625,
+        "z": 3.781899929046631
+      },
+      {
+        "key": "native_safe_097708a38c34232f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -951.7821655273438,
+        "y": -1240.8282470703125,
+        "z": 13.404827117919922
+      },
+      {
+        "key": "native_safe_47acf15a6e419786",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -975.0265502929688,
+        "y": -1254.8701171875,
+        "z": 5.4854278564453125
+      },
+      {
+        "key": "native_safe_c91fdbcb0cd0c1dd",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -964.9871826171875,
+        "y": -1260.8533935546875,
+        "z": 5.587042808532715
+      },
+      {
+        "key": "native_safe_21a0ea776f8e19f0",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -977.2217407226562,
+        "y": -1231.3836669921875,
+        "z": 9.588408470153809
+      },
+      {
+        "key": "native_safe_1ccb9b00b84e1d45",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -949.8739013671875,
+        "y": -940.718994140625,
+        "z": 2.856092929840088
+      },
+      {
+        "key": "native_safe_d02930527cbfe1b2",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1328.73388671875,
+        "y": -1787.76171875,
+        "z": 3.911526918411255
+      },
+      {
+        "key": "native_safe_91bbb62b7283a9e0",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -4025.06103515625,
+        "y": 6862.2822265625,
+        "z": 103.7141342163086
+      },
+      {
+        "key": "native_safe_1fd464818c3b2417",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2202.30517578125,
+        "y": 7970.28564453125,
+        "z": 4.314062118530273
+      },
+      {
+        "key": "native_safe_71243fdde9a7cd3c",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2204.594970703125,
+        "y": 7969.529296875,
+        "z": 4.383784770965576
+      },
+      {
+        "key": "native_safe_6cd0f175dd0821d4",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -4047.381591796875,
+        "y": 7171.63720703125,
+        "z": 65.80320739746094
+      },
+      {
+        "key": "native_safe_f155fd03a3df89bd",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -5758.5537109375,
+        "y": 6623.64697265625,
+        "z": 14.872488975524902
+      },
+      {
+        "key": "native_safe_3a54fafc13ee125d",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3164.264404296875,
+        "y": 6977.88525390625,
+        "z": 139.8111572265625
+      },
+      {
+        "key": "native_safe_e60451c96a3bf5b9",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2500.41552734375,
+        "y": 7940.73828125,
+        "z": 25.355152130126953
+      },
+      {
+        "key": "native_safe_63a80f62c04fc635",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2542.943359375,
+        "y": 622.3319091796875,
+        "z": 4.2450361251831055
+      },
+      {
+        "key": "native_safe_6870dc66cdb50201",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1570.6593017578125,
+        "y": 645.2107543945312,
+        "z": 4.022054195404053
+      },
+      {
+        "key": "native_safe_7ab7f35e20296117",
+        "descriptionI18nKey": "native_safe_code_aa8be7f3",
+        "x": -2106.2705078125,
+        "y": 315.5472106933594,
+        "z": 9.334596633911133
+      },
+      {
+        "key": "native_safe_3c88abf856ab85c0",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1717.579833984375,
+        "y": 762.6480712890625,
+        "z": 4.8848700523376465
+      },
+      {
+        "key": "native_safe_26f9d3dd8a09887b",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2063.271484375,
+        "y": 1152.4490966796875,
+        "z": 6.5189690589904785
+      },
+      {
+        "key": "native_safe_1574bcc84aba819a",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2369.928955078125,
+        "y": 494.6285400390625,
+        "z": 3.1890010833740234
+      },
+      {
+        "key": "native_safe_7096bb553b24b902",
+        "descriptionI18nKey": "native_safe_runtime_code",
+        "x": -2675.27099609375,
+        "y": 594.5737915039062,
+        "z": 3.0219390392303467
+      },
+      {
+        "key": "native_safe_3b819c0b6b5ccac9",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2015.8583984375,
+        "y": 448.3487548828125,
+        "z": 5.124141216278076
+      },
+      {
+        "key": "native_safe_ded1dbc7f91b2b31",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1922.5826416015625,
+        "y": 409.9731750488281,
+        "z": 3.797661066055298
+      },
+      {
+        "key": "native_safe_9938a484549ef9f0",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -7658.5419921875,
+        "y": 4685.58837890625,
+        "z": 6.348320007324219
+      },
+      {
+        "key": "native_safe_e0fc0b54fb71c77e",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -7669.86572265625,
+        "y": 4553.9208984375,
+        "z": 30.28303337097168
+      },
+      {
+        "key": "native_safe_27c271bf1349f8fd",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -7056.859375,
+        "y": 4645.3740234375,
+        "z": 30.282602310180664
+      },
+      {
+        "key": "native_safe_845667d8088bd3da",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -7920.8935546875,
+        "y": 4654.712890625,
+        "z": 24.74918556213379
+      },
+      {
+        "key": "native_safe_6d6315e511a5c8cb",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -5405.9560546875,
+        "y": 3676.154541015625,
+        "z": 67.14665985107422
+      },
+      {
+        "key": "native_safe_ec2cceb80170c58d",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3760.293701171875,
+        "y": 2951.807861328125,
+        "z": 29.384748458862305
+      },
+      {
+        "key": "native_safe_3855ea2778c1be5a",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3385.080078125,
+        "y": 2816.261474609375,
+        "z": 12.569001197814941
+      },
+      {
+        "key": "native_safe_4413b01a02070e69",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3382.019775390625,
+        "y": 2819.887939453125,
+        "z": 12.564034461975098
+      },
+      {
+        "key": "native_safe_26f0b55da257a387",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -7815.5703125,
+        "y": 4260.61474609375,
+        "z": 30.173709869384766
+      },
+      {
+        "key": "native_safe_b8598f9be1e15e73",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -7564.380859375,
+        "y": 1958.5953369140625,
+        "z": 7.051149845123291
+      },
+      {
+        "key": "native_safe_b22ed0bf68dcfc24",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6769.6708984375,
+        "y": 2354.8583984375,
+        "z": 18.465105056762695
+      },
+      {
+        "key": "native_safe_f15611e5a21f8747",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -4411.79052734375,
+        "y": -249.16416931152344,
+        "z": 12.73616886138916
+      },
+      {
+        "key": "native_safe_66cd39df0f2a0e65",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -5109.38427734375,
+        "y": -1785.736328125,
+        "z": 7.3258748054504395
+      },
+      {
+        "key": "native_safe_81d0015de3e777b4",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6229.26318359375,
+        "y": -791.5446166992188,
+        "z": 7.662261009216309
+      },
+      {
+        "key": "native_safe_ca04653ca84506f6",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -4110.65234375,
+        "y": -2365.78515625,
+        "z": 27.33270263671875
+      },
+      {
+        "key": "native_safe_0acfe910dad86155",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1919.204833984375,
+        "y": -3422.621826171875,
+        "z": 3.535046100616455
+      },
+      {
+        "key": "native_safe_764ff764e7d3baaa",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1837.9638671875,
+        "y": -2879.410400390625,
+        "z": 4.748158931732178
+      },
+      {
+        "key": "native_safe_b1716d3dc34143f6",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3522.479248046875,
+        "y": -2018.990966796875,
+        "z": 3.7325448989868164
+      },
+      {
+        "key": "native_safe_3c589acea5e40214",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3560.781494140625,
+        "y": 844.343017578125,
+        "z": 3.906109094619751
+      },
+      {
+        "key": "native_safe_88e51044f26fe8fd",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3623.28173828125,
+        "y": 724.8712768554688,
+        "z": 4.855669021606445
+      },
+      {
+        "key": "native_safe_b6a294878f6407a2",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -484.16424560546875,
+        "y": 4470.31982421875,
+        "z": 6.187081813812256
+      },
+      {
+        "key": "native_safe_67741631a9fe1ba2",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -483.7421569824219,
+        "y": 4469.6025390625,
+        "z": 6.187184810638428
+      },
+      {
+        "key": "native_safe_97682c9f83e3e6a5",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -310.63507080078125,
+        "y": 4247.38427734375,
+        "z": 5.276989936828613
+      },
+      {
+        "key": "native_safe_5dcba53d3dc28505",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -53.20614242553711,
+        "y": 3677.745361328125,
+        "z": 3.675520896911621
+      },
+      {
+        "key": "native_safe_c03e6cb19a998b4b",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -53.92401123046875,
+        "y": 3678.166259765625,
+        "z": 3.675623893737793
+      },
+      {
+        "key": "native_safe_60c2cd7ce20a2a1b",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -345.75030517578125,
+        "y": 4502.22314453125,
+        "z": 4.710815906524658
+      },
+      {
+        "key": "native_safe_192312d247ce91fd",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -346.45733642578125,
+        "y": 4501.7841796875,
+        "z": 4.710712909698486
+      },
+      {
+        "key": "native_safe_ea826792e9525be4",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -81.89640808105469,
+        "y": 3295.40185546875,
+        "z": 3.8315300941467285
+      },
+      {
+        "key": "native_safe_03c931a2e975b1e6",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -81.49908447265625,
+        "y": 3296.133056640625,
+        "z": 3.8316330909729004
+      },
+      {
+        "key": "native_safe_8034a9bd7ae04c17",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 89.26274108886719,
+        "y": 3344.01953125,
+        "z": 3.5715789794921875
+      },
+      {
+        "key": "native_safe_a7b3cbde355e839b",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 88.75730895996094,
+        "y": 3344.6806640625,
+        "z": 3.5714759826660156
+      },
+      {
+        "key": "native_safe_a2c51f3760dc7886",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -14.01447582244873,
+        "y": 3534.474365234375,
+        "z": 3.539048910140991
+      },
+      {
+        "key": "native_safe_cffe7ff6028ec0f4",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -14.769037246704102,
+        "y": 3534.123291015625,
+        "z": 3.5389459133148193
+      },
+      {
+        "key": "native_safe_3cad5404ab15cae8",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -125.7425537109375,
+        "y": 3983.426025390625,
+        "z": 6.372974872589111
+      },
+      {
+        "key": "native_safe_470b093bbf7bd681",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1262.365478515625,
+        "y": 6351.935546875,
+        "z": 40.86720275878906
+      },
+      {
+        "key": "native_safe_2661f061ba25beaa",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1100.6385498046875,
+        "y": 6479.4619140625,
+        "z": 34.9056510925293
+      },
+      {
+        "key": "native_safe_fb52ee4759b72c0a",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1127.4222412109375,
+        "y": 6483.359375,
+        "z": 31.576873779296875
+      },
+      {
+        "key": "native_safe_eaf3ba84a3c50837",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1925.912841796875,
+        "y": 6994.2998046875,
+        "z": 58.35835647583008
+      },
+      {
+        "key": "native_safe_62cfdbb2161339a6",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -718.6888427734375,
+        "y": 6924.310546875,
+        "z": 29.96021842956543
+      },
+      {
+        "key": "native_safe_929f0ef2223dd339",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1405.18994140625,
+        "y": 6444.224609375,
+        "z": 39.56937789916992
+      },
+      {
+        "key": "native_safe_daf72e422c6562da",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1982.7786865234375,
+        "y": 6984.85791015625,
+        "z": 56.766292572021484
+      },
+      {
+        "key": "native_safe_ececff81af6210c4",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1958.1400146484375,
+        "y": 7041.22607421875,
+        "z": 47.37868881225586
+      },
+      {
+        "key": "native_safe_36b0d6483e54ff90",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1910.200927734375,
+        "y": 7059.6259765625,
+        "z": 47.56678009033203
+      },
+      {
+        "key": "native_safe_52323fe24c534ab2",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1432.5404052734375,
+        "y": 6366.033203125,
+        "z": 41.277164459228516
+      },
+      {
+        "key": "native_safe_822e794a9497e65b",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2017.993896484375,
+        "y": 7045.30078125,
+        "z": 43.84288024902344
+      },
+      {
+        "key": "native_safe_d707ee672dede0a7",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -408.90606689453125,
+        "y": 1615.65869140625,
+        "z": 3.913688898086548
+      },
+      {
+        "key": "native_safe_ebc71cde69336c2b",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -489.90087890625,
+        "y": 1522.452880859375,
+        "z": 2.9566218852996826
+      },
+      {
+        "key": "native_safe_35ee3deaecaa8166",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -61.837554931640625,
+        "y": 1940.3287353515625,
+        "z": 4.1566619873046875
+      },
+      {
+        "key": "native_safe_eab06ef3cfb1bb12",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 53.94621658325195,
+        "y": 2094.4765625,
+        "z": 3.1345629692077637
+      },
+      {
+        "key": "native_safe_082a0718b06ec3e2",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -479.0956115722656,
+        "y": 1805.4207763671875,
+        "z": 3.9608819484710693
+      },
+      {
+        "key": "native_safe_cada979203d29114",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -320.07659912109375,
+        "y": 969.4548950195312,
+        "z": 4.117034912109375
+      },
+      {
+        "key": "native_safe_710a601d1c93ef7c",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -313.87799072265625,
+        "y": 942.7130126953125,
+        "z": 4.117034912109375
+      },
+      {
+        "key": "native_safe_6b59388df9212086",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -587.96435546875,
+        "y": 1091.4403076171875,
+        "z": 5.063805103302002
+      },
+      {
+        "key": "native_safe_16ef20930e66730b",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -680.1362915039062,
+        "y": 1182.5411376953125,
+        "z": 3.2364320755004883
+      },
+      {
+        "key": "native_safe_560ad0d33d420d2f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -666.0797729492188,
+        "y": 1174.910888671875,
+        "z": 6.867958068847656
+      },
+      {
+        "key": "native_safe_4471840248ea820f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -587.9651489257812,
+        "y": 1091.439453125,
+        "z": 8.06372356414795
+      },
+      {
+        "key": "native_safe_256adfcb2eb4267d",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -785.220703125,
+        "y": 897.9021606445312,
+        "z": 2.962912082672119
+      },
+      {
+        "key": "native_safe_fb5c728fb8918e29",
+        "descriptionI18nKey": "native_safe_code_3798053a",
+        "x": -398.8111572265625,
+        "y": 1273.0478515625,
+        "z": 2.9114279747009277
+      },
+      {
+        "key": "native_safe_0b569039c5288eec",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -736.637451171875,
+        "y": 1224.392578125,
+        "z": 3.260611057281494
+      },
+      {
+        "key": "native_safe_96fed9cf2a37aa91",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -616.1970825195312,
+        "y": 1131.77490234375,
+        "z": 8.538652420043945
+      },
+      {
+        "key": "native_safe_59ced19fa15a285a",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1938.763671875,
+        "y": 1709.4693603515625,
+        "z": 5.422814846038818
+      },
+      {
+        "key": "native_safe_ca1a58f3893362ec",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1472.215576171875,
+        "y": 2164.156982421875,
+        "z": 4.832991123199463
+      },
+      {
+        "key": "native_safe_ecc8bd9ae556672e",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 184.9959259033203,
+        "y": 2366.78076171875,
+        "z": 4.969412803649902
+      },
+      {
+        "key": "native_safe_b1895e64e03d96e2",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 710.4153442382812,
+        "y": 3691.36962890625,
+        "z": 8.119131088256836
+      },
+      {
+        "key": "native_safe_cf0e56ef8c8f9251",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 294.658203125,
+        "y": 4678.38427734375,
+        "z": 6.11765718460083
+      },
+      {
+        "key": "native_safe_bbb6bf8bff65615d",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 858.2821044921875,
+        "y": 3406.830810546875,
+        "z": 7.747966766357422
+      },
+      {
+        "key": "native_safe_09d52ed51f99a377",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 421.1145935058594,
+        "y": 2232.937255859375,
+        "z": 4.6949639320373535
+      },
+      {
+        "key": "native_safe_6e47a31cd6dd7a28",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1513.96533203125,
+        "y": 1811.44140625,
+        "z": 5.819200038909912
+      },
+      {
+        "key": "native_safe_b54d3f1d92da27a8",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1514.845703125,
+        "y": 1822.6190185546875,
+        "z": 5.814888000488281
+      },
+      {
+        "key": "native_safe_e2a025d5766ec96d",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 614.14013671875,
+        "y": -860.8863525390625,
+        "z": 30.363759994506836
+      },
+      {
+        "key": "native_safe_2095b6e88ea308c7",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1124.8067626953125,
+        "y": -806.6569213867188,
+        "z": 30.364009857177734
+      },
+      {
+        "key": "native_safe_319ea3e0e72d548c",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1476.6619873046875,
+        "y": -539.0093383789062,
+        "z": 30.76117515563965
+      },
+      {
+        "key": "native_safe_8e6c5441995df4f4",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1775.3057861328125,
+        "y": 1170.8646240234375,
+        "z": 3.9900760650634766
+      },
+      {
+        "key": "native_safe_25b688fdc47e463f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1677.552978515625,
+        "y": 1132.599853515625,
+        "z": 5.917771816253662
+      },
+      {
+        "key": "native_safe_69ab4d8a70b51b68",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1661.057861328125,
+        "y": 1358.604736328125,
+        "z": 2.875227928161621
+      },
+      {
+        "key": "native_safe_60fef4b650bb1e09",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1775.009033203125,
+        "y": 675.5203247070312,
+        "z": 4.172622203826904
+      },
+      {
+        "key": "native_safe_79da06dc08f5869e",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1808.0855712890625,
+        "y": 20.224834442138672,
+        "z": 5.48852014541626
+      },
+      {
+        "key": "native_safe_2507e7ee9e3907be",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1722.1787109375,
+        "y": 196.65980529785156,
+        "z": 3.0045089721679688
+      },
+      {
+        "key": "native_safe_3d6d86735c854d7b",
+        "descriptionI18nKey": "native_safe_code_3365ee9a",
+        "x": 1792.0311279296875,
+        "y": 305.6899108886719,
+        "z": 3.7480900287628174
+      },
+      {
+        "key": "native_safe_76b33dcd8119e419",
+        "descriptionI18nKey": "native_safe_code_d40cd1ec",
+        "x": -8774.1669921875,
+        "y": -6755.376953125,
+        "z": -43.16371154785156
+      },
+      {
+        "key": "native_safe_4510c42d7db43745",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -384.1983947753906,
+        "y": 2134.272705078125,
+        "z": 3.0477049350738525
+      },
+      {
+        "key": "native_safe_f3e520bbe1cc00f8",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1281.19482421875,
+        "y": 1008.8284912109375,
+        "z": 5.577556133270264
+      },
+      {
+        "key": "native_safe_e25f01ff6a41430c",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1008.2692260742188,
+        "y": 1356.57373046875,
+        "z": 4.392244815826416
+      },
+      {
+        "key": "native_safe_ea39cf625d1fde4f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1058.0511474609375,
+        "y": 761.284423828125,
+        "z": 4.653605937957764
+      },
+      {
+        "key": "native_safe_b9d8c73b333ac0c5",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1050.1519775390625,
+        "y": 759.3595581054688,
+        "z": 4.653936862945557
+      },
+      {
+        "key": "native_safe_e08ad3b68c023b0f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -623.0673217773438,
+        "y": 1636.193603515625,
+        "z": 3.1399190425872803
+      },
+      {
+        "key": "native_safe_c326e7d90e094621",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1158.489990234375,
+        "y": 1007.3705444335938,
+        "z": 7.09257698059082
+      },
+      {
+        "key": "native_safe_3a677d535ea052f0",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1293.4197998046875,
+        "y": 1307.087646484375,
+        "z": 4.6768479347229
+      },
+      {
+        "key": "native_safe_0cbb6e809b0d5d1d",
+        "descriptionI18nKey": "native_safe_runtime_code",
+        "x": -1450.3447265625,
+        "y": 799.0977783203125,
+        "z": 3.443186044692993
+      },
+      {
+        "key": "native_safe_d96410c7527bdf94",
+        "descriptionI18nKey": "native_safe_runtime_code",
+        "x": -1450.3447265625,
+        "y": 799.0977783203125,
+        "z": 6.293577194213867
+      },
+      {
+        "key": "native_safe_0c69c4bd1a305bc4",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1183.4639892578125,
+        "y": 1110.6978759765625,
+        "z": 5.140933990478516
+      },
+      {
+        "key": "native_safe_ea70ebd9daef3c33",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1187.1558837890625,
+        "y": 702.5330200195312,
+        "z": 4.8130669593811035
+      },
+      {
+        "key": "native_safe_006be8227bf38017",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1076.0135498046875,
+        "y": 1259.44287109375,
+        "z": 4.9773478507995605
+      },
+      {
+        "key": "native_safe_6c665dc67be62209",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -995.3026733398438,
+        "y": 1045.9144287109375,
+        "z": 5.861355781555176
+      },
+      {
+        "key": "native_safe_f2299fd2d9ab0cc6",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -994.2598876953125,
+        "y": 1042.610595703125,
+        "z": 5.861159801483154
+      },
+      {
+        "key": "native_safe_bc54875da33de512",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1009.5155029296875,
+        "y": 1266.4256591796875,
+        "z": 4.675932884216309
+      },
+      {
+        "key": "native_safe_579ebe64ac2f5c14",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1208.494873046875,
+        "y": -40.1546630859375,
+        "z": 6.5980939865112305
+      },
+      {
+        "key": "native_safe_d2221db618a6c967",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2025.534912109375,
+        "y": -2040.9365234375,
+        "z": 5.104935169219971
+      },
+      {
+        "key": "native_safe_f385c0438e4b448e",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2024.53857421875,
+        "y": -2047.595703125,
+        "z": 5.227330207824707
+      },
+      {
+        "key": "native_safe_36629c6c50b0d742",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1162.332275390625,
+        "y": -200.81808471679688,
+        "z": 2.6590089797973633
+      },
+      {
+        "key": "native_safe_cd69361d8138d7c3",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1654.448974609375,
+        "y": -2035.1820068359375,
+        "z": 4.925901889801025
+      },
+      {
+        "key": "native_safe_47316e0f2532c700",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1175.1724853515625,
+        "y": 226.50411987304688,
+        "z": 1.622776985168457
+      },
+      {
+        "key": "native_safe_564f80688aaadee5",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1734.510009765625,
+        "y": -510.1196594238281,
+        "z": 4.61233377456665
+      },
+      {
+        "key": "native_safe_f07a25e10023dacc",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1035.8790283203125,
+        "y": 83.04798126220703,
+        "z": 3.461322069168091
+      },
+      {
+        "key": "native_safe_c5bb8f1ad78516b5",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1245.93408203125,
+        "y": -3.289259910583496,
+        "z": 2.3662149906158447
+      },
+      {
+        "key": "native_safe_5863c4b043ac3356",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1155.531005859375,
+        "y": -589.0795288085938,
+        "z": 3.1294660568237305
+      },
+      {
+        "key": "native_safe_6e3f86d5c409e7f4",
+        "descriptionI18nKey": "native_safe_missing_reference",
+        "x": -1769.2615966796875,
+        "y": -2222.10888671875,
+        "z": 5.196378231048584
+      },
+      {
+        "key": "native_safe_cf0c11c7e3edd389",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1041.57958984375,
+        "y": 157.7049560546875,
+        "z": 2.9626710414886475
+      },
+      {
+        "key": "native_safe_427a9774040b2d8f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1636.8961181640625,
+        "y": -559.1445922851562,
+        "z": 2.590308904647827
+      },
+      {
+        "key": "native_safe_4b024c9ed245569a",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1970.05126953125,
+        "y": 173.56375122070312,
+        "z": 3.2493200302124023
+      },
+      {
+        "key": "native_safe_872732cdeedb4e55",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -7408.3046875,
+        "y": -6258.10205078125,
+        "z": 29.714130401611328
+      },
+      {
+        "key": "native_safe_97b82dfa56c2b5ae",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2310.70361328125,
+        "y": -5721.8642578125,
+        "z": 4.025537014007568
+      },
+      {
+        "key": "native_safe_2752c0c393815699",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2699.856689453125,
+        "y": -6137.40283203125,
+        "z": 5.080078125
+      },
+      {
+        "key": "native_safe_3ab949a086abcd3d",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2950.22314453125,
+        "y": -6367.8720703125,
+        "z": 2.985316038131714
+      },
+      {
+        "key": "native_safe_c461b62277ed29d6",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2909.055908203125,
+        "y": -6592.35205078125,
+        "z": 5.666473865509033
+      },
+      {
+        "key": "native_safe_9ddec1d85d72ffeb",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2905.424560546875,
+        "y": -6589.92431640625,
+        "z": 5.666473865509033
+      },
+      {
+        "key": "native_safe_e6dc116486c45fcb",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1939.90869140625,
+        "y": -5435.50048828125,
+        "z": 3.3565359115600586
+      },
+      {
+        "key": "native_safe_162535690bf2f2e9",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1940.228515625,
+        "y": -5434.39111328125,
+        "z": 2.381963014602661
+      },
+      {
+        "key": "native_safe_135ff84862cb3cf7",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1935.03564453125,
+        "y": -5438.45068359375,
+        "z": 3.056791067123413
+      },
+      {
+        "key": "native_safe_0c2f02a17af66804",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2763.30126953125,
+        "y": -6494.5224609375,
+        "z": 3.600972890853882
+      },
+      {
+        "key": "native_safe_4647786842031717",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2763.502197265625,
+        "y": -6495.5126953125,
+        "z": 6.631281852722168
+      },
+      {
+        "key": "native_safe_8cf0e020da7ca560",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2767.133544921875,
+        "y": -6497.9404296875,
+        "z": 6.631281852722168
+      },
+      {
+        "key": "native_safe_8f77cd353b29d11a",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2241.322265625,
+        "y": -5394.51953125,
+        "z": 5.848484039306641
+      },
+      {
+        "key": "native_safe_be418080cdfcc177",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2240.695068359375,
+        "y": -5395.14453125,
+        "z": 2.798224925994873
+      },
+      {
+        "key": "native_safe_c9643c2d05e50386",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2241.30859375,
+        "y": -5390.1513671875,
+        "z": 5.848484039306641
+      },
+      {
+        "key": "native_safe_a7df09fc63be8e6c",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6097.966796875,
+        "y": 4369.01806640625,
+        "z": 16.427391052246094
+      },
+      {
+        "key": "native_safe_4067539004339d2e",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6422.60986328125,
+        "y": 3052.984619140625,
+        "z": 5.698515892028809
+      },
+      {
+        "key": "native_safe_d843a0cccb8e71b8",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6533.7744140625,
+        "y": 3974.046142578125,
+        "z": 9.213489532470703
+      },
+      {
+        "key": "native_safe_f7ac6de73f924ae4",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6411.072265625,
+        "y": 3909.370849609375,
+        "z": 17.91231918334961
+      },
+      {
+        "key": "native_safe_60b0b73f826aebec",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6337.7705078125,
+        "y": 3282.46630859375,
+        "z": 5.255104064941406
+      },
+      {
+        "key": "native_safe_35bced949e9e6b88",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2674.161865234375,
+        "y": -3532.0947265625,
+        "z": 14.639995574951172
+      },
+      {
+        "key": "native_safe_095ec3da3b0c898c",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2585.73291015625,
+        "y": -3283.583984375,
+        "z": 9.346628189086914
+      },
+      {
+        "key": "native_safe_f977085d98f6dc1a",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2743.251953125,
+        "y": -3166.9130859375,
+        "z": 5.997919082641602
+      },
+      {
+        "key": "native_safe_9b8d82b1c5d73718",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3007.606689453125,
+        "y": -3240.84716796875,
+        "z": 10.210517883300781
+      },
+      {
+        "key": "native_safe_76cb61c9c0b1f8eb",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2205.7041015625,
+        "y": -3194.30029296875,
+        "z": 9.968880653381348
+      },
+      {
+        "key": "native_safe_867cd978e7529f27",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3287.547607421875,
+        "y": -2966.279296875,
+        "z": 9.579981803894043
+      },
+      {
+        "key": "native_safe_e37a1b9136ebb705",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2653.72509765625,
+        "y": -3174.729248046875,
+        "z": 9.226460456848145
+      },
+      {
+        "key": "native_safe_fb1e120aa4be3f21",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2730.69482421875,
+        "y": -3168.020263671875,
+        "z": 8.848159790039062
+      },
+      {
+        "key": "native_safe_7ae548b45574076c",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3164.29638671875,
+        "y": 4054.686279296875,
+        "z": 27.035640716552734
+      },
+      {
+        "key": "native_safe_e82183755c8f4d97",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2642.379638671875,
+        "y": 4354.107421875,
+        "z": 23.135658264160156
+      },
+      {
+        "key": "native_safe_0f63e12bb54d199d",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2628.936279296875,
+        "y": 4352.55712890625,
+        "z": 22.30938148498535
+      },
+      {
+        "key": "native_safe_2e3aa244e8463aa3",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2634.9619140625,
+        "y": 4350.41552734375,
+        "z": 22.98477554321289
+      },
+      {
+        "key": "native_safe_8602098f94d2d513",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2578.80810546875,
+        "y": 4098.8623046875,
+        "z": 23.118942260742188
+      },
+      {
+        "key": "native_safe_43146067dbbf5f19",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2592.301025390625,
+        "y": 4099.896484375,
+        "z": 22.292665481567383
+      },
+      {
+        "key": "native_safe_9c9f7c60860238e6",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2586.362060546875,
+        "y": 4102.26708984375,
+        "z": 22.968059539794922
+      },
+      {
+        "key": "native_safe_d28076a8239117c9",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2789.6318359375,
+        "y": 4378.07666015625,
+        "z": 22.931446075439453
+      },
+      {
+        "key": "native_safe_a0af7bc52e17101e",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2794.30859375,
+        "y": 4368.18115234375,
+        "z": 26.31949234008789
+      },
+      {
+        "key": "native_safe_1f01f2405ce38a8d",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2653.9658203125,
+        "y": 4155.25146484375,
+        "z": 23.688899993896484
+      },
+      {
+        "key": "native_safe_395af8544b5f046c",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2765.745849609375,
+        "y": 4382.81005859375,
+        "z": 23.077159881591797
+      },
+      {
+        "key": "native_safe_459d89a435345332",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2696.43505859375,
+        "y": 4303.0791015625,
+        "z": 23.303125381469727
+      },
+      {
+        "key": "native_safe_3a2830f3622e8778",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2691.333251953125,
+        "y": 4305.61279296875,
+        "z": 23.003379821777344
+      },
+      {
+        "key": "native_safe_cd8fad15aedbbc7c",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2697.543212890625,
+        "y": 4303.4033203125,
+        "z": 22.32855224609375
+      },
+      {
+        "key": "native_safe_9d48602c35e73513",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3255.005859375,
+        "y": 4088.378662109375,
+        "z": 28.9857120513916
+      },
+      {
+        "key": "native_safe_d217e75469a50c27",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3259.37353515625,
+        "y": 4088.309814453125,
+        "z": 28.9857120513916
+      },
+      {
+        "key": "native_safe_b4602f519b0c5e50",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2774.289794921875,
+        "y": 4541.24365234375,
+        "z": 23.94725227355957
+      },
+      {
+        "key": "native_safe_c5ebcd74a21d0a12",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2776.324462890625,
+        "y": 4533.62451171875,
+        "z": 23.94589614868164
+      },
+      {
+        "key": "native_safe_6358017fb5d0b01f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2780.404296875,
+        "y": 4518.39404296875,
+        "z": 23.946361541748047
+      },
+      {
+        "key": "native_safe_24725d0c32dadb49",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6637.0712890625,
+        "y": 71.04032897949219,
+        "z": 9.226988792419434
+      },
+      {
+        "key": "native_safe_dbff66b43294c79a",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6640.107421875,
+        "y": 78.7498779296875,
+        "z": 9.377873420715332
+      },
+      {
+        "key": "native_safe_61ccc3d6611426c7",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6631.16259765625,
+        "y": 68.59542846679688,
+        "z": 8.551595687866211
+      },
+      {
+        "key": "native_safe_37ad4547a87581a2",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6823.4208984375,
+        "y": 135.73007202148438,
+        "z": 12.163613319396973
+      },
+      {
+        "key": "native_safe_6a5c017463edcbc2",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6676.35498046875,
+        "y": -363.44146728515625,
+        "z": 3.3716158866882324
+      },
+      {
+        "key": "native_safe_01cb544b13dd999f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -7080.646484375,
+        "y": 453.264892578125,
+        "z": 6.008917808532715
+      },
+      {
+        "key": "native_safe_6444925be07c3103",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6793.50537109375,
+        "y": 142.03146362304688,
+        "z": 15.389081001281738
+      },
+      {
+        "key": "native_safe_850204fd06a558f2",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6813.4033203125,
+        "y": -261.27996826171875,
+        "z": 3.330881118774414
+      },
+      {
+        "key": "native_safe_325807fee2fb9256",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -7340.4326171875,
+        "y": 691.1016845703125,
+        "z": 3.3155980110168457
+      },
+      {
+        "key": "native_safe_a66d682278dcec10",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6824.52099609375,
+        "y": 160.54330444335938,
+        "z": 15.436290740966797
+      },
+      {
+        "key": "native_safe_f4b52c1e05e43467",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6748.90234375,
+        "y": -200.5083770751953,
+        "z": 8.892900466918945
+      },
+      {
+        "key": "native_safe_16fa1228ea940871",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6808.2216796875,
+        "y": -208.66024780273438,
+        "z": 4.862117767333984
+      },
+      {
+        "key": "native_safe_14767d7878e3da08",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6746.0654296875,
+        "y": 26.008792877197266,
+        "z": 10.589105606079102
+      },
+      {
+        "key": "native_safe_369c3abc6c1b9028",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6740.6650390625,
+        "y": 24.196765899658203,
+        "z": 10.888850212097168
+      },
+      {
+        "key": "native_safe_fc14a2321283e29e",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6740.1103515625,
+        "y": 23.184024810791016,
+        "z": 9.914278030395508
+      },
+      {
+        "key": "native_safe_6068f35de54c1643",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6842.76611328125,
+        "y": 536.1763916015625,
+        "z": 2.7881410121917725
+      },
+      {
+        "key": "native_safe_2fa20ddc16af2c84",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6529.4912109375,
+        "y": 1.7604119777679443,
+        "z": 7.291464805603027
+      },
+      {
+        "key": "native_safe_ed40967fd217a8c1",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6539.861328125,
+        "y": 10.455100059509277,
+        "z": 8.117742538452148
+      },
+      {
+        "key": "native_safe_a023781c04541ef5",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6535.70068359375,
+        "y": 3.2894558906555176,
+        "z": 7.96685791015625
+      },
+      {
+        "key": "native_safe_a4d3113825f656cd",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -7306.22314453125,
+        "y": 260.3458251953125,
+        "z": 2.8342878818511963
+      },
+      {
+        "key": "native_safe_9737a77fe61f65fa",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1182.0540771484375,
+        "y": 2642.460205078125,
+        "z": 11.207537651062012
+      },
+      {
+        "key": "native_safe_cd85449508f877c1",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1002.4915161132812,
+        "y": 2964.823974609375,
+        "z": 11.968067169189453
+      },
+      {
+        "key": "native_safe_49c17e5887cfa60f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1397.8310546875,
+        "y": 3041.713134765625,
+        "z": 18.294546127319336
+      },
+      {
+        "key": "native_safe_0cfc8344831e3138",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1395.9306640625,
+        "y": 3047.3037109375,
+        "z": 18.126901626586914
+      },
+      {
+        "key": "native_safe_0dac83cf3bd48cec",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -5064.74072265625,
+        "y": -3277.513671875,
+        "z": 3.1324710845947266
+      },
+      {
+        "key": "native_safe_6272f20fe35b90d6",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -4758.10791015625,
+        "y": -3143.093017578125,
+        "z": 5.995474815368652
+      },
+      {
+        "key": "native_safe_0446416c634d0468",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -4942.25390625,
+        "y": -3181.01708984375,
+        "z": 2.5962910652160645
+      },
+      {
+        "key": "native_safe_4dccf8ad6654b8e3",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 295.4781799316406,
+        "y": 1260.944580078125,
+        "z": 2.4512290954589844
+      },
+      {
+        "key": "native_safe_f6d3e99cecd6bca4",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 369.03515625,
+        "y": 1262.767333984375,
+        "z": 6.721075057983398
+      },
+      {
+        "key": "native_safe_203b2bbaa33de209",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 933.2697143554688,
+        "y": 1310.333740234375,
+        "z": 3.1807620525360107
+      },
+      {
+        "key": "native_safe_c77fa8420e58df3f",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 927.7596435546875,
+        "y": 1312.4560546875,
+        "z": 3.0127310752868652
+      },
+      {
+        "key": "native_safe_21b22e0a4221c337",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 533.4376220703125,
+        "y": 1284.4847412109375,
+        "z": 2.640058994293213
+      },
+      {
+        "key": "native_safe_900109bb7aaf0c8b",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 591.9331665039062,
+        "y": 465.4226379394531,
+        "z": 3.241497039794922
+      },
+      {
+        "key": "native_safe_7d62707780fc1871",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 926.5123291015625,
+        "y": 627.336181640625,
+        "z": 4.6391777992248535
+      },
+      {
+        "key": "native_safe_208811173f00e0c0",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 976.779296875,
+        "y": 1314.293212890625,
+        "z": 3.1444339752197266
+      },
+      {
+        "key": "native_safe_5df705bfb429e123",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 167.9790496826172,
+        "y": 1223.6944580078125,
+        "z": 3.011096954345703
+      },
+      {
+        "key": "native_safe_94772f19b6ec0593",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 162.45828247070312,
+        "y": 1225.788818359375,
+        "z": 3.178740978240967
+      },
+      {
+        "key": "native_safe_b38f8e7a8c9d8196",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 629.6387939453125,
+        "y": 1115.1302490234375,
+        "z": 2.6254940032958984
+      },
+      {
+        "key": "native_safe_21ddbf539952c0a4",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 528.5722045898438,
+        "y": 1131.9583740234375,
+        "z": 2.6254940032958984
+      },
+      {
+        "key": "native_safe_a42e468c9c832c36",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 831.5299072265625,
+        "y": 1282.5799560546875,
+        "z": 2.577375888824463
+      },
+      {
+        "key": "native_safe_7b1cfffa147b4cd2",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 889.6380615234375,
+        "y": 1284.9783935546875,
+        "z": 3.229712963104248
+      },
+      {
+        "key": "native_safe_0bdf85a87b285143",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 756.9945068359375,
+        "y": 1381.336181640625,
+        "z": 3.315474033355713
+      },
+      {
+        "key": "native_safe_4b2a36f000168e92",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": 1083.6995849609375,
+        "y": 10.235580444335938,
+        "z": 4.8651251792907715
+      },
+      {
+        "key": "native_safe_2308cc59668deab1",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -249.99160766601562,
+        "y": -2547.554931640625,
+        "z": 3.1992290019989014
+      },
+      {
+        "key": "native_safe_e031f94208e80f2d",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1506.05615234375,
+        "y": 4489.51708984375,
+        "z": 22.525814056396484
+      },
+      {
+        "key": "native_safe_43513fb8472f233c",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -2468.47705078125,
+        "y": -5983.00390625,
+        "z": 4.192101001739502
+      },
+      {
+        "key": "native_safe_a2c81f3c409e4b57",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -999.5503540039062,
+        "y": 1490.375244140625,
+        "z": 4.3102707862854
+      },
+      {
+        "key": "native_safe_c02ac067819f63c6",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -1291.7730712890625,
+        "y": 449.7291259765625,
+        "z": 2.397217035293579
+      },
+      {
+        "key": "native_safe_11ffd2379ab901b3",
+        "descriptionI18nKey": "native_safe_code_e7616ee0",
+        "x": -6495.3251953125,
+        "y": -4399.849609375,
+        "z": 5.022817134857178
+      },
+      {
+        "key": "native_safe_143224d4d5f3854c",
+        "x": -3884.59130859375,
+        "y": 8582.140625,
+        "z": 3.206294059753418,
+        "descriptionI18nKey": "native_safe_runtime_code"
+      },
+      {
+        "key": "native_safe_93cdcbd71baeaa6d",
+        "descriptionI18nKey": "native_safe_code_df228ef1",
+        "x": -6560.830078125,
+        "y": 4320.48681640625,
+        "z": 4.892827987670898
+      },
+      {
+        "key": "native_safe_b2f2795530e646c7",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6583.33447265625,
+        "y": 4298.07958984375,
+        "z": 7.1055521965026855
+      },
+      {
+        "key": "native_safe_3185579520bc80d0",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6358.15673828125,
+        "y": 4318.08203125,
+        "z": 12.659431457519531
+      },
+      {
+        "key": "native_safe_1ddf720bb3960410",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6504.04052734375,
+        "y": 3551.99560546875,
+        "z": 5.145774841308594
+      },
+      {
+        "key": "native_safe_69bda208fd504b26",
+        "descriptionI18nKey": "native_safe_code_f3ae99a9",
+        "x": -5388.6328125,
+        "y": -3117.522705078125,
+        "z": 7.018883228302002
+      },
+      {
+        "key": "native_safe_b9d84e3b4f8aef92",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -6362.0283203125,
+        "y": 3593.904052734375,
+        "z": 8.302925109863281
+      },
+      {
+        "key": "native_safe_a50d950524776ca6",
+        "descriptionI18nKey": "native_safe_code_eb7c3415",
+        "x": -6383.4892578125,
+        "y": 3591.055908203125,
+        "z": 7.586534023284912
+      },
+      {
+        "key": "native_safe_5b827637e81ee3d9",
+        "descriptionI18nKey": "native_safe_code_d3eb1bfa",
+        "x": -4084.390380859375,
+        "y": 2038.57421875,
+        "z": 11.137758255004883
+      },
+      {
+        "key": "native_safe_29d11c936ab12c1a",
+        "descriptionI18nKey": "native_safe_code_5bfa840e",
+        "x": -3841.07568359375,
+        "y": -4955.83154296875,
+        "z": 3.1974079608917236
+      },
+      {
+        "key": "native_safe_69e7a0f3f09c913d",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -3839.233154296875,
+        "y": -4957.38720703125,
+        "z": 3.2671310901641846,
+        "hidden": true
+      },
+      {
+        "key": "native_safe_bf6599e73897bcbe",
+        "descriptionI18nKey": "native_safe_code_023882c2",
+        "x": -644.4398193359375,
+        "y": 658.8754272460938,
+        "z": 3.1680750846862793
+      },
+      {
+        "key": "native_safe_f403f4bbd0bcd2b0",
+        "descriptionI18nKey": "native_safe_code_7e3cb8ce",
+        "x": -2807.823486328125,
+        "y": 4507.3115234375,
+        "z": 23.696697235107422
+      },
+      {
+        "key": "native_safe_2047a881a2e91afa",
+        "descriptionI18nKey": "native_safe_code_432c15d4",
+        "x": -2049.43603515625,
+        "y": 3791.04736328125,
+        "z": 25.252058029174805
+      },
+      {
+        "key": "native_safe_4249472b8f53ee03",
+        "descriptionI18nKey": "native_safe_no_code",
+        "x": -4746.42529296875,
+        "y": 2468.8408203125,
+        "z": 17.369182586669922
+      },
+      {
+        "key": "native_safe_ccc65969b0634379",
+        "descriptionI18nKey": "native_safe_code_218fdf55",
+        "x": -2610.044189453125,
+        "y": 1390.9078369140625,
+        "z": 7.56822395324707
+      },
+      {
+        "key": "native_safe_6c80ba90cfadebd0",
+        "descriptionI18nKey": "native_safe_code_e12ee354",
+        "x": -3952.983154296875,
+        "y": -4096.83203125,
+        "z": 2.42025089263916
+      },
+      {
+        "key": "native_safe_7b3dda4905f817bd",
+        "descriptionI18nKey": "native_safe_code_ed58a10f",
+        "x": 148.4994659423828,
+        "y": 5274.9814453125,
+        "z": -0.06261499971151352
+      },
+      {
+        "key": "native_safe_b91f58971485aaa4",
+        "descriptionI18nKey": "native_safe_code_e2541195",
+        "x": 2035.0263671875,
+        "y": -499.7414855957031,
+        "z": 3.052140951156616
+      },
+      {
+        "key": "native_safe_7fcb05465548fef4",
+        "descriptionI18nKey": "native_safe_code_534c05a4",
+        "x": -8353.794921875,
+        "y": -327.38677978515625,
+        "z": 0.9794750213623047
+      },
+      {
+        "key": "native_safe_6c5298fae6a7aca3",
+        "descriptionI18nKey": "native_safe_code_21cbc21c",
+        "x": -762.9103393554688,
+        "y": 4373.32568359375,
+        "z": 19.146305084228516
+      }
+    ]
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "key": "native_fishing_hotspots",
+    "group": "activities",
+    "icon": "fishing_hotspots_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_fishing_hotspot_e862ce05",
+        "x": -4914.8,
+        "y": -543.4,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_d4d68afb",
+        "x": -3357.8,
+        "y": 464.3,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_b6ab185a",
+        "x": -3892.9,
+        "y": -7559.4,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_21f6c8d1",
+        "x": -1163.7,
+        "y": -5623.6,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_03fc8b70",
+        "x": -2087.5,
+        "y": 4515.8,
+        "z": 20
+      },
+      {
+        "key": "native_fishing_hotspot_b427be2a",
+        "x": -4373.1,
+        "y": 2486.1,
+        "z": 5
+      },
+      {
+        "key": "native_fishing_hotspot_39b80dda",
+        "x": -7133.7,
+        "y": -4228.3,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_cdc5d148",
+        "x": -1681.5,
+        "y": 7079.2,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_3fbeb479",
+        "x": -4967.8,
+        "y": -7340,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_4200da49",
+        "x": 458.7,
+        "y": 590.8,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_13f3998f",
+        "x": -2276.9,
+        "y": -8316.1,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_7a841c99",
+        "x": -9058.6,
+        "y": 4409.5,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_f5185367",
+        "x": -8494.1,
+        "y": 1478.1,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_f153548c",
+        "x": 2444.5,
+        "y": 2819.3,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_a4cb8bae",
+        "x": -3474.3,
+        "y": -2886.4,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_4351dfe0",
+        "x": 2789.9,
+        "y": 1355,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_da9a4d9a",
+        "x": -8256.8,
+        "y": -6906.6,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_00fa3742",
+        "x": -3971.5,
+        "y": 1541.6,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_29ece515",
+        "x": -2234.1,
+        "y": 4605.6,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_7b28b19f",
+        "x": -3844.7,
+        "y": -5812.6,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_787dd0e1",
+        "x": -6045.3,
+        "y": -3175.9,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_238f4ce8",
+        "x": -7480.2,
+        "y": -4681.9,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_a6214dc5",
+        "x": -3482.7,
+        "y": -4749.8,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_6ef8a528",
+        "x": 539.9,
+        "y": -2447.9,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_b7fcb5c7",
+        "x": 1111,
+        "y": 5551.8,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_213d2c80",
+        "x": -4216.1,
+        "y": -3804.9,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_62b797fa",
+        "x": -6621.7,
+        "y": 4622.8,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_2ad9ad40",
+        "x": -2517.6,
+        "y": -6803.4,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_3a60da48",
+        "x": -4933.3,
+        "y": 8230.6,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_7a84e8e6",
+        "x": -2016.7,
+        "y": 8855.1,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_894d1d1c",
+        "x": -7220.7,
+        "y": -1734.6,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_802f05ef",
+        "x": -8529.3,
+        "y": -1382.2,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_cb8b4218",
+        "x": -1719.5,
+        "y": -6214.1,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_5fa15402",
+        "x": 2587.4,
+        "y": -2305,
+        "z": 0
+      },
+      {
+        "key": "native_fishing_hotspot_38de9376",
+        "x": -356.7,
+        "y": 7332,
+        "z": 0
+      }
+    ]
+  }
+]

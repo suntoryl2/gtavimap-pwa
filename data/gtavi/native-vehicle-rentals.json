@@ -1,0 +1,24 @@
+[
+  {
+    "key": "rental_vehicles",
+    "group": "vehicles",
+    "icon": "rental_vehicles_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_vehicle_rental_8d9236a1",
+        "x": -3988.153076171875,
+        "y": 4844.412109375,
+        "z": 21.16900062561035
+      },
+      {
+        "key": "native_vehicle_rental_ec193524",
+        "x": -423.7904968261719,
+        "y": 1779.46435546875,
+        "z": 3.425837993621826
+      }
+    ]
+  }
+]

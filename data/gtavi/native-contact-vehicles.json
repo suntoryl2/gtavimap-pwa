@@ -1,0 +1,137 @@
+[
+  {
+    "key": "randy_vehicles",
+    "group": "vehicles",
+    "icon": "randy_vehicles_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_contact_vehicle_1a82f38d",
+        "x": -1632.8740234375,
+        "y": 3498.826904296875,
+        "z": 32,
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_0d1f3bb2",
+        "x": 102.91120910644531,
+        "y": 338.45159912109375,
+        "z": 3.5,
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_1e7cf2cd",
+        "x": -1099.1220703125,
+        "y": -2778.525390625,
+        "z": 3.358112096786499,
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_61dd8cd9",
+        "x": 2010.74462890625,
+        "y": 121.83606719970703,
+        "z": 2.519711971282959,
+        "descriptionI18nKey": "native_vehicle_zorrusso_access",
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_07d1d866",
+        "x": -2486.863037109375,
+        "y": -3411.763916015625,
+        "z": 9.25690746307373,
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_da9123e7",
+        "x": -834.2214965820312,
+        "y": 783.0423583984375,
+        "z": 6.822718143463135,
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_57079dae",
+        "x": -1639.0791015625,
+        "y": -1800.086669921875,
+        "z": 4.9327239990234375,
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_ffc7f852",
+        "x": -1970.3077392578125,
+        "y": 7034.6953125,
+        "z": 42.80583190917969,
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_c313872d",
+        "x": 648.0189819335938,
+        "y": 3771.637939453125,
+        "z": 5.7870001792907715,
+        "hidden": true
+      }
+    ]
+  },
+  {
+    "key": "moses_vehicles",
+    "group": "vehicles",
+    "icon": "moses_vehicles_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_contact_vehicle_8729196d",
+        "x": -6501.2509765625,
+        "y": 2853.75390625,
+        "z": 4.707564830780029,
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_05e84bf3",
+        "x": -3029.6396484375,
+        "y": 3958.634765625,
+        "z": 21.721267700195312,
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_cc55096c",
+        "x": -5070.44970703125,
+        "y": 7065.5498046875,
+        "z": 31.16815185546875,
+        "descriptionI18nKey": "native_vehicle_vamos_access",
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_c655f1b7",
+        "x": -6857.240234375,
+        "y": 3767.29296875,
+        "z": 3.1002190113067627,
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_c7a4a8c4",
+        "x": -7666.802734375,
+        "y": 4677.26416015625,
+        "z": 5.600298881530762,
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_b9c704b2",
+        "x": -3658.838623046875,
+        "y": 1700.652099609375,
+        "z": 3.88681697845459,
+        "descriptionI18nKey": "native_vehicle_bandito_access",
+        "hidden": true
+      },
+      {
+        "key": "native_contact_vehicle_c834c95a",
+        "x": -6343.55859375,
+        "y": 4499.57421875,
+        "z": 10.573102951049805,
+        "hidden": true
+      }
+    ]
+  }
+]

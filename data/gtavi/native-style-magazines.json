@@ -1,0 +1,209 @@
+[
+  {
+    "key": "native_style_magazines",
+    "group": "exploration",
+    "icon": "magazines_blip",
+    "color": "#9eb6f4",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "style_magazine_jason_08",
+        "screenshot": "media/gtavi/style_magazine_jason_08.webp",
+        "x": -1228.0623779296875,
+        "y": -1442.4862060546875,
+        "z": 148.27825927734375
+      },
+      {
+        "key": "style_magazine_jason_11",
+        "screenshot": "media/gtavi/style_magazine_jason_11.webp",
+        "x": -2621.3466796875,
+        "y": 661.1495971679688,
+        "z": 3.7406489849090576
+      },
+      {
+        "key": "style_magazine_jason_07",
+        "screenshot": "media/gtavi/style_magazine_jason_07.webp",
+        "x": -2647.509033203125,
+        "y": 462.87701416015625,
+        "z": 3.55302095413208
+      },
+      {
+        "key": "style_magazine_lucia_08",
+        "screenshot": "media/gtavi/style_magazine_lucia_08.webp",
+        "x": -1625.261962890625,
+        "y": 455.66339111328125,
+        "z": 4.075620174407959
+      },
+      {
+        "key": "style_magazine_lucia_07",
+        "screenshot": "media/gtavi/native_scan_79ac573f.webp",
+        "x": -5310.432951203204,
+        "y": 3469.2462650551806,
+        "z": 67.30000305175781
+      },
+      {
+        "key": "style_magazine_lucia_03",
+        "screenshot": "media/gtavi/style_magazine_lucia_03.webp",
+        "x": -233.13490295410156,
+        "y": 2031.498046875,
+        "z": 1.9540660381317139
+      },
+      {
+        "key": "style_magazine_lucia_14",
+        "screenshot": "media/gtavi/style_magazine_lucia_14.webp",
+        "x": -457.61309814453125,
+        "y": 1815.0670166015625,
+        "z": 8.111659049987793
+      },
+      {
+        "key": "style_magazine_jason_10",
+        "screenshot": "media/gtavi/style_magazine_jason_10.webp",
+        "x": -244.0906982421875,
+        "y": 2185.990966796875,
+        "z": 2.4704430103302
+      },
+      {
+        "key": "style_magazine_jason_06",
+        "screenshot": "media/gtavi/style_magazine_jason_06.webp",
+        "x": -288.86163330078125,
+        "y": 1099.96533203125,
+        "z": 2.799920082092285
+      },
+      {
+        "key": "style_magazine_lucia_04",
+        "screenshot": "media/gtavi/style_magazine_lucia_04.webp",
+        "x": 1946.388427734375,
+        "y": 1828.87744140625,
+        "z": 40.07112121582031
+      },
+      {
+        "key": "style_magazine_jason_04",
+        "screenshot": "media/gtavi/style_magazine_jason_04.webp",
+        "x": 1699.7860107421875,
+        "y": 1045.0140380859375,
+        "z": 24.929569244384766
+      },
+      {
+        "key": "style_magazine_lucia_02",
+        "screenshot": "media/gtavi/style_magazine_lucia_02.webp",
+        "x": 1746.5,
+        "y": -203.24099731445312,
+        "z": 139.1540069580078
+      },
+      {
+        "key": "style_magazine_lucia_11",
+        "screenshot": "media/gtavi/style_magazine_lucia_11.webp",
+        "x": 1486.864013671875,
+        "y": 77.43318176269531,
+        "z": 109.63042449951172
+      },
+      {
+        "key": "style_magazine_lucia_05",
+        "screenshot": "media/gtavi/style_magazine_lucia_05.webp",
+        "x": -976.5023803710938,
+        "y": 1507.2203369140625,
+        "z": 4.508060932159424
+      },
+      {
+        "key": "style_magazine_jason_03",
+        "screenshot": "media/gtavi/native_scan_2f5562af.webp",
+        "x": -1832.4219970703125,
+        "y": -2443.7958984375,
+        "z": 7.954891204833984
+      },
+      {
+        "key": "style_magazine_jason_12",
+        "screenshot": "media/gtavi/native_scan_e219f40f.webp",
+        "x": -2177.141357421875,
+        "y": -5280.681640625,
+        "z": 3.8035900592803955
+      },
+      {
+        "key": "style_magazine_jason_02",
+        "screenshot": "media/gtavi/native_scan_009a853a.webp",
+        "x": -1871.280029296875,
+        "y": -5418.3701171875,
+        "z": 13.03969955444336
+      },
+      {
+        "key": "style_magazine_lucia_12",
+        "screenshot": "media/gtavi/native_scan_308755cc.webp",
+        "x": -2744.26904296875,
+        "y": -6078.2001953125,
+        "z": 6.064791202545166
+      },
+      {
+        "key": "style_magazine_lucia_15",
+        "screenshot": "media/gtavi/native_scan_9785a3c7.webp",
+        "x": -5235.15576171875,
+        "y": -7273.37646484375,
+        "z": 1.350600004196167
+      },
+      {
+        "key": "style_magazine_jason_01",
+        "screenshot": "media/gtavi/native_scan_1227a854.webp",
+        "x": -6972.50439453125,
+        "y": 3743.251953125,
+        "z": 4.970250129699707
+      },
+      {
+        "key": "style_magazine_lucia_09",
+        "screenshot": "media/gtavi/native_scan_40f2f6a3.webp",
+        "x": -6134.09228515625,
+        "y": 4378.58544921875,
+        "z": 16.064842224121094
+      },
+      {
+        "key": "style_magazine_lucia_06",
+        "screenshot": "media/gtavi/native_scan_a7da339a.webp",
+        "x": -2803.51806640625,
+        "y": -3327.2890625,
+        "z": 4.088479995727539
+      },
+      {
+        "key": "style_magazine_lucia_13",
+        "screenshot": "media/gtavi/native_scan_01e9f88e.webp",
+        "x": -2628.017822265625,
+        "y": -3471.827880859375,
+        "z": 9.11170482635498
+      },
+      {
+        "key": "style_magazine_lucia_01",
+        "screenshot": "media/gtavi/style_magazine_lucia_01.webp",
+        "x": -7361.68505859375,
+        "y": 291.46685791015625,
+        "z": 11.44527816772461
+      },
+      {
+        "key": "style_magazine_lucia_10",
+        "screenshot": "media/gtavi/native_scan_1b29ab11.webp",
+        "x": -1571.643310546875,
+        "y": 2947.26513671875,
+        "z": 16.89699935913086
+      },
+      {
+        "key": "style_magazine_jason_09",
+        "screenshot": "media/gtavi/native_scan_4e590c48.webp",
+        "x": -5146.6494140625,
+        "y": -3122.525390625,
+        "z": 3.734110116958618
+      },
+      {
+        "key": "style_magazine_jason_13",
+        "screenshot": "media/gtavi/native_scan_adbf8b5b.webp",
+        "x": -4930.98583984375,
+        "y": -2988.708984375,
+        "z": 7.251580238342285
+      },
+      {
+        "key": "style_magazine_jason_05",
+        "screenshot": "media/gtavi/native_scan_a133c66a.webp",
+        "x": -343.1629638671875,
+        "y": -2583.48095703125,
+        "z": 2.0350019931793213
+      }
+    ]
+  }
+]

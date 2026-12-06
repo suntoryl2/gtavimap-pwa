@@ -1,0 +1,1991 @@
+[
+  {
+    "key": "native_waink_landmarks",
+    "group": "waink_locations",
+    "icon": "landmarks_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "waink_sahara_arena",
+        "screenshot": "media/gtavi/native_scan_aaf324b9.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -366.6825866699219,
+        "y": 476.7052917480469,
+        "z": 2.25
+      },
+      {
+        "key": "waink_downtown_periscope",
+        "screenshot": "media/gtavi/native_scan_7805411a.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -332.0956115722656,
+        "y": -326.67034912109375,
+        "z": 5
+      },
+      {
+        "key": "waink_dock_ring",
+        "screenshot": "media/gtavi/native_scan_fab1cb21.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": 21.20322036743164,
+        "y": 130.57440185546875,
+        "z": 2
+      },
+      {
+        "key": "waink_iaas_friends_of_freedom",
+        "screenshot": "media/gtavi/native_scan_62c79c3b.webp",
+        "descriptionI18nKey": "native_waink_landmarks_area",
+        "x": -370.7167053222656,
+        "y": -83.76541137695312,
+        "z": 3.0000059008598328
+      },
+      {
+        "key": "waink_kalaga_lookout",
+        "screenshot": "media/gtavi/waink_kalaga_lookout.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -4109.5439453125,
+        "y": 6432.89404296875,
+        "z": 280.9939880371094
+      },
+      {
+        "key": "waink_bonanza_giant",
+        "screenshot": "media/gtavi/waink_bonanza_giant.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -4122.98291015625,
+        "y": 8146.55712890625,
+        "z": 76
+      },
+      {
+        "key": "waink_lawton_co_paper_mill",
+        "screenshot": "media/gtavi/waink_lawton_co_paper_mill.webp",
+        "descriptionI18nKey": "native_waink_landmarks_area",
+        "x": -4078.195068359375,
+        "y": 7394.0927734375,
+        "z": 40
+      },
+      {
+        "key": "waink_grayson_assembly",
+        "screenshot": "media/gtavi/waink_grayson_assembly.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -5496.60400390625,
+        "y": 6894.373046875,
+        "z": 16.78499984741211
+      },
+      {
+        "key": "waink_grayson_cairns",
+        "screenshot": "media/gtavi/waink_grayson_cairns.webp",
+        "descriptionI18nKey": "native_waink_landmarks_area",
+        "x": -4258.75,
+        "y": 6343.5380859375,
+        "z": 257
+      },
+      {
+        "key": "waink_outlaws_cabin",
+        "screenshot": "media/gtavi/waink_outlaws_cabin.webp",
+        "descriptionI18nKey": "native_waink_landmarks_area",
+        "x": -3573.6480999567248,
+        "y": 8128.112898515584,
+        "z": 80,
+        "mapAnchor": {
+          "x": -3573.6480999567248,
+          "y": 8133.112898515584,
+          "z": 80
+        }
+      },
+      {
+        "key": "waink_hoffman_observatory",
+        "screenshot": "media/gtavi/waink_hoffman_observatory.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -4425.78076171875,
+        "y": 5358.1328125,
+        "z": 169
+      },
+      {
+        "key": "waink_farmer_scrumpys_apple_orchard",
+        "screenshot": "media/gtavi/waink_farmer_scrumpys_apple_orchard.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -5834.97705078125,
+        "y": 5293.49609375,
+        "z": 66.51899719238281
+      },
+      {
+        "key": "waink_howe_dairy_farms_big_udder",
+        "screenshot": "media/gtavi/native_scan_8af265ec.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -5046.73681640625,
+        "y": 3387.18798828125,
+        "z": 52.5
+      },
+      {
+        "key": "waink_tuckers_citrus_farms_water_tower",
+        "screenshot": "media/gtavi/native_scan_cb3161d0.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -3913.820068359375,
+        "y": 2967.050048828125,
+        "z": 30.5
+      },
+      {
+        "key": "waink_wild_hog_point_radar_base",
+        "screenshot": "media/gtavi/native_scan_02a2c542.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -7514.5908203125,
+        "y": 3243.14990234375,
+        "z": 35
+      },
+      {
+        "key": "waink_sky_ride",
+        "screenshot": "media/gtavi/native_scan_0d2fefed.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -4184.5400390625,
+        "y": 2629.85009765625,
+        "z": 9
+      },
+      {
+        "key": "waink_vice_city_sign",
+        "screenshot": "media/gtavi/native_scan_0fd9dfac.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -3767.18408203125,
+        "y": -458.21258544921875,
+        "z": 8
+      },
+      {
+        "key": "waink_pelican_valley_observation_tower",
+        "screenshot": "media/gtavi/native_scan_7f29dc0f.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -3748.708251953125,
+        "y": -2711.1669921875,
+        "z": 31
+      },
+      {
+        "key": "waink_tallaloko_amphitheater",
+        "screenshot": "media/gtavi/waink_tallaloko_amphitheater.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -2498.60009765625,
+        "y": 7049.18603515625,
+        "z": 133
+      },
+      {
+        "key": "waink_unidentified_building",
+        "screenshot": "media/gtavi/waink_unidentified_building.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": 132.48800659179688,
+        "y": 5293.6640625,
+        "z": 2.75
+      },
+      {
+        "key": "waink_st_lucia_lighthouse",
+        "screenshot": "media/gtavi/waink_st_lucia_lighthouse.webp",
+        "descriptionI18nKey": "native_waink_landmarks_area",
+        "x": 658.8394775390625,
+        "y": 6321.03125,
+        "z": 6
+      },
+      {
+        "key": "waink_fleeca_field",
+        "screenshot": "media/gtavi/waink_fleeca_field.webp",
+        "x": -1475.2769775390625,
+        "y": 1017.364990234375,
+        "z": 2.299999952316284,
+        "mapAnchor": {
+          "x": -1475.4783935546875,
+          "y": 1017.444091796875,
+          "z": 3.4846930503845215
+        }
+      },
+      {
+        "key": "waink_riquezas_keys_radome",
+        "screenshot": "media/gtavi/native_scan_ff98d15f.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -8083.2578125,
+        "y": -6803.27978515625,
+        "z": 3.615999937057495
+      },
+      {
+        "key": "waink_badger_r_d_tower",
+        "screenshot": "media/gtavi/native_scan_43d79910.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -2647.81005859375,
+        "y": -6031.10986328125,
+        "z": 1.5
+      },
+      {
+        "key": "waink_bobcat_key_experimental_home",
+        "screenshot": "media/gtavi/native_scan_c13f5299.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -6513.84521484375,
+        "y": -2413.820068359375,
+        "z": 0.968999981880188
+      },
+      {
+        "key": "waink_belpoint_lighthouse",
+        "screenshot": "media/gtavi/waink_belpoint_lighthouse.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -7977.19189453125,
+        "y": -499.83209228515625,
+        "z": 1.5
+      },
+      {
+        "key": "waink_thicc_herbie",
+        "screenshot": "media/gtavi/native_scan_4df16adf.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -4915.216796875,
+        "y": -7169.7880859375,
+        "z": 0
+      },
+      {
+        "key": "waink_gellhorn_fun_fair",
+        "screenshot": "media/gtavi/native_scan_b74f8002.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -6528.26904296875,
+        "y": 3232.802001953125,
+        "z": 3.5
+      },
+      {
+        "key": "waink_old_goliath",
+        "screenshot": "media/gtavi/native_scan_92aeb6c1.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -3365.13818359375,
+        "y": 4243.5556640625,
+        "z": 33.348411560058594
+      },
+      {
+        "key": "waink_aqua_stadium",
+        "screenshot": "media/gtavi/native_scan_4ac3a6e8.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": 605.1610107421875,
+        "y": -1869.677978515625,
+        "z": 1.093000054359436
+      },
+      {
+        "key": "waink_courtland_park_stadium",
+        "screenshot": "media/gtavi/native_scan_34cf33f6.webp",
+        "descriptionI18nKey": "native_waink_landmarks_target",
+        "x": -250.89100646972656,
+        "y": -1931.3070068359375,
+        "z": 4.949999809265137
+      }
+    ]
+  },
+  {
+    "key": "native_waink_curiosities",
+    "group": "waink_locations",
+    "icon": "curiosities_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "waink_c0_b8_fairing",
+        "screenshot": "media/gtavi/waink_c0_b8_fairing.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -5420.65283203125,
+        "y": 7891.47021484375,
+        "z": 2.5
+      },
+      {
+        "key": "waink_wreck_of_the_meerwunder",
+        "screenshot": "media/gtavi/waink_wreck_of_the_meerwunder.webp",
+        "x": -5356.8408203125,
+        "y": 8079.865234375,
+        "z": 1.6990000009536743,
+        "mapAnchor": {
+          "x": -5276.10302734375,
+          "y": 8127.4365234375,
+          "z": 5.588418006896973
+        }
+      },
+      {
+        "key": "waink_c0_b8_debris",
+        "screenshot": "media/gtavi/waink_c0_b8_debris.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -5931.7431640625,
+        "y": 7656.4375,
+        "z": 2.5
+      },
+      {
+        "key": "waink_pet_cemetery",
+        "screenshot": "media/gtavi/waink_pet_cemetery.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -5624.71484375,
+        "y": 6603.2001953125,
+        "z": 45.5
+      },
+      {
+        "key": "waink_c0_b8_engine",
+        "screenshot": "media/gtavi/waink_c0_b8_engine.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -4214.736328125,
+        "y": 7817.20751953125,
+        "z": 68.5
+      },
+      {
+        "key": "waink_fairy_lane",
+        "screenshot": "media/gtavi/waink_fairy_lane.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -5447.8720703125,
+        "y": 6587.111328125,
+        "z": 74
+      },
+      {
+        "key": "waink_fossilized_prints",
+        "screenshot": "media/gtavi/waink_fossilized_prints.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -4387.646969794241,
+        "y": 7376.435033875794,
+        "z": 6.575408935546875
+      },
+      {
+        "key": "waink_imperial_spanish_ruins",
+        "screenshot": "media/gtavi/waink_imperial_spanish_ruins.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -4591.994140625,
+        "y": 6197.259765625,
+        "z": 285
+      },
+      {
+        "key": "waink_lovers_lookout",
+        "screenshot": "media/gtavi/waink_lovers_lookout.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -4989.69287109375,
+        "y": 5963.58349609375,
+        "z": 180
+      },
+      {
+        "key": "waink_big_entrance",
+        "screenshot": "media/gtavi/native_scan_684e2b41.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": 1861.323974609375,
+        "y": -1348.739990234375,
+        "z": 7.814000129699707
+      },
+      {
+        "key": "waink_anti_sugar_residence",
+        "screenshot": "media/gtavi/native_scan_628a13e8.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -3192.22412109375,
+        "y": 3744.52099609375,
+        "z": 24
+      },
+      {
+        "key": "waink_dino_golf",
+        "screenshot": "media/gtavi/native_scan_53187635.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -4514.27197265625,
+        "y": 3829.44189453125,
+        "z": 18.75
+      },
+      {
+        "key": "waink_hovercraft_crash",
+        "screenshot": "media/gtavi/native_scan_b7397fd6.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -9114.0126953125,
+        "y": 1794.501953125,
+        "z": 2
+      },
+      {
+        "key": "waink_selkie_hole",
+        "screenshot": "media/gtavi/native_scan_0edbe920.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -4527.0478515625,
+        "y": 2689.862060546875,
+        "z": 4.322999954223633
+      },
+      {
+        "key": "waink_deserted_home",
+        "screenshot": "media/gtavi/native_scan_90557d4a.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -4081.51904296875,
+        "y": 2036.0521240234375,
+        "z": 10
+      },
+      {
+        "key": "waink_vibrant_pond",
+        "screenshot": "media/gtavi/native_scan_01a63ff1.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -3406.628662109375,
+        "y": -5179.814453125,
+        "z": 4
+      },
+      {
+        "key": "waink_camp_moonflower",
+        "screenshot": "media/gtavi/native_scan_41a0d346.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -4116.259765625,
+        "y": 1879.3270263671875,
+        "z": 5
+      },
+      {
+        "key": "waink_intriguing_substance",
+        "screenshot": "media/gtavi/waink_intriguing_substance.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -1298.65283203125,
+        "y": 6926.86181640625,
+        "z": 12.820000171661377
+      },
+      {
+        "key": "waink_promotional_sand_vehicles",
+        "screenshot": "media/gtavi/waink_promotional_sand_vehicles.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": 2007.22802734375,
+        "y": 315.9549865722656,
+        "z": 2.4019999504089355
+      },
+      {
+        "key": "waink_goose_key_carcass",
+        "screenshot": "media/gtavi/native_scan_eed53805.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -6618.72021484375,
+        "y": -5802.7119140625,
+        "z": 2.5
+      },
+      {
+        "key": "waink_christmas_house",
+        "screenshot": "media/gtavi/native_scan_991588d6.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -2777.10400390625,
+        "y": -6145.39599609375,
+        "z": 4
+      },
+      {
+        "key": "waink_plunge_masters_deep_sea_chalet",
+        "screenshot": "media/gtavi/native_scan_9df18751.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -2921.043212890625,
+        "y": -6299.73291015625,
+        "z": 2
+      },
+      {
+        "key": "waink_dead_sharks",
+        "screenshot": "media/gtavi/native_scan_7884c111.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -4123.01416015625,
+        "y": -4853.4375,
+        "z": 2.5
+      },
+      {
+        "key": "waink_noflusher_homestead",
+        "screenshot": "media/gtavi/native_scan_d08277af.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -4812.8359375,
+        "y": -4242.087890625,
+        "z": 1
+      },
+      {
+        "key": "waink_wetman_bay_carcass",
+        "screenshot": "media/gtavi/native_scan_31acb586.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -4543.671875,
+        "y": -4605.14404296875,
+        "z": 2.5
+      },
+      {
+        "key": "waink_desert_island_piano",
+        "screenshot": "media/gtavi/native_scan_f3f53a40.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -3867.950439453125,
+        "y": -5523.146484375,
+        "z": 1.5
+      },
+      {
+        "key": "waink_derelict_spy_vessel",
+        "screenshot": "media/gtavi/native_scan_bcad482d.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -5553.41650390625,
+        "y": -6718.7197265625,
+        "z": 1.1749999523162842
+      },
+      {
+        "key": "waink_beach_party_site",
+        "screenshot": "media/gtavi/native_scan_af473441.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -5895.11376953125,
+        "y": -6168.0029296875,
+        "z": 1
+      },
+      {
+        "key": "waink_abismo_key_carcass",
+        "screenshot": "media/gtavi/native_scan_67fea22d.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -4471.8330078125,
+        "y": -7431.14599609375,
+        "z": 2.5
+      },
+      {
+        "key": "waink_fingerpost",
+        "screenshot": "media/gtavi/native_scan_83dce25e.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -5964.68701171875,
+        "y": -6239.51904296875,
+        "z": 1.850000023841858
+      },
+      {
+        "key": "waink_spaceship_house",
+        "screenshot": "media/gtavi/native_scan_deb1fa05.webp",
+        "descriptionI18nKey": "native_waink_curiosities_target",
+        "x": -3197.2451171875,
+        "y": 4073.716064453125,
+        "z": 29
+      },
+      {
+        "key": "waink_halloween_house",
+        "screenshot": "media/gtavi/native_scan_1c020ead.webp",
+        "x": -6698.419921875,
+        "y": 59.560604095458984,
+        "z": 15,
+        "mapAnchor": {
+          "x": -6648.22412109375,
+          "y": 51.46858596801758,
+          "z": 10.24271011352539
+        }
+      },
+      {
+        "key": "waink_belville_topiary",
+        "screenshot": "media/gtavi/native_scan_56387e9d.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -1109.2838134765625,
+        "y": 2632.624755859375,
+        "z": 12.5
+      },
+      {
+        "key": "waink_unidentified_animal_pen_uap",
+        "screenshot": "media/gtavi/native_scan_c0804c6e.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": -4902.396484375,
+        "y": -2883.3798828125,
+        "z": 7.5
+      },
+      {
+        "key": "waink_mermaid_display",
+        "screenshot": "media/gtavi/native_scan_4239da30.webp",
+        "descriptionI18nKey": "native_waink_curiosities_area",
+        "x": 184.16241455078125,
+        "y": -1641.0076904296875,
+        "z": 4.351996898651123
+      }
+    ]
+  },
+  {
+    "key": "native_waink_sculptures",
+    "group": "waink_locations",
+    "icon": "sculptures_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "waink_mother_rushwood",
+        "screenshot": "media/gtavi/waink_mother_rushwood.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -948.6571044921875,
+        "y": 6850.287109375,
+        "z": 5
+      },
+      {
+        "key": "waink_leonida_snow",
+        "screenshot": "media/gtavi/native_scan_1c2d085f.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -379.56988525390625,
+        "y": -387.5447082519531,
+        "z": 2
+      },
+      {
+        "key": "waink_pixel_fountain",
+        "screenshot": "media/gtavi/native_scan_d8058599.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -754.9630126953125,
+        "y": -869.6510009765625,
+        "z": 2
+      },
+      {
+        "key": "waink_colossus",
+        "screenshot": "media/gtavi/waink_colossus.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -1165.28173828125,
+        "y": -1914.2010498046875,
+        "z": 2.75
+      },
+      {
+        "key": "waink_chariot_to_valhalla",
+        "screenshot": "media/gtavi/waink_chariot_to_valhalla.webp",
+        "descriptionI18nKey": "native_waink_sculptures_area",
+        "x": -4838.666015625,
+        "y": 7054.7958984375,
+        "z": 37.375
+      },
+      {
+        "key": "waink_junkyard_t_rex",
+        "screenshot": "media/gtavi/waink_junkyard_t_rex.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -2658.2041015625,
+        "y": 7540.919921875,
+        "z": 63
+      },
+      {
+        "key": "waink_thrillbilly_mascot",
+        "screenshot": "media/gtavi/native_scan_93b072cb.webp",
+        "descriptionI18nKey": "native_waink_sculptures_area",
+        "x": -4837.794921875,
+        "y": 4355.923828125,
+        "z": 25.5
+      },
+      {
+        "key": "waink_monument_of_leonidan_supremacy",
+        "screenshot": "media/gtavi/waink_monument_of_leonidan_supremacy.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -5871.31005859375,
+        "y": 5542.60107421875,
+        "z": 91
+      },
+      {
+        "key": "waink_monument_of_leonida",
+        "screenshot": "media/gtavi/native_scan_365cc952.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -5925.72021484375,
+        "y": 3591.4951171875,
+        "z": 75
+      },
+      {
+        "key": "waink_buckskin_swamp_totem",
+        "screenshot": "media/gtavi/native_scan_cae7d275.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -4144.8779296875,
+        "y": 1163.2073974609375,
+        "z": 2
+      },
+      {
+        "key": "waink_gimme_all_your_oil",
+        "screenshot": "media/gtavi/waink_gimme_all_your_oil.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -114.50209045410156,
+        "y": 2020.8026123046875,
+        "z": 2.5
+      },
+      {
+        "key": "waink_catalan_blvd_garden",
+        "screenshot": "media/gtavi/waink_catalan_blvd_garden.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -211.3588104248047,
+        "y": 1640.0819091796875,
+        "z": 2
+      },
+      {
+        "key": "waink_flam_gummies",
+        "screenshot": "media/gtavi/waink_flam_gummies.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -112.54000091552734,
+        "y": 692.4970092773438,
+        "z": 6.747000217437744
+      },
+      {
+        "key": "waink_princess_robot_bubblegum_statue",
+        "screenshot": "media/gtavi/waink_princess_robot_bubblegum_statue.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": 1987.14208984375,
+        "y": 1563.0780029296875,
+        "z": 3.1500000953674316
+      },
+      {
+        "key": "waink_vice_museum_of_art_sculpture",
+        "screenshot": "media/gtavi/waink_vice_museum_of_art_sculpture.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": 1830.52001953125,
+        "y": 1448.6099853515625,
+        "z": 3
+      },
+      {
+        "key": "waink_neptune_rises",
+        "screenshot": "media/gtavi/waink_neptune_rises.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": 1284.8599853515625,
+        "y": 2749.35107421875,
+        "z": 3
+      },
+      {
+        "key": "waink_large_lure",
+        "screenshot": "media/gtavi/waink_large_lure.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": 1564.75,
+        "y": -318.0533142089844,
+        "z": 5.125
+      },
+      {
+        "key": "waink_fatal_incursion_plaque",
+        "screenshot": "media/gtavi/native_scan_a5722783.webp",
+        "descriptionI18nKey": "native_waink_sculptures_area",
+        "x": -3394.208984375,
+        "y": -6847.0439453125,
+        "z": 5
+      },
+      {
+        "key": "waink_the_wonder_whale",
+        "screenshot": "media/gtavi/native_scan_38dcb1b5.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -2937.131103515625,
+        "y": -6427.169921875,
+        "z": 3.5
+      },
+      {
+        "key": "waink_triangler_sculpture",
+        "screenshot": "media/gtavi/native_scan_47d26c3d.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -1449.9150390625,
+        "y": -4717.09619140625,
+        "z": 1.9550000429153442
+      },
+      {
+        "key": "waink_grassrivers_visitor_center_statue",
+        "screenshot": "media/gtavi/native_scan_fa7c4a86.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -2707.011962890625,
+        "y": -4723.47216796875,
+        "z": 2
+      },
+      {
+        "key": "waink_the_grand_turkey_of_capri",
+        "screenshot": "media/gtavi/waink_the_grand_turkey_of_capri.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": -6631.2060546875,
+        "y": 396.2587585449219,
+        "z": 10
+      },
+      {
+        "key": "waink_blanco_memorial",
+        "screenshot": "media/gtavi/waink_blanco_memorial.webp",
+        "descriptionI18nKey": "native_waink_sculptures_target",
+        "x": 792.0059814453125,
+        "y": 930.010986328125,
+        "z": 3
+      }
+    ]
+  },
+  {
+    "key": "native_unique_playlists",
+    "group": "exploration",
+    "icon": "unique_playlists_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "playlist_01",
+        "x": -788.73095703125,
+        "y": 476.08551025390625,
+        "z": 4.360349178314209
+      },
+      {
+        "key": "playlist_02",
+        "x": -794.8902587890625,
+        "y": 482.0393371582031,
+        "z": 3.1405580043792725
+      },
+      {
+        "key": "playlist_03",
+        "x": -759.0257568359375,
+        "y": 482.4880065917969,
+        "z": 4.730000019073486
+      },
+      {
+        "key": "playlist_04",
+        "screenshot": "media/gtavi/playlist_04.webp",
+        "x": -683.0891723632812,
+        "y": 1199.1204833984375,
+        "z": 6
+      },
+      {
+        "key": "playlist_05",
+        "screenshot": "media/gtavi/playlist_05.webp",
+        "x": -1010.6847534179688,
+        "y": 1490.8267822265625,
+        "z": 4.5
+      },
+      {
+        "key": "playlist_06",
+        "screenshot": "media/gtavi/playlist_06.webp",
+        "x": -1057.3680419921875,
+        "y": 1395.07373046875,
+        "z": 4
+      },
+      {
+        "key": "playlist_07",
+        "screenshot": "media/gtavi/playlist_07.webp",
+        "x": -941.9871826171875,
+        "y": 1311.507080078125,
+        "z": 4.1505842208862305
+      }
+    ]
+  },
+  {
+    "key": "native_waink_peewees_billboards",
+    "group": "waink_locations",
+    "icon": "1010_murals_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "waink_peewees_billboard_lummox_county",
+        "screenshot": "media/gtavi/waink_peewees_billboard_lummox_county.webp",
+        "descriptionI18nKey": "native_waink_peewees_billboards_target",
+        "x": -5018.87890625,
+        "y": 6513.28466796875,
+        "z": 147.04400634765625
+      },
+      {
+        "key": "waink_peewees_billboard_mariana_county",
+        "screenshot": "media/gtavi/native_scan_1889000f.webp",
+        "descriptionI18nKey": "native_waink_peewees_billboards_target",
+        "x": -4593.9404296875,
+        "y": -1623.592529296875,
+        "z": 47.060001373291016
+      },
+      {
+        "key": "waink_peewees_billboard_vice_dale_county",
+        "screenshot": "media/gtavi/waink_peewees_billboard_vice_dale_county.webp",
+        "descriptionI18nKey": "native_waink_peewees_billboards_target",
+        "x": -2806.938232421875,
+        "y": 976.9291381835938,
+        "z": 45.653621673583984
+      },
+      {
+        "key": "waink_peewees_billboard_leonard_county",
+        "screenshot": "media/gtavi/waink_peewees_billboard_leonard_county.webp",
+        "descriptionI18nKey": "native_waink_peewees_billboards_target",
+        "x": -1560.794189453125,
+        "y": 5485.05029296875,
+        "z": 66.42285919189453
+      }
+    ]
+  },
+  {
+    "key": "native_waink_no_flusher_tags",
+    "group": "waink_locations",
+    "icon": "no_flusher_tags_blip",
+    "scale": 0.53125,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "waink_no_flusher_tag_washington_beach_4",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_washington_beach_4.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1617.6754150390625,
+        "y": 1795.1348876953125,
+        "z": 2.1537299156188965
+      },
+      {
+        "key": "waink_no_flusher_tag_washington_beach_3",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_washington_beach_3.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 2015.271240234375,
+        "y": 1853.5606689453125,
+        "z": 5.073722839355469
+      },
+      {
+        "key": "waink_no_flusher_tag_washington_beach_2",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_washington_beach_2.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1670.1910400390625,
+        "y": 2280.34375,
+        "z": 2.4699909687042236
+      },
+      {
+        "key": "waink_no_flusher_tag_washington_beach_5",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_washington_beach_5.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 2022.1673583984375,
+        "y": 1443.646484375,
+        "z": 3.180372953414917
+      },
+      {
+        "key": "waink_no_flusher_tag_washington_beach_1",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_washington_beach_1.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1318.7305908203125,
+        "y": 2565.6455078125,
+        "z": 1.4285900592803955
+      },
+      {
+        "key": "waink_no_flusher_tag_ocean_beach_5",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_ocean_beach_5.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1291.6837158203125,
+        "y": 646.43115234375,
+        "z": 2.0013320446014404
+      },
+      {
+        "key": "waink_no_flusher_tag_ocean_beach_3",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_ocean_beach_3.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1840.3232421875,
+        "y": 1132.5244140625,
+        "z": 3.337549924850464
+      },
+      {
+        "key": "waink_no_flusher_tag_ocean_beach_4",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_ocean_beach_4.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1755.2933349609375,
+        "y": 653.64453125,
+        "z": 3.3990941047668457
+      },
+      {
+        "key": "waink_no_flusher_tag_ocean_beach_2",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_ocean_beach_2.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1599.4371337890625,
+        "y": 1225.7022705078125,
+        "z": 2.3217849731445312
+      },
+      {
+        "key": "waink_no_flusher_tag_ocean_beach_7",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_ocean_beach_7.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1943.3917236328125,
+        "y": 483.392822265625,
+        "z": 2.2695300579071045
+      },
+      {
+        "key": "waink_no_flusher_tag_ocean_beach_6",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_ocean_beach_6.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1644.167724609375,
+        "y": 498.8307189941406,
+        "z": 2.1206860542297363
+      },
+      {
+        "key": "waink_no_flusher_tag_ocean_beach_1",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_ocean_beach_1.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1335.970947265625,
+        "y": 1275.60498046875,
+        "z": 1.9500000476837158
+      },
+      {
+        "key": "waink_no_flusher_tag_ocean_beach_8",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_ocean_beach_8.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1513.239501953125,
+        "y": 143.64305114746094,
+        "z": 2.0340569019317627
+      },
+      {
+        "key": "waink_no_flusher_tag_ocean_beach_10",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_ocean_beach_10.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1895.429931640625,
+        "y": -263.8686828613281,
+        "z": 2.043829917907715
+      },
+      {
+        "key": "waink_no_flusher_tag_ocean_beach_9",
+        "screenshot": "media/gtavi/waink_no_flusher_tag_ocean_beach_9.webp",
+        "descriptionI18nKey": "native_waink_no_flusher_tags_target",
+        "x": 1908.048828125,
+        "y": 132.46424865722656,
+        "z": 1.8949559926986694
+      }
+    ]
+  },
+  {
+    "key": "native_underwater_discoveries",
+    "group": "exploration",
+    "icon": "underwater_discoveries_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "underwater_burg_facility_3",
+        "x": -9679.8564453125,
+        "y": 3352.94580078125,
+        "z": -30
+      },
+      {
+        "key": "underwater_selfie_circle",
+        "x": -7989.06640625,
+        "y": 1946.7532958984375,
+        "z": -8
+      },
+      {
+        "key": "underwater_kraken_sculpture",
+        "x": 2427.246337890625,
+        "y": -1753.0018310546875,
+        "z": -18.5
+      },
+      {
+        "key": "underwater_burg_facility_2",
+        "x": 840.098388671875,
+        "y": 5490.34228515625,
+        "z": -30
+      },
+      {
+        "key": "underwater_burg_facility_4",
+        "x": -7625.03515625,
+        "y": -4805.6279296875,
+        "z": -26
+      },
+      {
+        "key": "underwater_burg_facility_1",
+        "x": -8772.5791015625,
+        "y": -6754.20751953125,
+        "z": -45
+      },
+      {
+        "key": "underwater_downed_private_jet",
+        "x": -3295.746337890625,
+        "y": -7960.791748046875,
+        "z": -23.10993194580078
+      },
+      {
+        "key": "underwater_wrecked_galleon",
+        "x": -4354.90869140625,
+        "y": -8107.36279296875,
+        "z": -39.735877990722656
+      },
+      {
+        "key": "underwater_coral_farm",
+        "x": -3888.69921875,
+        "y": -7562.1884765625,
+        "z": -6
+      },
+      {
+        "key": "underwater_nuestra_senora_lujuriosa",
+        "x": -2778.99951171875,
+        "y": -6905.85302734375,
+        "z": -8.20206069946289
+      },
+      {
+        "key": "underwater_sunken_passenger_jet",
+        "x": -774.1864013671875,
+        "y": -6591.35986328125,
+        "z": -34.5
+      },
+      {
+        "key": "underwater_sunken_helicopter",
+        "x": -1471.41357421875,
+        "y": -5976.20703125,
+        "z": -15.5
+      },
+      {
+        "key": "underwater_freighter_wreck",
+        "x": -1292.8671875,
+        "y": -6191.53466796875,
+        "z": -63.27846145629883
+      },
+      {
+        "key": "underwater_nuestra_senora_de_las_etica_laxa",
+        "x": -3245.744140625,
+        "y": -7500.9443359375,
+        "z": -7.734573841094971
+      },
+      {
+        "key": "underwater_nuestra_senora_de_la_noche",
+        "x": -2633.117431640625,
+        "y": -7159.388671875,
+        "z": -46
+      },
+      {
+        "key": "underwater_sailboat_wreck",
+        "x": -597.947509765625,
+        "y": -5464.81103515625,
+        "z": -8.294554710388184
+      },
+      {
+        "key": "underwater_burg_facility_5",
+        "x": -1444.0980224609375,
+        "y": -6873.3369140625,
+        "z": -39
+      },
+      {
+        "key": "underwater_sunken_fishing_vessel",
+        "x": -2425.76123046875,
+        "y": -7026.21435546875,
+        "z": -55.84278106689453
+      },
+      {
+        "key": "underwater_urca_de_cinco_torres",
+        "x": -2575.35107421875,
+        "y": -6807.626953125,
+        "z": -5.681737899780273
+      },
+      {
+        "key": "underwater_urca_de_santa_sierra",
+        "x": -1875.3154296875,
+        "y": -7018.625,
+        "z": -15.07856273651123
+      },
+      {
+        "key": "underwater_sunken_fighter_plane",
+        "x": -1102.1904296875,
+        "y": -5463.4619140625,
+        "z": -16.187875747680664
+      },
+      {
+        "key": "underwater_wrecked_submarine",
+        "x": -1523.401123046875,
+        "y": -7080.92138671875,
+        "z": -43.26115798950195
+      },
+      {
+        "key": "underwater_nuestra_senora_del_ocio",
+        "x": -494.0045471191406,
+        "y": -5277.53466796875,
+        "z": -27.76007080078125
+      },
+      {
+        "key": "underwater_sunken_yacht",
+        "x": -1407.1888427734375,
+        "y": -5671.8857421875,
+        "z": -18.85614776611328
+      },
+      {
+        "key": "underwater_wrecked_sailing_ship",
+        "x": -1012.06787109375,
+        "y": -5748.5634765625,
+        "z": -34.76033020019531
+      },
+      {
+        "key": "underwater_submerged_fishing_boat",
+        "x": -946.2122192382812,
+        "y": -6248.35595703125,
+        "z": -51.5
+      },
+      {
+        "key": "underwater_old_shipwreck",
+        "x": -801.6654052734375,
+        "y": -6362.75146484375,
+        "z": -44.97670364379883
+      },
+      {
+        "key": "underwater_aquatic_bones",
+        "x": -7462.9375,
+        "y": -2823.4716796875,
+        "z": -20
+      },
+      {
+        "key": "underwater_bobcat_key_carcass",
+        "x": -5746.03173828125,
+        "y": -2979.28369140625,
+        "z": -2.8106980323791504
+      },
+      {
+        "key": "underwater_capri_sound_carcass",
+        "x": -7761.1416015625,
+        "y": -514.7208251953125,
+        "z": -5.567616939544678
+      },
+      {
+        "key": "underwater_leonida_bay_carcass",
+        "x": -5869.44384765625,
+        "y": -3756.93408203125,
+        "z": -9.820890426635742
+      },
+      {
+        "key": "underwater_underwater_hotel",
+        "x": -3006.3447265625,
+        "y": -6280.93896484375,
+        "z": -5.5
+      },
+      {
+        "key": "underwater_trolley_car_reefs",
+        "x": -4294.53076171875,
+        "y": -5832.88330078125,
+        "z": -15
+      }
+    ]
+  },
+  {
+    "key": "native_ahol_street_art",
+    "group": "exploration",
+    "icon": "ahol_street_art_blip",
+    "scale": 0.53125,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "trash_containers_01",
+        "screenshot": "media/gtavi/native_scan_3ab370df.webp",
+        "x": -672.7012329101562,
+        "y": 302.7972106933594,
+        "z": 2.069791078567505
+      },
+      {
+        "key": "trash_wheels_01",
+        "screenshot": "media/gtavi/native_scan_10253665.webp",
+        "x": -591.4891967773438,
+        "y": -70.11476516723633,
+        "z": 2.373290538787842
+      },
+      {
+        "key": "trash_chairs_01",
+        "screenshot": "media/gtavi/native_scan_31dd5f33.webp",
+        "x": -799.6356811523438,
+        "y": 458.0265808105469,
+        "z": 12.577320098876953
+      },
+      {
+        "key": "trash_cones_01",
+        "screenshot": "media/gtavi/native_scan_13cb309f.webp",
+        "x": -560.4985961914062,
+        "y": 376.951171875,
+        "z": 2.8542230129241943
+      },
+      {
+        "key": "trash_pallets_01",
+        "screenshot": "media/gtavi/native_scan_9d43b602.webp",
+        "x": -695.59228515625,
+        "y": -276.7323913574219,
+        "z": 2.478281021118164
+      },
+      {
+        "key": "trash_fridges_01",
+        "screenshot": "media/gtavi/native_scan_c2ddfdc2.webp",
+        "x": -733.4133911132812,
+        "y": 454.0946044921875,
+        "z": 2.6647450923919678
+      },
+      {
+        "key": "trash_cones_02",
+        "screenshot": "media/gtavi/native_scan_d928b02f.webp",
+        "x": -851.22998046875,
+        "y": 257.9127197265625,
+        "z": 2.4071699380874634
+      },
+      {
+        "key": "trash_chairs_02",
+        "screenshot": "media/gtavi/native_scan_0c7d9474.webp",
+        "x": -492.6744079589844,
+        "y": -170.8876953125,
+        "z": 2.5576999187469482
+      },
+      {
+        "key": "trash_cones_03",
+        "screenshot": "media/gtavi/native_scan_c9e48f43.webp",
+        "x": -707.4469604492188,
+        "y": -543.6156005859375,
+        "z": 2.4241089820861816
+      },
+      {
+        "key": "trash_pallets_02",
+        "screenshot": "media/gtavi/native_scan_f8136ba0.webp",
+        "x": -463.73846435546875,
+        "y": -377.88677978515625,
+        "z": 2.6040940284729004
+      },
+      {
+        "key": "trash_containers_02",
+        "screenshot": "media/gtavi/native_scan_3b3d099a.webp",
+        "x": -685.9990234375,
+        "y": -118.17671966552734,
+        "z": 2.2081220149993896
+      },
+      {
+        "key": "trash_buckets_01",
+        "screenshot": "media/gtavi/trash_buckets_01.webp",
+        "x": -1361.015869140625,
+        "y": -1870.912353515625,
+        "z": 3.1729800701141357
+      },
+      {
+        "key": "trash_tvs_01",
+        "screenshot": "media/gtavi/trash_tvs_01.webp",
+        "x": -1209.087890625,
+        "y": -1285.4130859375,
+        "z": 2.0473780632019043
+      },
+      {
+        "key": "trash_mattresses_01",
+        "screenshot": "media/gtavi/trash_mattresses_01.webp",
+        "x": -1181.241943359375,
+        "y": -1013.341796875,
+        "z": 1
+      },
+      {
+        "key": "trash_tires_01",
+        "screenshot": "media/gtavi/native_scan_11849c32.webp",
+        "x": -649.5697021484375,
+        "y": -1245.6632080078125,
+        "z": 2.104665994644165
+      },
+      {
+        "key": "trash_buckets_02",
+        "screenshot": "media/gtavi/trash_buckets_02.webp",
+        "x": -1117.1739501953125,
+        "y": -884.9384155273438,
+        "z": 1.8775839805603027
+      },
+      {
+        "key": "trash_containers_03",
+        "screenshot": "media/gtavi/trash_containers_03.webp",
+        "x": -1299.0462646484375,
+        "y": -1484.359619140625,
+        "z": 3.9765419960021973
+      },
+      {
+        "key": "trash_fridges_02",
+        "screenshot": "media/gtavi/trash_fridges_02.webp",
+        "x": -1134.5968017578125,
+        "y": -1588.4803466796875,
+        "z": 4.219408988952637
+      },
+      {
+        "key": "trash_fridges_03",
+        "screenshot": "media/gtavi/trash_fridges_03.webp",
+        "x": -1148.9903564453125,
+        "y": -1776.478515625,
+        "z": 3.991919994354248
+      },
+      {
+        "key": "trash_cones_04",
+        "screenshot": "media/gtavi/native_scan_a2793d01.webp",
+        "x": -951.992919921875,
+        "y": -1428.1395263671875,
+        "z": 1.9899784922599792
+      },
+      {
+        "key": "trash_chairs_03",
+        "screenshot": "media/gtavi/trash_chairs_03.webp",
+        "x": -1113.851318359375,
+        "y": -2238.905029296875,
+        "z": 2.8665149211883545
+      },
+      {
+        "key": "trash_pallets_03",
+        "screenshot": "media/gtavi/trash_pallets_03.webp",
+        "x": -1249.833251953125,
+        "y": -1721.490234375,
+        "z": 3.7130720615386963
+      },
+      {
+        "key": "trash_chairs_04",
+        "screenshot": "media/gtavi/trash_chairs_04.webp",
+        "x": -867.5009155273438,
+        "y": -982.5693359375,
+        "z": 2.1559739112854004
+      },
+      {
+        "key": "trash_fridges_04",
+        "screenshot": "media/gtavi/trash_fridges_04.webp",
+        "x": -1709.7420654296875,
+        "y": 385.97711181640625,
+        "z": 3.392174005508423
+      },
+      {
+        "key": "trash_cones_05",
+        "screenshot": "media/gtavi/trash_cones_05.webp",
+        "x": 0.5747159719467163,
+        "y": 2255.3095703125,
+        "z": 2.426488995552063
+      },
+      {
+        "key": "trash_buckets_03",
+        "screenshot": "media/gtavi/trash_buckets_03.webp",
+        "x": -243.61473083496094,
+        "y": 2239.259521484375,
+        "z": 3.4634509086608887
+      },
+      {
+        "key": "trash_chairs_05",
+        "screenshot": "media/gtavi/trash_chairs_05.webp",
+        "x": -180.60977172851562,
+        "y": 2044.3427734375,
+        "z": 2.7302260398864746
+      },
+      {
+        "key": "trash_cones_06",
+        "screenshot": "media/gtavi/trash_cones_06.webp",
+        "x": -452.88299560546875,
+        "y": 1665.367431640625,
+        "z": 2.459204077720642
+      },
+      {
+        "key": "trash_chairs_06",
+        "screenshot": "media/gtavi/trash_chairs_06.webp",
+        "x": -724.7759399414062,
+        "y": 1218.9132080078125,
+        "z": 2.576503038406372
+      },
+      {
+        "key": "trash_tires_02",
+        "screenshot": "media/gtavi/trash_tires_02.webp",
+        "x": -774.3934936523438,
+        "y": 939.6314086914062,
+        "z": 2.278320074081421
+      },
+      {
+        "key": "trash_containers_04",
+        "screenshot": "media/gtavi/trash_containers_04.webp",
+        "x": -567.614990234375,
+        "y": 1171.0606689453125,
+        "z": 1.7878249883651733
+      },
+      {
+        "key": "trash_armchairs_01",
+        "screenshot": "media/gtavi/trash_armchairs_01.webp",
+        "x": -496.616943359375,
+        "y": 829.043212890625,
+        "z": 2.6871490478515625
+      },
+      {
+        "key": "trash_armchairs_02",
+        "screenshot": "media/gtavi/trash_armchairs_02.webp",
+        "x": -348.0625915527344,
+        "y": 1369.0726318359375,
+        "z": 2
+      },
+      {
+        "key": "trash_wheels_02",
+        "screenshot": "media/gtavi/trash_wheels_02.webp",
+        "x": -886.6690979003906,
+        "y": 851.8781127929688,
+        "z": 2.297340989112854
+      },
+      {
+        "key": "trash_fridges_05",
+        "screenshot": "media/gtavi/trash_fridges_05.webp",
+        "x": -586.2205200195312,
+        "y": 1142.7979736328125,
+        "z": 2.1795780658721924
+      },
+      {
+        "key": "trash_pallets_04",
+        "screenshot": "media/gtavi/trash_pallets_04.webp",
+        "x": -582.5875244140625,
+        "y": 649.545654296875,
+        "z": 2.7326180934906006
+      },
+      {
+        "key": "trash_tvs_02",
+        "screenshot": "media/gtavi/trash_tvs_02.webp",
+        "x": -467.09014892578125,
+        "y": 1037.378173828125,
+        "z": 1.9500000476837158
+      },
+      {
+        "key": "trash_wheels_03",
+        "screenshot": "media/gtavi/trash_wheels_03.webp",
+        "x": -614.1313781738281,
+        "y": 1495.8969116210938,
+        "z": 2.355924963951111
+      },
+      {
+        "key": "trash_mattresses_02",
+        "screenshot": "media/gtavi/trash_mattresses_02.webp",
+        "x": -448.0003967285156,
+        "y": 1464.9952392578125,
+        "z": 2.563946008682251
+      },
+      {
+        "key": "trash_tvs_03",
+        "screenshot": "media/gtavi/trash_tvs_03.webp",
+        "x": 1547.09375,
+        "y": 2076.77978515625,
+        "z": 5.447434902191162
+      },
+      {
+        "key": "trash_containers_05",
+        "screenshot": "media/gtavi/trash_containers_05.webp",
+        "x": 1491.8193359375,
+        "y": 2180.7470703125,
+        "z": 4.414898872375488
+      },
+      {
+        "key": "trash_buckets_04",
+        "screenshot": "media/gtavi/trash_buckets_04.webp",
+        "x": 1910.205810546875,
+        "y": 1701.930908203125,
+        "z": 3.9114129543304443
+      },
+      {
+        "key": "trash_chairs_07",
+        "screenshot": "media/gtavi/trash_chairs_07.webp",
+        "x": 1545.5823974609375,
+        "y": 1765.516845703125,
+        "z": 4.521080017089844
+      },
+      {
+        "key": "trash_containers_06",
+        "screenshot": "media/gtavi/trash_containers_06.webp",
+        "x": 2075.418212890625,
+        "y": 1469.640625,
+        "z": 4.059625148773193
+      },
+      {
+        "key": "trash_containers_07",
+        "screenshot": "media/gtavi/trash_containers_07.webp",
+        "x": 1746.64306640625,
+        "y": 1749.7255859375,
+        "z": 4.646236896514893
+      },
+      {
+        "key": "trash_pallets_05",
+        "screenshot": "media/gtavi/trash_pallets_05.webp",
+        "x": 1966.1341552734375,
+        "y": 909.8578491210938,
+        "z": 4.2097368240356445
+      },
+      {
+        "key": "trash_armchairs_03",
+        "screenshot": "media/gtavi/trash_armchairs_03.webp",
+        "x": 1686.3050537109375,
+        "y": 1141.333740234375,
+        "z": 4.1177520751953125
+      },
+      {
+        "key": "trash_tvs_04",
+        "screenshot": "media/gtavi/trash_tvs_04.webp",
+        "x": 1685.550048828125,
+        "y": 1377.635009765625,
+        "z": 2.8265380859375
+      },
+      {
+        "key": "trash_buckets_05",
+        "screenshot": "media/gtavi/trash_buckets_05.webp",
+        "x": 1799.8387451171875,
+        "y": 579.51806640625,
+        "z": 2.049999952316284
+      },
+      {
+        "key": "trash_containers_08",
+        "screenshot": "media/gtavi/trash_containers_08.webp",
+        "x": 1689.55615234375,
+        "y": 1091.624755859375,
+        "z": 6.218967914581299
+      },
+      {
+        "key": "trash_tvs_05",
+        "screenshot": "media/gtavi/trash_tvs_05.webp",
+        "x": 1685.44873046875,
+        "y": 806.8102416992188,
+        "z": 3.931472063064575
+      },
+      {
+        "key": "trash_mattresses_03",
+        "screenshot": "media/gtavi/trash_mattresses_03.webp",
+        "x": 1952.23486328125,
+        "y": 798.5161743164062,
+        "z": 3.02931809425354
+      },
+      {
+        "key": "trash_cones_07",
+        "screenshot": "media/gtavi/trash_cones_07.webp",
+        "x": 1624.439208984375,
+        "y": 386.36236572265625,
+        "z": 2.583619475364685
+      },
+      {
+        "key": "trash_buckets_06",
+        "screenshot": "media/gtavi/trash_buckets_06.webp",
+        "x": 1827.606201171875,
+        "y": 1086.9293212890625,
+        "z": 6.091989040374756
+      },
+      {
+        "key": "trash_pallets_06",
+        "screenshot": "media/gtavi/trash_pallets_06.webp",
+        "x": 1372.5770263671875,
+        "y": 1441.494140625,
+        "z": 2.6882059574127197
+      },
+      {
+        "key": "trash_buckets_07",
+        "screenshot": "media/gtavi/trash_buckets_07.webp",
+        "x": 1366.275634765625,
+        "y": 427.8913269042969,
+        "z": 3.109999895095825
+      },
+      {
+        "key": "trash_armchairs_04",
+        "screenshot": "media/gtavi/trash_armchairs_04.webp",
+        "x": 1358.6634521484375,
+        "y": 1245.1375732421875,
+        "z": 2.529484987258911
+      },
+      {
+        "key": "trash_fridges_06",
+        "screenshot": "media/gtavi/trash_fridges_06.webp",
+        "x": 1594.7459716796875,
+        "y": 1271.464111328125,
+        "z": 2.7904839515686035
+      },
+      {
+        "key": "trash_chairs_08",
+        "screenshot": "media/gtavi/trash_chairs_08.webp",
+        "x": 1642.012939453125,
+        "y": 964.0431518554688,
+        "z": 4.967566013336182
+      },
+      {
+        "key": "trash_fridges_07",
+        "screenshot": "media/gtavi/trash_fridges_07.webp",
+        "x": 1820.2142333984375,
+        "y": 1272.5435791015625,
+        "z": 3.6096370220184326
+      },
+      {
+        "key": "trash_containers_09",
+        "screenshot": "media/gtavi/trash_containers_09.webp",
+        "x": 1796.0738525390625,
+        "y": 769.1275024414062,
+        "z": 3.1079249382019043
+      },
+      {
+        "key": "trash_pallets_07",
+        "screenshot": "media/gtavi/trash_pallets_07.webp",
+        "x": 1528.43115234375,
+        "y": 1071.1593017578125,
+        "z": 5.049283027648926
+      },
+      {
+        "key": "trash_tires_03",
+        "screenshot": "media/gtavi/trash_tires_03.webp",
+        "x": 1376.9661865234375,
+        "y": 679.1217041015625,
+        "z": 4.67564845085144
+      },
+      {
+        "key": "trash_pallets_08",
+        "screenshot": "media/gtavi/trash_pallets_08.webp",
+        "x": 1477.248779296875,
+        "y": 495.3134460449219,
+        "z": 3.197943925857544
+      },
+      {
+        "key": "trash_buckets_08",
+        "screenshot": "media/gtavi/trash_buckets_08.webp",
+        "x": 1595.748046875,
+        "y": -31.928279876708984,
+        "z": 4.346063137054443
+      },
+      {
+        "key": "trash_containers_10",
+        "screenshot": "media/gtavi/trash_containers_10.webp",
+        "x": 1868.050048828125,
+        "y": 317.80255126953125,
+        "z": 5.00402307510376
+      },
+      {
+        "key": "trash_mattresses_04",
+        "screenshot": "media/gtavi/trash_mattresses_04.webp",
+        "x": 1854.9556884765625,
+        "y": 34.1639404296875,
+        "z": 2.680532932281494
+      },
+      {
+        "key": "trash_armchairs_05",
+        "screenshot": "media/gtavi/trash_armchairs_05.webp",
+        "x": 1779.6529541015625,
+        "y": 256.6719055175781,
+        "z": 2.944999933242798
+      },
+      {
+        "key": "trash_containers_11",
+        "screenshot": "media/gtavi/trash_containers_11.webp",
+        "x": 1885.2060546875,
+        "y": -235.53659057617188,
+        "z": 3.119999885559082
+      },
+      {
+        "key": "trash_cones_08",
+        "screenshot": "media/gtavi/trash_cones_08.webp",
+        "x": 1644.625,
+        "y": 89.55726623535156,
+        "z": 2.5771429538726807
+      },
+      {
+        "key": "trash_pallets_09",
+        "screenshot": "media/gtavi/trash_pallets_09.webp",
+        "x": 2005.088134765625,
+        "y": -482.5788879394531,
+        "z": 2.664212942123413
+      },
+      {
+        "key": "trash_pallets_10",
+        "screenshot": "media/gtavi/trash_pallets_10.webp",
+        "x": 1466.2401123046875,
+        "y": 318.0246887207031,
+        "z": 2.846050977706909
+      },
+      {
+        "key": "trash_tires_04",
+        "screenshot": "media/gtavi/trash_tires_04.webp",
+        "x": -1392.630615234375,
+        "y": 825.1945190429688,
+        "z": 3.1563299894332886
+      },
+      {
+        "key": "trash_cones_09",
+        "screenshot": "media/gtavi/trash_cones_09.webp",
+        "x": -1086.9404296875,
+        "y": 788.1919555664062,
+        "z": 4.089788913726807
+      },
+      {
+        "key": "trash_cones_10",
+        "screenshot": "media/gtavi/trash_cones_10.webp",
+        "x": -572.4708862304688,
+        "y": 1753.81201171875,
+        "z": 1.5771589875221252
+      },
+      {
+        "key": "trash_armchairs_06",
+        "screenshot": "media/gtavi/trash_armchairs_06.webp",
+        "x": -1308.303955078125,
+        "y": 666.86767578125,
+        "z": 3.2345950603485107
+      },
+      {
+        "key": "trash_tires_05",
+        "screenshot": "media/gtavi/trash_tires_05.webp",
+        "x": -944.6370849609375,
+        "y": 1183.66015625,
+        "z": 3.893815040588379
+      },
+      {
+        "key": "trash_containers_12",
+        "screenshot": "media/gtavi/trash_containers_12.webp",
+        "x": -431.51318359375,
+        "y": 2139.947021484375,
+        "z": 3.7275400161743164
+      },
+      {
+        "key": "trash_mattresses_05",
+        "screenshot": "media/gtavi/trash_mattresses_05.webp",
+        "x": -1140.9102783203125,
+        "y": 1468.1458740234375,
+        "z": 4.5246148109436035
+      },
+      {
+        "key": "trash_wheels_04",
+        "screenshot": "media/gtavi/trash_wheels_04.webp",
+        "x": -602.3755493164062,
+        "y": 1911.656982421875,
+        "z": 2.5166015625
+      },
+      {
+        "key": "trash_containers_13",
+        "screenshot": "media/gtavi/trash_containers_13.webp",
+        "x": -437.289306640625,
+        "y": 1864.1055908203125,
+        "z": 2.198395013809204
+      },
+      {
+        "key": "trash_wheels_05",
+        "screenshot": "media/gtavi/trash_wheels_05.webp",
+        "x": -1271.274169921875,
+        "y": 1003.1685791015625,
+        "z": 4.952717304229736
+      },
+      {
+        "key": "trash_wheels_06",
+        "screenshot": "media/gtavi/trash_wheels_06.webp",
+        "x": -1052.3186645507812,
+        "y": 1182.201904296875,
+        "z": 4.8750574588775635
+      },
+      {
+        "key": "trash_tvs_06",
+        "screenshot": "media/gtavi/trash_tvs_06.webp",
+        "x": -383.4997253417969,
+        "y": 2288.57470703125,
+        "z": 2.405529022216797
+      },
+      {
+        "key": "trash_mattresses_06",
+        "screenshot": "media/gtavi/trash_mattresses_06.webp",
+        "x": -860.1301879882812,
+        "y": 1382.45849609375,
+        "z": 3.067699909210205
+      },
+      {
+        "key": "trash_buckets_09",
+        "screenshot": "media/gtavi/trash_buckets_09.webp",
+        "x": -1059.5400390625,
+        "y": 1564.154296875,
+        "z": 4.900000095367432
+      },
+      {
+        "key": "trash_tvs_07",
+        "screenshot": "media/gtavi/trash_tvs_07.webp",
+        "x": -940.589599609375,
+        "y": 1644.0174560546875,
+        "z": 4.5135698318481445
+      },
+      {
+        "key": "trash_fridges_08",
+        "screenshot": "media/gtavi/trash_fridges_08.webp",
+        "x": -1019.0115966796875,
+        "y": 1345.1575927734375,
+        "z": 4.706954002380371
+      },
+      {
+        "key": "trash_containers_14",
+        "screenshot": "media/gtavi/trash_containers_14.webp",
+        "x": -680.5064697265625,
+        "y": 1683.457763671875,
+        "z": 5.224958896636963
+      },
+      {
+        "key": "trash_tires_06",
+        "screenshot": "media/gtavi/trash_tires_06.webp",
+        "x": -1166.4945068359375,
+        "y": 1282.008544921875,
+        "z": 4.854730129241943
+      },
+      {
+        "key": "trash_chairs_09",
+        "screenshot": "media/gtavi/trash_chairs_09.webp",
+        "x": -1316.7291259765625,
+        "y": 1211.81005859375,
+        "z": 3.6086690425872803
+      },
+      {
+        "key": "trash_wheels_07",
+        "screenshot": "media/gtavi/trash_wheels_07.webp",
+        "x": -1238.6721801757812,
+        "y": 586.9231262207031,
+        "z": 2.195611596107483
+      },
+      {
+        "key": "trash_buckets_10",
+        "screenshot": "media/gtavi/trash_buckets_10.webp",
+        "x": -1315.1943359375,
+        "y": -965.0030517578125,
+        "z": 3.331146001815796
+      },
+      {
+        "key": "trash_pallets_11",
+        "screenshot": "media/gtavi/native_scan_d5d541c6.webp",
+        "x": -1719.1568603515625,
+        "y": -1761.7396240234375,
+        "z": 6.0615010261535645
+      },
+      {
+        "key": "trash_pallets_12",
+        "screenshot": "media/gtavi/trash_pallets_12.webp",
+        "x": -1195.4151611328125,
+        "y": -709.0938110351562,
+        "z": 3.100783109664917
+      },
+      {
+        "key": "trash_fridges_09",
+        "screenshot": "media/gtavi/native_scan_a5c0c92c.webp",
+        "x": -1314.5562744140625,
+        "y": -465.7648010253906,
+        "z": 3.5148420333862305
+      },
+      {
+        "key": "trash_cones_11",
+        "screenshot": "media/gtavi/native_scan_b96088dd.webp",
+        "x": -1027.739013671875,
+        "y": -363.4885559082031,
+        "z": 2.6855509281158447
+      },
+      {
+        "key": "trash_mattresses_07",
+        "screenshot": "media/gtavi/trash_mattresses_07.webp",
+        "x": -1527.0760498046875,
+        "y": -30.499004364013672,
+        "z": 3.36838698387146
+      },
+      {
+        "key": "trash_wheels_08",
+        "screenshot": "media/gtavi/native_scan_17f3440b.webp",
+        "x": -1169.9389038085938,
+        "y": -94.58299255371094,
+        "z": 1.434522032737732
+      },
+      {
+        "key": "trash_cones_12",
+        "screenshot": "media/gtavi/native_scan_656fc2e7.webp",
+        "x": -1803.8623046875,
+        "y": -2060.750732421875,
+        "z": 4.438310861587524
+      },
+      {
+        "key": "trash_mattresses_08",
+        "screenshot": "media/gtavi/trash_mattresses_08.webp",
+        "x": -1233.967041015625,
+        "y": -699.7378540039062,
+        "z": 2.9354870319366455
+      },
+      {
+        "key": "trash_wheels_09",
+        "screenshot": "media/gtavi/native_scan_b3526483.webp",
+        "x": -1216.2635498046875,
+        "y": -44.842445373535156,
+        "z": 1.8203344941139221
+      },
+      {
+        "key": "trash_pallets_13",
+        "screenshot": "media/gtavi/native_scan_3188dd62.webp",
+        "x": -1773.2476806640625,
+        "y": -2179.040283203125,
+        "z": 5.021739959716797
+      },
+      {
+        "key": "trash_tires_07",
+        "screenshot": "media/gtavi/native_scan_673f49f6.webp",
+        "x": -899.2672119140625,
+        "y": -290.15185546875,
+        "z": 1.6491900086402893
+      },
+      {
+        "key": "trash_mattresses_09",
+        "screenshot": "media/gtavi/native_scan_cb6a14b2.webp",
+        "x": -1291.1329345703125,
+        "y": 330.4603576660156,
+        "z": 1.1738120317459106
+      },
+      {
+        "key": "trash_tires_08",
+        "screenshot": "media/gtavi/native_scan_d67e3526.webp",
+        "x": -1583.3963623046875,
+        "y": -715.0241088867188,
+        "z": 2.4121090173721313
+      },
+      {
+        "key": "trash_containers_15",
+        "screenshot": "media/gtavi/native_scan_5403237e.webp",
+        "x": -1089.8858642578125,
+        "y": 108.17625427246094,
+        "z": 2.921433925628662
+      },
+      {
+        "key": "trash_buckets_11",
+        "screenshot": "media/gtavi/trash_buckets_11.webp",
+        "x": -1459.85791015625,
+        "y": -1317.34375,
+        "z": 2.6724510192871094
+      },
+      {
+        "key": "trash_cones_13",
+        "screenshot": "media/gtavi/native_scan_b08d5921.webp",
+        "x": -1355.037109375,
+        "y": -434.9097595214844,
+        "z": 2.9662489891052246
+      },
+      {
+        "key": "trash_armchairs_07",
+        "screenshot": "media/gtavi/native_scan_efe5dda9.webp",
+        "x": -1226.021728515625,
+        "y": 413.03912353515625,
+        "z": 2.511823892593384
+      },
+      {
+        "key": "trash_mattresses_10",
+        "screenshot": "media/gtavi/native_scan_53bf9f87.webp",
+        "x": -1894.152587890625,
+        "y": -2098.275390625,
+        "z": 4.884866237640381
+      },
+      {
+        "key": "trash_tvs_08",
+        "screenshot": "media/gtavi/trash_tvs_08.webp",
+        "x": 1350.72314453125,
+        "y": 638.9727783203125,
+        "z": 3.4646599292755127
+      }
+    ]
+  }
+]

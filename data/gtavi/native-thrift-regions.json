@@ -1,0 +1,18 @@
+[
+  {
+    "key": "native_region_thrift",
+    "group": "style",
+    "icon": "thrift_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_shop_region_f888a000_2945373574",
+        "x": -2612.78662109375,
+        "y": -3591.50390625,
+        "z": 9.765793800354004
+      }
+    ]
+  }
+]

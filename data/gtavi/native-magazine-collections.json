@@ -1,0 +1,743 @@
+[
+  {
+    "key": "native_tattoo_magazines",
+    "group": "exploration",
+    "icon": "magazines_blip",
+    "color": "#e386b7",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "tattoo_magazine_okchiloha_bay",
+        "screenshot": "media/gtavi/tattoo_magazine_okchiloha_bay.webp",
+        "x": -5303.734375,
+        "y": 8093.79541015625,
+        "z": 0.5232560038566589
+      },
+      {
+        "key": "tattoo_magazine_wandering_cowboy_wandering_cowgirl",
+        "screenshot": "media/gtavi/tattoo_magazine_wandering_cowboy_wandering_cowgirl.webp",
+        "x": -3980.968505859375,
+        "y": 8450.0400390625,
+        "z": 9.881203651428223
+      },
+      {
+        "key": "tattoo_magazine_grayson",
+        "screenshot": "media/gtavi/tattoo_magazine_grayson.webp",
+        "relatedMarkerKey": "grayson_ghost_cat_benson_rentals",
+        "x": -5707.64990234375,
+        "y": 6790.35107421875,
+        "z": 6.209000110626221
+      },
+      {
+        "key": "tattoo_magazine_south_west_lummox_county",
+        "screenshot": "media/gtavi/tattoo_magazine_south_west_lummox_county.webp",
+        "x": -5433.8662109375,
+        "y": 6510.70654296875,
+        "z": 85.14634704589844
+      },
+      {
+        "key": "tattoo_magazine_mount_kalaga_national_park",
+        "screenshot": "media/gtavi/tattoo_magazine_mount_kalaga_national_park.webp",
+        "x": -4248.93505859375,
+        "y": 6546.3720703125,
+        "z": 296.90399169921875
+      },
+      {
+        "key": "tattoo_magazine_kelly_river",
+        "screenshot": "media/gtavi/native_tattoo_magazine_8a720ed6.webp",
+        "x": -5090.20068359375,
+        "y": 3890.36328125,
+        "z": 1.782783031463623
+      },
+      {
+        "key": "tattoo_magazine_frogswater",
+        "screenshot": "media/gtavi/native_tattoo_magazine_5d7eb3c4.webp",
+        "x": -4496.88623046875,
+        "y": 3841.936767578125,
+        "z": 20.849109649658203
+      },
+      {
+        "key": "tattoo_magazine_the_tower_tarot_the_high_priestess_tarot",
+        "screenshot": "media/gtavi/tattoo_magazine_the_tower_tarot_the_high_priestess_tarot.webp",
+        "x": -4427.7890625,
+        "y": 5360.69677734375,
+        "z": 169.4756317138672
+      },
+      {
+        "key": "tattoo_magazine_gellhorn",
+        "screenshot": "media/gtavi/native_tattoo_magazine_e1d23d95.webp",
+        "x": -6000.86962890625,
+        "y": 3320.67529296875,
+        "z": 47.91287612915039
+      },
+      {
+        "key": "tattoo_magazine_sandbars",
+        "screenshot": "media/gtavi/native_tattoo_magazine_33fbe1e7.webp",
+        "x": -9090.1640625,
+        "y": 1821.448974609375,
+        "z": 0.9210000038146973
+      },
+      {
+        "key": "tattoo_magazine_even_death_cant_part_us_one_life_one_love",
+        "screenshot": "media/gtavi/tattoo_magazine_even_death_cant_part_us_one_life_one_love.webp",
+        "x": -2681.78076171875,
+        "y": 6542.02490234375,
+        "z": 173.44537353515625
+      },
+      {
+        "key": "tattoo_magazine_washington_beach",
+        "screenshot": "media/gtavi/tattoo_magazine_washington_beach.webp",
+        "x": 1293.2996826171875,
+        "y": 2729.890625,
+        "z": 2.200000047683716
+      },
+      {
+        "key": "tattoo_magazine_permit_keys",
+        "screenshot": "media/gtavi/native_tattoo_magazine_dd543371.webp",
+        "x": -5928.90380859375,
+        "y": -6149.45166015625,
+        "z": 2.2988510131835938
+      },
+      {
+        "key": "tattoo_magazine_port_gellhorn",
+        "screenshot": "media/gtavi/native_tattoo_magazine_7b5b708d.webp",
+        "x": -6337.5,
+        "y": 4368.0263671875,
+        "z": 11.551255226135254
+      },
+      {
+        "key": "tattoo_magazine_backyard_wrestler_belt_luchadora",
+        "screenshot": "media/gtavi/native_tattoo_magazine_410b7ade.webp",
+        "x": -2820.334716796875,
+        "y": -3353.19677734375,
+        "z": 4.809081077575684
+      },
+      {
+        "key": "tattoo_magazine_men_from_mars_women_from_venus",
+        "screenshot": "media/gtavi/native_tattoo_magazine_32b6de35.webp",
+        "x": -3202.644287109375,
+        "y": 4091.909423828125,
+        "z": 27.84000015258789
+      },
+      {
+        "key": "tattoo_magazine_humanatee_seductive_mermaid",
+        "screenshot": "media/gtavi/native_tattoo_magazine_1666a6bd.webp",
+        "x": 189.1626434326172,
+        "y": -1650.9100341796875,
+        "z": 2.630031108856201
+      }
+    ]
+  },
+  {
+    "key": "native_reading_collectibles",
+    "group": "exploration",
+    "icon": "magazines_blip",
+    "color": "#ffd464",
+    "scale": 0.46875,
+    "collectible": true,
+    "collectionSize": 27,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "readable_lights_camera_01",
+        "x": -6.407351970672607,
+        "y": -939.302013874054,
+        "z": 193.33339309692383
+      },
+      {
+        "key": "readable_remote_strike_01",
+        "x": -15.339838981628418,
+        "y": -962.1569576263428,
+        "z": 183.78361156582832
+      },
+      {
+        "key": "readable_orca_01",
+        "x": -9.148170471191406,
+        "y": -920.0472221374512,
+        "z": 183.78399255871773
+      },
+      {
+        "key": "readable_lethal_by_design_01",
+        "x": -892.7203822873496,
+        "y": 313.55330434384314,
+        "z": 7.388501167297363
+      },
+      {
+        "key": "readable_orca_02",
+        "x": -888.2054551293321,
+        "y": -133.7982682997461,
+        "z": 6.549469232559204
+      },
+      {
+        "key": "readable_lights_camera_02",
+        "x": -1249.1863391333736,
+        "y": -1606.4845346978095,
+        "z": 8.424413204193115
+      },
+      {
+        "key": "readable_two_pricks_01",
+        "screenshot": "media/gtavi/readable_two_pricks_01.webp",
+        "x": -1418.876900494856,
+        "y": -1956.2892508329205,
+        "z": 4.856398940086365
+      },
+      {
+        "key": "readable_lights_camera_03",
+        "screenshot": "media/gtavi/readable_lights_camera_03.webp",
+        "x": -2723.818110142616,
+        "y": 477.6977516873431,
+        "z": 4.15090012550354
+      },
+      {
+        "key": "readable_remote_strike_02",
+        "screenshot": "media/gtavi/readable_remote_strike_02.webp",
+        "x": -1716.607554226569,
+        "y": 420.0172131883441,
+        "z": 3.4021389186382294
+      },
+      {
+        "key": "readable_two_pricks_02",
+        "screenshot": "media/gtavi/readable_two_pricks_02.webp",
+        "x": -167.69977396104494,
+        "y": 2183.63484280657,
+        "z": 2.6850051283836365
+      },
+      {
+        "key": "readable_wizard_wang_01",
+        "x": -384.8964160680771,
+        "y": 1819.197316646576,
+        "z": 2.8274049758911133
+      },
+      {
+        "key": "readable_lights_camera_04",
+        "screenshot": "media/gtavi/readable_lights_camera_04.webp",
+        "x": -470.8363952948264,
+        "y": 1801.8103485862712,
+        "z": 4.023564875125885
+      },
+      {
+        "key": "readable_passion_bc_01",
+        "x": -476.94707066122714,
+        "y": 1236.3358706223137,
+        "z": 7.643371820449829
+      },
+      {
+        "key": "readable_two_pricks_03",
+        "x": -469.3125653933337,
+        "y": 1242.1964595866327,
+        "z": 7.543767929077148
+      },
+      {
+        "key": "readable_lights_camera_05",
+        "x": -677.1401273408818,
+        "y": 1201.8561686037947,
+        "z": 3.0092079639434814
+      },
+      {
+        "key": "readable_wizard_wang_02",
+        "x": -576.274704966334,
+        "y": 1103.8357242644909,
+        "z": 5.337975203990936
+      },
+      {
+        "key": "readable_ashes_of_glory_01",
+        "screenshot": "media/gtavi/readable_ashes_of_glory_01.webp",
+        "x": 341.66829869387976,
+        "y": 4437.179374176147,
+        "z": 3.8304781019687653
+      },
+      {
+        "key": "readable_orca_03",
+        "screenshot": "media/gtavi/readable_orca_03.webp",
+        "x": 120.11655520588938,
+        "y": 5014.354265272166,
+        "z": 5.0850255489349365
+      },
+      {
+        "key": "readable_law_leonida_01",
+        "screenshot": "media/gtavi/readable_law_leonida_01.webp",
+        "x": 1839.6035721128171,
+        "y": 1878.1954720294614,
+        "z": 5.496011853218079
+      },
+      {
+        "key": "readable_lethal_by_design_02",
+        "screenshot": "media/gtavi/readable_lethal_by_design_02.webp",
+        "x": 1911.4928436279297,
+        "y": 1578.7338013648987,
+        "z": 5.5816569328308105
+      },
+      {
+        "key": "readable_help_me_help_you_01",
+        "screenshot": "media/gtavi/readable_help_me_help_you_01.webp",
+        "x": 1992.93674659729,
+        "y": 1574.4029722213745,
+        "z": 4.646153926849365
+      },
+      {
+        "key": "readable_help_me_help_you_02",
+        "x": 1668.88530271161,
+        "y": 1863.533444928386,
+        "z": 4.058183908462524
+      },
+      {
+        "key": "readable_remote_strike_03",
+        "x": 1430.0237885713577,
+        "y": 1746.5504929423332,
+        "z": 7.05625307559967
+      },
+      {
+        "key": "readable_lethal_by_design_03",
+        "screenshot": "media/gtavi/readable_lethal_by_design_03.webp",
+        "x": 1503.1110077054634,
+        "y": 1174.238665382827,
+        "z": 9.932188153266907
+      },
+      {
+        "key": "readable_lethal_by_design_04",
+        "x": 1679.5881773628487,
+        "y": 1129.8022987794661,
+        "z": 6.068509936332703
+      },
+      {
+        "key": "readable_deep_space_01",
+        "screenshot": "media/gtavi/readable_deep_space_01.webp",
+        "x": 1815.6410211360003,
+        "y": 37.78739977176499,
+        "z": 2.594390034675598
+      },
+      {
+        "key": "readable_ashes_of_glory_02",
+        "screenshot": "media/gtavi/readable_ashes_of_glory_02.webp",
+        "x": -874.1921407508294,
+        "y": 1569.577534731364,
+        "z": 5.228401184082031
+      },
+      {
+        "key": "readable_passion_bc_02",
+        "screenshot": "media/gtavi/readable_passion_bc_02.webp",
+        "x": -1125.6698881386294,
+        "y": 239.5014218322536,
+        "z": 6.4581698179244995
+      },
+      {
+        "key": "readable_deep_space_02",
+        "x": -1038.987275838852,
+        "y": 110.0759025812149,
+        "z": 3.571073889732361
+      },
+      {
+        "key": "readable_deep_space_03",
+        "screenshot": "media/gtavi/readable_deep_space_03.webp",
+        "x": -1518.6623915047157,
+        "y": -641.7653458640604,
+        "z": 3.5571019053459167
+      },
+      {
+        "key": "readable_wizard_wang_03",
+        "x": -1300.1247818967563,
+        "y": -766.8051052662195,
+        "z": 3.1378669142723083
+      },
+      {
+        "key": "readable_help_me_help_you_03",
+        "x": -1659.6472325452223,
+        "y": -2049.6999480361146,
+        "z": 4.925897777080536
+      },
+      {
+        "key": "readable_passion_bc_03",
+        "screenshot": "media/gtavi/readable_passion_bc_03.webp",
+        "x": 648.439015499824,
+        "y": 1152.3113055664724,
+        "z": 7.392886161804199
+      },
+      {
+        "key": "readable_lights_camera_06",
+        "x": -362.4299101730296,
+        "y": -2633.2991933787835,
+        "z": 2.9542980194091797
+      },
+      {
+        "key": "readable_cowboys_prayer_01",
+        "screenshot": "media/gtavi/readable_cowboys_prayer_01.webp",
+        "x": -5622.368969382947,
+        "y": 6299.510539413546,
+        "z": 88.71491634845734
+      },
+      {
+        "key": "readable_cowboys_prayer_02",
+        "x": -4235.779310709304,
+        "y": 7348.847481456181,
+        "z": 50.029258728027344
+      },
+      {
+        "key": "readable_wizard_wang_04",
+        "x": -5328.9154220317205,
+        "y": 3444.8894033253378,
+        "z": 66.72871440649033
+      },
+      {
+        "key": "readable_help_me_help_you_04",
+        "x": -5342.307679997168,
+        "y": 3508.6902956093622,
+        "z": 66.55010223388672
+      },
+      {
+        "key": "readable_deep_space_04",
+        "x": -6757.957993883727,
+        "y": 3810.269543319897,
+        "z": 4.001639008522034
+      },
+      {
+        "key": "readable_help_me_help_you_05",
+        "screenshot": "media/gtavi/readable_help_me_help_you_05.webp",
+        "x": -6798.054546722598,
+        "y": 3736.829561427944,
+        "z": 4.228713870048523
+      },
+      {
+        "key": "readable_ashes_of_glory_03",
+        "x": -6245.948939311988,
+        "y": 3473.5147772888436,
+        "z": 8.264401137828827
+      },
+      {
+        "key": "readable_ashes_of_glory_04",
+        "x": -3022.8111685975678,
+        "y": 3874.0833486471292,
+        "z": 21.663259102435948
+      },
+      {
+        "key": "readable_help_me_help_you_06",
+        "x": -1416.2296079397202,
+        "y": 2991.934568166733,
+        "z": 14.594838678836823
+      },
+      {
+        "key": "readable_help_me_help_you_07",
+        "x": -1394.0009810328484,
+        "y": 2793.1513955295086,
+        "z": 10.265207260847092
+      },
+      {
+        "key": "readable_ashes_of_glory_05",
+        "x": -5300.379097605777,
+        "y": 1089.2181380879751,
+        "z": 58.022098422050476
+      },
+      {
+        "key": "readable_law_leonida_02",
+        "x": -2695.468259014764,
+        "y": -3175.6088225473122,
+        "z": 9.116431891918182
+      },
+      {
+        "key": "readable_two_pricks_04",
+        "x": -7426.064175035601,
+        "y": 546.7680539360224,
+        "z": 7.600555181503296
+      },
+      {
+        "key": "readable_help_me_help_you_08",
+        "x": -5126.098863899009,
+        "y": -3074.8743080596255,
+        "z": 4.050817966461182
+      },
+      {
+        "key": "readable_cowboys_prayer_03",
+        "x": -1106.8465575997639,
+        "y": 6489.033691752928,
+        "z": 30.656025052070618
+      },
+      {
+        "key": "readable_remote_strike_04",
+        "screenshot": "media/gtavi/readable_remote_strike_04.webp",
+        "x": -1904.9479937056688,
+        "y": 7059.7737737888065,
+        "z": 50.117151975631714
+      },
+      {
+        "key": "readable_cowboys_prayer_04",
+        "screenshot": "media/gtavi/readable_cowboys_prayer_04.webp",
+        "x": -1950.7459272366493,
+        "y": 7047.128590034462,
+        "z": 44.201053857803345
+      },
+      {
+        "key": "readable_ashes_of_glory_06",
+        "x": -2354.1658322811127,
+        "y": -5533.322131156921,
+        "z": 6.780832827091217
+      },
+      {
+        "key": "readable_lethal_by_design_05",
+        "x": -2348.9215812683105,
+        "y": -5526.0943212509155,
+        "z": 6.730026841163635
+      },
+      {
+        "key": "readable_orca_04",
+        "x": -2346.9112482070923,
+        "y": -5527.895401239395,
+        "z": 6.781321823596954
+      },
+      {
+        "key": "readable_cowboys_prayer_05",
+        "x": -2550.925711474387,
+        "y": -5861.587566074592,
+        "z": 6.440165281295776
+      },
+      {
+        "key": "readable_off_the_hook_01",
+        "descriptionI18nKey": "native_readable_off_the_hook_shed",
+        "x": -2348.54296875,
+        "y": -5521.203125,
+        "z": 1.8539999723434448
+      },
+      {
+        "key": "readable_peche_01",
+        "x": -1103.183058056425,
+        "y": -2773.539471587,
+        "z": 2.8843659699705313
+      },
+      {
+        "key": "readable_peche_02",
+        "x": -1862.9278733117878,
+        "y": -5335.461075367752,
+        "z": 6.765999794006348
+      },
+      {
+        "key": "readable_peche_03",
+        "x": -3330.6740793820536,
+        "y": 856.2572064695548,
+        "z": 5.91251485272187
+      },
+      {
+        "key": "readable_off_the_hook_02",
+        "screenshot": "media/gtavi/native_readable_off_the_hook_surfside_drive.webp",
+        "x": -2268.2722983911995,
+        "y": -5917.455846942854,
+        "z": 5.65856409072876
+      },
+      {
+        "key": "readable_off_the_hook_03",
+        "x": -6378.9228515625,
+        "y": 4201.3251953125,
+        "z": 13.916044235229492
+      },
+      {
+        "key": "readable_trigger_happy_01",
+        "screenshot": "media/gtavi/readable_trigger_happy_01.webp",
+        "x": -1424.9406142038251,
+        "y": 6804.753405375163,
+        "z": 33.28142166137695
+      },
+      {
+        "key": "readable_trigger_happy_02",
+        "screenshot": "media/gtavi/native_readable_trigger_happy_sunset_drive.webp",
+        "x": -2825.7124435198957,
+        "y": -6219.05173917261,
+        "z": 5.903278827667236
+      },
+      {
+        "key": "readable_trigger_happy_03",
+        "screenshot": "media/gtavi/native_readable_trigger_happy_gellhorn_avenue.webp",
+        "x": -6859.443348071504,
+        "y": 3882.808153436718,
+        "z": 2.9526751041412354
+      },
+      {
+        "key": "readable_11_59_01",
+        "x": -1238.0499267578125,
+        "y": -2599.570556640625,
+        "z": 2.313971996307373
+      },
+      {
+        "key": "readable_body_copy_01",
+        "x": -2350.698974609375,
+        "y": -5517.6533203125,
+        "z": 5.473005771636963
+      },
+      {
+        "key": "readable_body_copy_02",
+        "x": -825.5038452148438,
+        "y": -558.0233154296875,
+        "z": 1.970852017402649
+      },
+      {
+        "key": "readable_body_copy_03",
+        "screenshot": "media/gtavi/readable_body_copy_03.webp",
+        "x": 1428.3707275390625,
+        "y": 1746.7255859375,
+        "z": 6.2856950759887695
+      },
+      {
+        "key": "readable_drive_shaft_01",
+        "x": 611.7316284179688,
+        "y": 1220.013916015625,
+        "z": 2.319488048553467
+      },
+      {
+        "key": "readable_foiled_01",
+        "screenshot": "media/gtavi/readable_foiled_01.webp",
+        "x": -1504.3601912132856,
+        "y": 2988.9243068727797,
+        "z": 14.89258997802608
+      },
+      {
+        "key": "readable_endowed_01",
+        "screenshot": "media/gtavi/readable_endowed_01.webp",
+        "x": 428.588277064171,
+        "y": 1410.506118328297,
+        "z": 10.749062061309814
+      },
+      {
+        "key": "readable_endowed_02",
+        "screenshot": "media/gtavi/readable_endowed_02.webp",
+        "x": -7.228152351608096,
+        "y": 3506.224744729775,
+        "z": 3.2153048515319824
+      },
+      {
+        "key": "readable_endowed_03",
+        "x": 534.3616943359375,
+        "y": 2877.913330078125,
+        "z": 2.5945301055908203
+      },
+      {
+        "key": "readable_bombazo_01",
+        "screenshot": "media/gtavi/readable_bombazo_01.webp",
+        "x": -728.0885462299736,
+        "y": 1567.3691156872467,
+        "z": 3.2902719974517822
+      },
+      {
+        "key": "readable_high_rollerz_01",
+        "x": 349.02490234375,
+        "y": -274.25067138671875,
+        "z": 34.273841857910156
+      },
+      {
+        "key": "readable_high_rollerz_02",
+        "screenshot": "media/gtavi/readable_high_rollerz_02.webp",
+        "x": -280.96624755859375,
+        "y": -805.6923217773438,
+        "z": 10.925100326538086
+      },
+      {
+        "key": "readable_high_rollerz_03",
+        "x": -698.9185845868388,
+        "y": 1209.107740370881,
+        "z": 6.318620920181274
+      },
+      {
+        "key": "readable_11_59_02",
+        "screenshot": "media/gtavi/readable_11_59_02.webp",
+        "x": -2619.39990234375,
+        "y": 6790.490234375,
+        "z": 164.6204071044922
+      },
+      {
+        "key": "readable_drive_shaft_02",
+        "x": -7302.068359375,
+        "y": 5184.60400390625,
+        "z": 9.986127853393555
+      },
+      {
+        "key": "readable_drive_shaft_03",
+        "screenshot": "media/gtavi/readable_drive_shaft_03.webp",
+        "x": -770.0945586630469,
+        "y": 885.6517277120621,
+        "z": 2.5553331077098846
+      },
+      {
+        "key": "readable_manly_gaze_01",
+        "screenshot": "media/gtavi/readable_manly_gaze_01.webp",
+        "x": -5830.87255859375,
+        "y": 5260.35009765625,
+        "z": 74.59181213378906
+      },
+      {
+        "key": "readable_foiled_02",
+        "x": -4236.6357421875,
+        "y": -3698.442138671875,
+        "z": 1.1885089874267578
+      },
+      {
+        "key": "readable_bombazo_02",
+        "screenshot": "media/gtavi/readable_bombazo_02.webp",
+        "x": -1162.9041906008215,
+        "y": -201.65190705656386,
+        "z": 5.078086925554089
+      },
+      {
+        "key": "readable_bombazo_03",
+        "x": -2724.9150735938433,
+        "y": -3168.1407769308685,
+        "z": 5.571847915649414
+      },
+      {
+        "key": "readable_passion_bc_04",
+        "screenshot": "media/gtavi/native_readable_f117fc1a_19229014d500ef7b.webp",
+        "x": -2474.53662109375,
+        "y": -5653.35888671875,
+        "z": 3.0334999561309814
+      },
+      {
+        "key": "readable_deep_space_05",
+        "screenshot": "media/gtavi/native_readable_71722012_5f16226c928e8f2a.webp",
+        "x": -2945.4638671875,
+        "y": -6524.1083984375,
+        "z": 3.7847280502319336
+      },
+      {
+        "key": "readable_peche_04",
+        "x": -1415.0489401293285,
+        "y": 2520.427050999696,
+        "z": 13.739151954650879
+      },
+      {
+        "key": "readable_drive_shaft_04",
+        "x": -1415.880655014769,
+        "y": 2520.2621612642547,
+        "z": 13.739151954650879
+      },
+      {
+        "key": "readable_rx_men_01",
+        "x": -1998.6881502496253,
+        "y": -5345.291373942264,
+        "z": 5.230668007628992
+      },
+      {
+        "key": "readable_johnsons_01",
+        "x": -5287.389755940265,
+        "y": 3586.594058811663,
+        "z": 64.16799926757812
+      },
+      {
+        "key": "readable_ratface_01",
+        "relatedMarkerKey": "readable_special_friends_force_01",
+        "x": -628.3180134117006,
+        "y": 1919.517068951719,
+        "z": 2.151396929519251,
+        "screenshot": "media/gtavi/readable_special_friends_force_01.webp"
+      },
+      {
+        "key": "readable_special_friends_force_01",
+        "relatedMarkerKey": "readable_ratface_01",
+        "x": -628.3180134117006,
+        "y": 1919.517068951719,
+        "z": 2.151396929519251,
+        "screenshot": "media/gtavi/readable_special_friends_force_01.webp",
+        "mapAnchor": {
+          "x": -629.8501010936258,
+          "y": 1920.8026456063349,
+          "z": 2.151396929519251
+        }
+      }
+    ]
+  }
+]

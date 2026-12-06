@@ -1,0 +1,61 @@
+[
+  {
+    "key": "native_book_swaps",
+    "group": "exploration",
+    "icon": "book_swaps_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "book_swap_01",
+        "screenshot": "media/gtavi/native_book_swap_1ea11394326433a7.webp",
+        "x": -1965.1575927734375,
+        "y": -2015.4447021484375,
+        "z": 4.011774063110352
+      },
+      {
+        "key": "book_swap_02",
+        "screenshot": "media/gtavi/book_swap_02.webp",
+        "x": 571.7284545898438,
+        "y": 1248.291259765625,
+        "z": 1.2004950046539307
+      },
+      {
+        "key": "book_swap_03",
+        "screenshot": "media/gtavi/native_book_swap_e8ba9db6e7f00d6a.webp",
+        "x": -2681.208984375,
+        "y": 4403.0263671875,
+        "z": 22.20817756652832
+      },
+      {
+        "key": "book_swap_04",
+        "screenshot": "media/gtavi/native_book_swap_aba463dfb32377d9.webp",
+        "x": -6658.10595703125,
+        "y": 56.93556594848633,
+        "z": 8.46961784362793
+      },
+      {
+        "key": "book_swap_05",
+        "screenshot": "media/gtavi/native_book_swap_19770b02c11600f4.webp",
+        "x": -5030.32763671875,
+        "y": -3156.91943359375,
+        "z": 2.6937079429626465
+      },
+      {
+        "key": "book_swap_06",
+        "screenshot": "media/gtavi/book_swap_06.webp",
+        "x": 62.55876922607422,
+        "y": 3687.851806640625,
+        "z": 2.672700881958008
+      },
+      {
+        "key": "book_swap_07",
+        "screenshot": "media/gtavi/native_book_swap_ad4127a2b9f60751.webp",
+        "x": -1941.5693359375,
+        "y": -5485.91064453125,
+        "z": 1.3321340084075928
+      }
+    ]
+  }
+]

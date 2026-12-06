@@ -1,0 +1,59 @@
+[
+  {
+    "key": "native_vehicle_model_f38c4245",
+    "group": "native_vehicle_cars_sport",
+    "icon": "standout_vehicles_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_vehicle_jugular_frontier_golf",
+        "x": -241.7893524169922,
+        "y": 3739.427001953125,
+        "z": 6.8904829025268555
+      },
+      {
+        "key": "native_vehicle_jugular_atlantic_avenue",
+        "x": 1850.6986083984375,
+        "y": 1130.9150390625,
+        "z": 3.265001058578491
+      }
+    ]
+  },
+  {
+    "key": "standout_vehicles",
+    "group": "vehicles",
+    "icon": "standout_vehicles_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_vehicle_42efeea8208031c9",
+        "x": -1398.666748046875,
+        "y": 3045.97705078125,
+        "z": 17.37408447265625,
+        "descriptionI18nKey": "native_vehicle_bloodless_jugular"
+      },
+      {
+        "key": "native_vehicle_andrew_node_thrax",
+        "x": 814.0302734375,
+        "y": 428.2726745605469,
+        "z": 2.9653398990631104
+      },
+      {
+        "key": "native_vehicle_fruit_outlet_walton",
+        "x": -6563.66748046875,
+        "y": 3615.35107421875,
+        "z": 3.968266010284424
+      },
+      {
+        "key": "native_vehicle_ghosts_exposed_parkland",
+        "x": -6656.4208984375,
+        "y": 40.6505241394043,
+        "z": 8.068280220031738
+      }
+    ]
+  }
+]

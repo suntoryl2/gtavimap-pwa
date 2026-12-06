@@ -1,0 +1,501 @@
+[
+  {
+    "key": "native_vice_city_portal",
+    "group": "easter_eggs",
+    "icon": "easter_eggs_blip",
+    "scale": 0.52,
+    "guide": {
+      "author": "Memeio",
+      "url": "https://x.com/MemeioYT/status/2124773456231444900"
+    },
+    "collectible": false,
+    "showWhenEmpty": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_vice_city_portal_tower",
+        "x": -2649.5003184920038,
+        "y": -6030.043325695786,
+        "z": 39.219998240470886
+      },
+      {
+        "key": "native_vice_city_portal_substation_01",
+        "x": -939.6016038417441,
+        "y": -652.2599562114852,
+        "z": 3.2806560795515907
+      },
+      {
+        "key": "native_vice_city_portal_substation_02",
+        "x": -2709.785560104694,
+        "y": 973.3711594476582,
+        "z": 4.124767111976325
+      },
+      {
+        "key": "native_vice_city_portal_substation_03",
+        "x": -2060.322277637703,
+        "y": -5626.100950303564,
+        "z": 4.782233966453532
+      },
+      {
+        "key": "native_vice_city_portal_substation_04",
+        "x": 1043.6278966548896,
+        "y": 2262.8075337744353,
+        "z": 3.6017179302871227
+      },
+      {
+        "key": "native_vice_city_portal_substation_05",
+        "x": -606.6488551129955,
+        "y": 1536.1873836019315,
+        "z": 3.2431540489196777
+      },
+      {
+        "key": "native_vice_city_portal_substation_06",
+        "x": -6495.974596582031,
+        "y": 3472.1812983842633,
+        "z": 5.713701963424683
+      },
+      {
+        "key": "native_vice_city_portal_substation_07",
+        "x": -2192.8799444852016,
+        "y": -3387.3144203634965,
+        "z": 7.684985995292664
+      },
+      {
+        "key": "native_vice_city_portal_substation_08",
+        "x": 728.1464582868031,
+        "y": -1359.981712618177,
+        "z": 4.788987994194031
+      },
+      {
+        "key": "native_vice_city_portal_substation_09",
+        "x": -2994.7117303880823,
+        "y": -3167.538523659137,
+        "z": 12.403286251458443
+      },
+      {
+        "key": "native_vice_city_portal_substation_10",
+        "x": -6484.650057598938,
+        "y": 2725.2138813169004,
+        "z": 12.160664796829224
+      },
+      {
+        "key": "native_vice_city_portal_substation_11",
+        "x": -2825.8756795585346,
+        "y": -3587.2309131498187,
+        "z": 7.804354906082153
+      },
+      {
+        "key": "native_vice_city_portal_substation_12",
+        "x": -3760.126818497448,
+        "y": -1703.6640809924377,
+        "z": 5.975899934768677
+      },
+      {
+        "key": "native_vice_city_portal_reactor",
+        "x": -1584.6090087890625,
+        "y": -3592.158935546875,
+        "z": 8.878999710083008
+      }
+    ]
+  },
+  {
+    "key": "native_ufo_abduction",
+    "group": "easter_eggs",
+    "icon": "easter_eggs_blip",
+    "scale": 0.52,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_ufo_abduction_abandoned_car",
+        "x": -5650.7646484375,
+        "y": 5690.56396484375,
+        "z": 94.32305145263672
+      },
+      {
+        "key": "native_ufo_abduction_gellhorn",
+        "x": -6146.5888671875,
+        "y": 1235.172119140625,
+        "z": 42.36075210571289
+      },
+      {
+        "key": "ufo_abduction_hamlet_bunker",
+        "x": -2648.2334,
+        "y": -4168.1955,
+        "z": 1.7247819900512695
+      }
+    ]
+  },
+  {
+    "key": "native_presidential_bunkers",
+    "group": "easter_eggs",
+    "icon": "easter_eggs_blip",
+    "scale": 0.52,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_presidential_bunkers_memorial",
+        "x": -364.32012939453125,
+        "y": -84.06783294677734,
+        "z": 3.4560770988464355
+      },
+      {
+        "key": "native_presidential_bunkers_sharktooth",
+        "x": 133.40048217773438,
+        "y": 5293.53955078125,
+        "z": 1.86421799659729
+      },
+      {
+        "key": "native_presidential_bunkers_big_pine",
+        "x": -5644.232421875,
+        "y": -1604.4781494140625,
+        "z": 14.389116287231445
+      }
+    ]
+  },
+  {
+    "key": "native_crab_research_station",
+    "group": "easter_eggs",
+    "icon": "easter_eggs_blip",
+    "scale": 0.52,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_crab_research_station_laboratory",
+        "x": -3973.510009765625,
+        "y": -4096.5400390625,
+        "z": 3.751539945602417
+      },
+      {
+        "key": "native_crab_research_station_boathouse",
+        "doorCode": "0212",
+        "x": -4005.048583984375,
+        "y": -4131.3916015625,
+        "z": 0.5941500067710876
+      }
+    ]
+  },
+  {
+    "key": "native_skunk_ape_mystery",
+    "group": "easter_eggs",
+    "icon": "easter_eggs_blip",
+    "scale": 0.52,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_skunk_ape_mystery_cottonmouth",
+        "x": -4007.90380859375,
+        "y": -3500.43115234375,
+        "z": 1.3593599796295166
+      },
+      {
+        "key": "native_skunk_ape_mystery_skeeters",
+        "x": -2594.3662109375,
+        "y": -3886.140625,
+        "z": 3.2444000244140625
+      },
+      {
+        "key": "easter_egg_skunk_ape_camper",
+        "x": -3570.109619140625,
+        "y": -4084.314208984375,
+        "z": 2.021606922149658
+      }
+    ]
+  },
+  {
+    "key": "native_moreau_mysteries",
+    "group": "easter_eggs",
+    "icon": "easter_eggs_blip",
+    "scale": 0.52,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_moreau_mysteries_watchtower",
+        "x": -3793.568359375,
+        "y": 7780.6416015625,
+        "z": 166.51889038085938
+      },
+      {
+        "key": "native_moreau_mysteries_mine",
+        "x": -3929.5595703125,
+        "y": 7880.24755859375,
+        "z": 96.48548889160156
+      },
+      {
+        "key": "easter_egg_stone_hills_logbook",
+        "x": -4254.12158203125,
+        "y": 6546.63330078125,
+        "z": 278.1561584472656
+      }
+    ]
+  },
+  {
+    "key": "grayson_ghost_cat",
+    "group": "easter_eggs",
+    "icon": "easter_eggs_blip",
+    "scale": 0.52,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "grayson_ghost_cat_benson_rentals",
+        "x": -5757.3056640625,
+        "y": 6711.35595703125,
+        "z": 8.351367950439453
+      },
+      {
+        "key": "grayson_ghost_cat_ledford",
+        "x": -5518.33251953125,
+        "y": 6948.76953125,
+        "z": 4.034293174743652
+      },
+      {
+        "key": "grayson_mystery_interior",
+        "relatedMarkerKey": "grayson_ghost_cat_benson_rentals",
+        "x": -5701.9592,
+        "y": 6787.1081,
+        "z": 6.213947772979736
+      }
+    ]
+  },
+  {
+    "key": "easter_eggs_dexter",
+    "group": "easter_eggs",
+    "icon": "easter_eggs_blip",
+    "scale": 0.52,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "easter_egg_dexter_rooftop",
+        "x": 1428.33935546875,
+        "y": 2200.61767578125,
+        "z": 13.490377426147461
+      },
+      {
+        "key": "easter_egg_dexter_garage",
+        "x": -2769.4052734375,
+        "y": -6497.09130859375,
+        "z": 2.898036003112793
+      }
+    ]
+  },
+  {
+    "key": "easter_eggs_misc",
+    "group": "easter_eggs",
+    "icon": "easter_eggs_blip",
+    "scale": 0.52,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_arthur_morgan_hat_yard_sale",
+        "x": -6518.09765625,
+        "y": 2958.351806640625,
+        "z": 4.556275844573975
+      },
+      {
+        "key": "native_marbelle_hotel_building",
+        "x": -652.346923828125,
+        "y": 662.7893676757812,
+        "z": 11.038440704345703
+      },
+      {
+        "key": "native_freddie_bunker_door",
+        "x": -2527.890625,
+        "y": 5451.3955078125,
+        "z": 33.479705810546875
+      },
+      {
+        "key": "easter_egg_bluegrass_radio_mast",
+        "x": -2547.11083984375,
+        "y": -2337.100830078125,
+        "z": 400.6665344238281
+      },
+      {
+        "key": "easter_egg_belville_house",
+        "x": -1499.711669921875,
+        "y": 2982.121826171875,
+        "z": 14.893708229064941
+      },
+      {
+        "key": "easter_egg_capri_fountain",
+        "x": -6839.0400390625,
+        "y": -63.044898986816406,
+        "z": 7.538002967834473
+      },
+      {
+        "key": "easter_egg_sos_island",
+        "x": -7267.12939453125,
+        "y": -3909.348388671875,
+        "z": 2.129739999771118
+      },
+      {
+        "key": "easter_egg_riquezas_bird_shrine",
+        "x": -8050.078125,
+        "y": -6785.27734375,
+        "z": 2.7602169513702393
+      },
+      {
+        "key": "easter_egg_narco_sub",
+        "x": -3955.615234375,
+        "y": -4593.5546875,
+        "z": 1.99309504032135
+      },
+      {
+        "key": "easter_egg_keys_viewing_scope",
+        "x": -2659.780029296875,
+        "y": -4734.39990234375,
+        "z": 5.515718936920166
+      },
+      {
+        "key": "easter_egg_key_lento_los_santos_gps",
+        "x": -2344.119384765625,
+        "y": -5550.869140625,
+        "z": 2.062134027481079
+      },
+      {
+        "key": "easter_egg_flamingo_garage",
+        "x": -2000.90380859375,
+        "y": -5533.43408203125,
+        "z": 2.6633870601654053
+      },
+      {
+        "key": "easter_egg_prosthetic_leg",
+        "x": -2853.4111328125,
+        "y": -3717.369384765625,
+        "z": 0.4877539873123169
+      },
+      {
+        "key": "easter_egg_scarface_sunlite_motel",
+        "x": 1921.3642578125,
+        "y": 413.940185546875,
+        "z": 5.032997131347656
+      },
+      {
+        "key": "easter_egg_garage_gta_themes",
+        "x": 552.845703125,
+        "y": 1399.044189453125,
+        "z": 2.245507001876831
+      },
+      {
+        "key": "easter_egg_domestobot",
+        "x": -1730.739990234375,
+        "y": 338.9673156738281,
+        "z": 2.3469600677490234
+      },
+      {
+        "key": "easter_egg_keyboard_demos",
+        "x": -2875.73876953125,
+        "y": 722.8116455078125,
+        "z": 3.9337029457092285
+      },
+      {
+        "key": "easter_egg_cat_farmhouse",
+        "x": -5616.3212890625,
+        "y": 1087.8602294921875,
+        "z": 56.320594787597656
+      },
+      {
+        "key": "easter_egg_vercetti_gnome",
+        "x": -5339.85400390625,
+        "y": 3514.906494140625,
+        "z": 71.4317398071289
+      },
+      {
+        "key": "easter_egg_ambrosia_ufo_sighting",
+        "x": -3205.928466796875,
+        "y": 4072.773193359375,
+        "z": 31.487455368041992
+      },
+      {
+        "key": "easter_egg_lawton_mario_block",
+        "x": -4082.516845703125,
+        "y": 7389.58837890625,
+        "z": 30.611026763916016
+      },
+      {
+        "key": "easter_egg_kalaga_party_cave",
+        "x": -3553.81640625,
+        "y": 6560.7939453125,
+        "z": 238.24285888671875
+      },
+      {
+        "key": "easter_egg_frampton_bunker",
+        "x": -1781.5262451171875,
+        "y": 8536.1201171875,
+        "z": 6.023788928985596
+      },
+      {
+        "key": "easter_egg_hyde_island_manhunt",
+        "x": -2489.56396484375,
+        "y": 9119.91796875,
+        "z": 4.244813919067383
+      },
+      {
+        "key": "easter_egg_beached_whale",
+        "x": -7220.68994140625,
+        "y": 1466.011962890625,
+        "z": 1.6472270488739014
+      }
+    ]
+  },
+  {
+    "key": "easter_eggs_ghost_ship",
+    "group": "easter_eggs",
+    "icon": "easter_eggs_blip",
+    "scale": 0.52,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "easter_egg_ghost_ship_lighthouse",
+        "relatedMarkerKey": "easter_egg_ghost_ship_journal",
+        "x": 664.1996459960938,
+        "y": 6332.48779296875,
+        "z": 5.0846848487854
+      },
+      {
+        "key": "easter_egg_ghost_ship_journal",
+        "relatedMarkerKey": "easter_egg_ghost_ship_wreck",
+        "x": 523.738037109375,
+        "y": 6417.9755859375,
+        "z": 4.867084980010986
+      },
+      {
+        "key": "easter_egg_ghost_ship_wreck",
+        "relatedMarkerKey": "easter_egg_ghost_ship_lighthouse",
+        "x": 896.6402587890625,
+        "y": 6336.11572265625,
+        "z": -14.19020938873291
+      }
+    ]
+  },
+  {
+    "key": "easter_eggs_circles_of_hell",
+    "group": "easter_eggs",
+    "icon": "easter_eggs_blip",
+    "scale": 0.52,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "easter_egg_hellhouse",
+        "relatedMarkerKey": "easter_egg_circles_of_hell_camp",
+        "x": -6345.23291015625,
+        "y": 4374.1083984375,
+        "z": 11.086000442504883
+      },
+      {
+        "key": "easter_egg_circles_of_hell_camp",
+        "x": -4849.23095703125,
+        "y": 5095.83837890625,
+        "z": 129.78466796875
+      }
+    ]
+  }
+]

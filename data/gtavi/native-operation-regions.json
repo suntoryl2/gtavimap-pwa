@@ -1,0 +1,245 @@
+[
+  {
+    "key": "native_operation_the_guardia_brothers",
+    "group": "illegal_operations",
+    "icon": "the_guardia_brothers_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_operation_region_f86e5000_2985148503",
+        "x": -1422.4000244140625,
+        "y": 182.5,
+        "z": 3.700000047683716
+      },
+      {
+        "key": "native_operation_region_f8738000_2409525160",
+        "x": -1134.2760009765625,
+        "y": 388.7029113769531,
+        "z": 5.5
+      },
+      {
+        "key": "native_operation_region_f873e000_3062198557",
+        "x": -1541.4630126953125,
+        "y": 579.4400024414062,
+        "z": 4.046999931335449
+      }
+    ]
+  },
+  {
+    "key": "native_operation_final_chapter",
+    "group": "illegal_operations",
+    "icon": "final_chapter_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_operation_region_f8725000_3499463095",
+        "x": -2776.929931640625,
+        "y": 4067.639892578125,
+        "z": 22.735000610351562
+      },
+      {
+        "key": "native_operation_region_f872b000_1282442584",
+        "x": -3023.211669921875,
+        "y": 3966.300048828125,
+        "z": 25.399999618530273
+      },
+      {
+        "key": "native_operation_region_f8730000_3284569884",
+        "x": -1200.5699462890625,
+        "y": 3728.340087890625,
+        "z": 35.43000030517578
+      },
+      {
+        "key": "native_operation_region_f9510000_1864506914",
+        "x": -2019.219970703125,
+        "y": 3915.75,
+        "z": 25
+      }
+    ]
+  },
+  {
+    "key": "native_operation_kingfishers",
+    "group": "illegal_operations",
+    "icon": "kingfishers_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_operation_region_f8746000_2974269264",
+        "x": -3478.89990234375,
+        "y": -4494.39990234375,
+        "z": 3
+      },
+      {
+        "key": "native_operation_region_f874d000_3212822451",
+        "x": -3016.673095703125,
+        "y": -4114.4267578125,
+        "z": 3
+      },
+      {
+        "key": "native_operation_compound_2e7a0f25",
+        "x": -4504.71484375,
+        "y": -4432.49609375,
+        "z": 4.400000095367432
+      }
+    ]
+  },
+  {
+    "key": "native_operation_kolt_associates",
+    "group": "illegal_operations",
+    "icon": "kolt_associates_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_operation_region_f8756000_2875385451",
+        "x": -6864.39599609375,
+        "y": 3957.66796875,
+        "z": 7.102799892425537
+      },
+      {
+        "key": "native_operation_region_f875e000_4077901332",
+        "x": -6388.34619140625,
+        "y": 3216.22509765625,
+        "z": 5.599999904632568
+      },
+      {
+        "key": "native_operation_compound_56e1500e",
+        "x": -6555.951171875,
+        "y": 4333.89404296875,
+        "z": 4.107789993286133
+      },
+      {
+        "key": "native_operation_compound_4a01380e",
+        "x": -6359.2041015625,
+        "y": 4321.40478515625,
+        "z": 13.300000190734863
+      },
+      {
+        "key": "native_operation_compound_3953cce8",
+        "x": -6500.52099609375,
+        "y": 3558.096923828125,
+        "z": 6
+      }
+    ]
+  },
+  {
+    "key": "native_operation_la_polilla_negra",
+    "group": "illegal_operations",
+    "icon": "la_polilla_negra_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_operation_region_f8768000_3655776105",
+        "x": -4576.4111328125,
+        "y": -2931.77587890625,
+        "z": 8
+      },
+      {
+        "key": "native_operation_compound_dfbba237",
+        "x": -5355.673828125,
+        "y": -3131.716064453125,
+        "z": 4
+      }
+    ]
+  },
+  {
+    "key": "native_operation_m7",
+    "group": "illegal_operations",
+    "icon": "m7_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_operation_region_f8771000_2949232781",
+        "x": -2482.5,
+        "y": -3408,
+        "z": 12.5
+      },
+      {
+        "key": "native_operation_region_f877c000_1353467123",
+        "x": -1383.699951171875,
+        "y": 7131.2998046875,
+        "z": 39.29999923706055
+      }
+    ]
+  },
+  {
+    "key": "native_operation_ptt_youngin",
+    "group": "illegal_operations",
+    "icon": "ptt_youngin_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_operation_region_f8781000_629595040",
+        "x": -1719.9052734375,
+        "y": -2156.67626953125,
+        "z": 7.544250011444092
+      },
+      {
+        "key": "native_operation_region_f8785000_2781621276",
+        "x": -1711.6820068359375,
+        "y": -1814.10400390625,
+        "z": 5.831603050231934,
+        "descriptionI18nKey": "native_operation_ultimate_edition"
+      },
+      {
+        "key": "native_operation_region_f878b000_3753635938",
+        "x": -1692.488037109375,
+        "y": -1956.0419921875,
+        "z": 5.5
+      }
+    ]
+  },
+  {
+    "key": "native_operation_san4san",
+    "group": "illegal_operations",
+    "icon": "san4san_blip",
+    "scale": 0.46875,
+    "collectible": true,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_operation_region_f8791000_3319294701",
+        "x": -1270.5,
+        "y": 1205.5,
+        "z": 5.5
+      },
+      {
+        "key": "native_operation_region_f8798000_355298735",
+        "x": -789.0894165039062,
+        "y": 1708.657958984375,
+        "z": 5.5
+      },
+      {
+        "key": "native_operation_region_f879e000_3940869760",
+        "x": -397.54901123046875,
+        "y": 1923.4310302734375,
+        "z": 2.5230000019073486
+      },
+      {
+        "key": "native_operation_region_f87a5000_3391322078",
+        "x": -1339.699951171875,
+        "y": 702.4000244140625,
+        "z": 4
+      },
+      {
+        "key": "native_operation_region_f9517000_1421519766",
+        "x": -1001.4000244140625,
+        "y": 1488.9000244140625,
+        "z": 5.5
+      }
+    ]
+  }
+]

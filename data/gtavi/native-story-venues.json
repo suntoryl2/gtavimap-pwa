@@ -1,0 +1,216 @@
+[
+  {
+    "key": "native_region_formal",
+    "group": "style",
+    "icon": "formal_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_story_venue_403e50e9",
+        "x": -1306.6556396484375,
+        "y": -1635.4005126953125,
+        "z": 8.321954727172852,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_59907ece",
+        "x": -180.20135498046875,
+        "y": 4047.39697265625,
+        "z": 6.830043792724609,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_9717e189",
+        "x": -251.2740936279297,
+        "y": 2211.222900390625,
+        "z": 3.2741379737854004,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_13c92460",
+        "x": -244.58131408691406,
+        "y": 2175.43359375,
+        "z": 3.1210451126098633,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_e9e04003",
+        "x": 1585.217529296875,
+        "y": 1309.0025634765625,
+        "z": 3.3704640865325928,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_f1133594",
+        "x": 1668.2886962890625,
+        "y": 1318.87353515625,
+        "z": 3.3101189136505127,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_15a46dc3",
+        "x": 1754.084716796875,
+        "y": -147.05601501464844,
+        "z": 4.247189998626709,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_b9696e72",
+        "x": -6935.1005859375,
+        "y": 367.95989990234375,
+        "z": 10.680376052856445,
+        "descriptionI18nKey": "native_story_venue_note"
+      }
+    ]
+  },
+  {
+    "key": "native_region_souvenir_swimwear",
+    "group": "style",
+    "icon": "souvenir_swimwear_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_story_venue_41638674",
+        "x": -265.6073303222656,
+        "y": -44.766571044921875,
+        "z": 3.8888909816741943,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_8a812fb9",
+        "x": -268.4404602050781,
+        "y": -49.833229064941406,
+        "z": 3.8888909816741943,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_73d70265",
+        "x": -278.3544616699219,
+        "y": -43.906036376953125,
+        "z": 3.8888909816741943,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_b1015c40",
+        "x": -318.5179748535156,
+        "y": 156.04116821289062,
+        "z": 8.706040382385254,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_1c5d5755",
+        "x": 1875.4515380859375,
+        "y": 853.5128173828125,
+        "z": 4.708529949188232,
+        "descriptionI18nKey": "native_story_venue_note"
+      }
+    ]
+  },
+  {
+    "key": "native_classified_casual_street",
+    "group": "style",
+    "icon": "casual_street_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_story_venue_bb5262b2",
+        "x": -891.1683349609375,
+        "y": -1032.5479736328125,
+        "z": 7.751622200012207,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_5dbf59ab",
+        "x": -1013.33251953125,
+        "y": 1492.0299072265625,
+        "z": 4.691995143890381,
+        "descriptionI18nKey": "native_story_venue_note"
+      }
+    ]
+  },
+  {
+    "key": "native_region_food_kiosks",
+    "group": "food_drink",
+    "icon": "street_food_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_story_venue_70fbd625",
+        "x": -3768.622802734375,
+        "y": 4906.90283203125,
+        "z": 18.565336227416992,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_ea2ad4a5",
+        "x": -5719.4443359375,
+        "y": 4242.18603515625,
+        "z": 25.46590232849121,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_6e1b622c",
+        "x": -1517.9683837890625,
+        "y": -192.57789611816406,
+        "z": 20.21645164489746,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_a20f8e32",
+        "x": -2328.124755859375,
+        "y": 3787.621337890625,
+        "z": 26.120620727539062,
+        "descriptionI18nKey": "native_story_venue_note"
+      }
+    ]
+  },
+  {
+    "key": "native_minigolf_venues",
+    "group": "sports",
+    "icon": "mini_golf_courses_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_story_venue_5b2f2226",
+        "x": -4510.2998046875,
+        "y": 3830.300048828125,
+        "z": 20.200000762939453,
+        "descriptionI18nKey": "native_story_venue_note"
+      },
+      {
+        "key": "native_story_venue_79fd92f9",
+        "x": -3880.56005859375,
+        "y": 705.8200073242188,
+        "z": 5.130000114440918,
+        "descriptionI18nKey": "native_story_venue_note"
+      }
+    ]
+  },
+  {
+    "key": "native_golf_courses",
+    "group": "sports",
+    "icon": "golf_courses_blip",
+    "scale": 0.46875,
+    "collectible": false,
+    "mapRegion": "main",
+    "markers": [
+      {
+        "key": "native_story_venue_7d5dbff4",
+        "x": -1137.3839111328125,
+        "y": 5274.23193359375,
+        "z": 35.0099983215332,
+        "descriptionI18nKey": "native_story_venue_note"
+      }
+    ]
+  }
+]

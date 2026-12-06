@@ -2,7 +2,8 @@
 
 把 `https://jeanropke.github.io/GTAVIMap/` 完整本地化，并改造成可「添加到主屏幕」全屏独立运行的渐进式 Web 应用。
 
-- 站点作者：[jeanropke](https://github.com/jeanropke)（原仓库已不可公开访问，本目录通过网页抓取 + 资源补全获得）
+- 线上地址：<https://suntoryl2.github.io/gtavimap-pwa/>
+- 站点作者：[jeanropke](https://github.com/jeanropke) —— 原站 <https://jeanropke.github.io/GTAVIMap/>（源码仓库已不可公开访问，本副本通过网页端静态抓取 + 资源补全获得，地图数据本身未作改动）
 - 地图影像版权：Rockstar Games / MapLibre
 
 ---
@@ -178,26 +179,33 @@ Cache API 拒绝保存 `206 Partial Content`，所以 SW 把每段响应归一�
 
 ## 5. 部署
 
-### GitHub Pages
+### GitHub Pages（已部署）
+
+线上地址：<https://suntoryl2.github.io/gtavimap-pwa/>
+仓库：<https://github.com/suntoryl2/gtavimap-pwa>
 
 ```bash
-# 在本目录初始化仓库并推送
-git init
+# 更新流程（本目录已是 git 仓库，直接提交推送即可，Pages 会自动重建）
 git add -A
-git commit -m "feat: GTA VI interactive map as PWA"
-git branch -M main
-git remote add origin git@github.com:<你的用户名>/<仓库名>.git
-git push -u origin main
+git commit -m "描述本次改动"
+git push
+```
 
-# 启用 Pages（用 gh CLI，一次性）
-gh api -X POST repos/<你的用户名>/<仓库名>/pages \
+首次从零部署到别的账号：
+
+```bash
+gh repo create <仓库名> --public --source=. --remote=origin
+git push -u origin main
+gh api -X POST repos/<用户名>/<仓库名>/pages \
   -f 'source[branch]=main' -f 'source[path]=/'
 ```
 
-访问 `https://<用户名>.github.io/<仓库名>/`。
-因为 `start_url` 用相对路径，子路径部署**不需要**任何额外修改。
+因为 `start_url` / `scope` 用相对路径，子路径部署**不需要**任何额外修改。
+`.nojekyll` 已存在，避免 Jekyll 忽略下划线开头的目录。
 
-> 若用 GitHub Actions 发布，加一个 `.nojekyll` 空文件，避免 Jekyll 忽略以下划线开头的目录。
+> `tiles/native-3d-v3/geometry.glb` 有 54.8 MB，超过 GitHub 建议的 50 MB 单文件上限。
+> 仍可推送（会给出 warning），但仓库会被永久撑大。若在意，可改用 Git LFS 或把它放进
+> Releases / 外部存储，再把 `_t()` 里的强制本地分支改回 CDN。
 
 ### Cloudflare Pages
 

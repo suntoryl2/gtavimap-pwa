@@ -317,10 +317,88 @@
         }
     }
 
-    /** 把 vehicleOn 一次性批量推给数据层（单次 applyFilters，避免 387 次重绘） */
+    /* ----------------------------------------------------------------
+     * 载具可见性：站点对「载具生成点类分类」是单选语义
+     *   Gu.setCategoryVisible(e,t) 中 isVehicleSpawn(e) 为真时只写单个
+     *   Z.setActiveVehicle(e)，后一个必然顶掉前一个；
+     *   Gu.getLayerFilters() 也只 push 这一个 activeVehicle。
+     * 因此 vehicleOn 里的多个 key 靠站点 API 无法同时生效 ——
+     * 这里接管标记图层的 filter，把「当前可见分类 ∪ vehicleOn」
+     * 作为 category 白名单重算。
+     * ---------------------------------------------------------------- */
+    var LAYER_MARKER = 'unclustered-point';
+    var LAYER_SPIDER = 'spider-layer';
+
+    function computeVehicleFilters() {
+        var m = ms();
+        if (!m || !m.visibility) return null;
+        var vis = m.visibility;
+        var supp = vis.suppressedCategories || new Set();
+        var cats = [];
+        var seen = Object.create(null);
+        var visible = Array.from(vis.visibleCategories || []);
+        var i;
+        for (i = 0; i < visible.length; i++) {
+            if (supp.has(visible[i]) || seen[visible[i]]) continue;
+            seen[visible[i]] = 1;
+            cats.push(visible[i]);
+        }
+        vehicleOn.forEach(function (k) {
+            if (supp.has(k) || seen[k]) return;
+            seen[k] = 1;
+            cats.push(k);
+        });
+        // 站点自己维护的 activeVehicle 也并入
+        try {
+            var z = window.__gtaAppInternals;
+            var active = z && z.Z && typeof z.Z.getActiveVehicle === 'function' ? z.Z.getActiveVehicle() : null;
+            if (active && !supp.has(active) && !seen[active]) { seen[active] = 1; cats.push(active); }
+        } catch (e) { /* 忽略 */ }
+
+        var hidden = vis.hiddenIds || [];
+        var search = vis.searchIds === undefined ? null : vis.searchIds;
+        var catFilter = ['in', ['get', 'category'], ['literal', cats]];
+        var hiddenFilter = hidden.length > 0 ? ['!', ['in', ['id'], ['literal', hidden]]] : ['all'];
+        var searchFilter = search === null
+            ? ['all']
+            : (search.length ? ['match', ['id'], search, true, false] : ['in', ['id'], ['literal', []]]);
+        var f = {};
+        f[LAYER_MARKER] = ['all', catFilter, hiddenFilter, searchFilter];
+        f[LAYER_SPIDER] = ['all', catFilter, searchFilter];
+        return f;
+    }
+
+    /** 直接 setFilter，绕开站点 applyFilters（避免与其自身重算互相覆盖） */
+    function applyVehiclesFilter() {
+        var m = ms();
+        var f = computeVehicleFilters();
+        if (!m || !f || !m.map) return;
+        try {
+            if (m.map.getLayer(LAYER_MARKER)) m.map.setFilter(LAYER_MARKER, f[LAYER_MARKER]);
+            if (m.map.getLayer(LAYER_SPIDER)) m.map.setFilter(LAYER_SPIDER, f[LAYER_SPIDER]);
+        } catch (e) { /* 忽略 */ }
+    }
+
+    /* 站点每次 applyFilters 都会把 filter 重置成单选结果，
+       这里包一层：站点重设后再补一次载具并集。 */
+    function installVehiclesFilterHook() {
+        var m = ms();
+        if (!m || m.__pwaVehHook || typeof m.applyFilters !== 'function') return;
+        m.__pwaVehHook = true;
+        m.__pwaVehOrigApplyFilters = m.applyFilters;
+        m.applyFilters = function () {
+            var r;
+            try { r = m.__pwaVehOrigApplyFilters.apply(this, arguments); } catch (e) { /* 忽略 */ }
+            try { if (vehicleAdopted) applyVehiclesFilter(); } catch (e) { /* 忽略 */ }
+            return r;
+        };
+    }
+
+    /** 把 vehicleOn 同步给数据层并重算标记图层 filter */
     function pushVehiclesBatch() {
         var m = ms();
         if (!m) return;
+        installVehiclesFilterHook();
         var all = [];
         var models = document.querySelectorAll('#vehicle-section .vehicle-model');
         for (var i = 0; i < models.length; i++) {
@@ -328,13 +406,12 @@
             if (k) all.push(k);
         }
         var onKeys = all.filter(function (k) { return vehicleOn.has(k); });
-        var offKeys = all.filter(function (k) { return !vehicleOn.has(k); });
         try {
-            if (onKeys.length) m.visibility.setCategoriesSuppressed(onKeys, false);
-            if (onKeys.length) m.visibility.setCategoriesVisible(onKeys, true);
-            if (offKeys.length) m.visibility.setCategoriesVisible(offKeys, false);
-            m.applyFilters();
+            if (onKeys.length && m.visibility.setCategoriesSuppressed) {
+                m.visibility.setCategoriesSuppressed(onKeys, false);
+            }
         } catch (e) { /* 忽略 */ }
+        applyVehiclesFilter();
     }
 
     function paintVehicles() {
@@ -609,18 +686,28 @@
             return;
         }
 
-        /* ---- 载具 model：点击后重算所属 class 的标题状态 ---- */
+        /* ---- 载具 model：完全接管 ----
+         * 不能让站点自己处理：它的 FFe 点击会调 updateCategoryVisibility，
+         * 而 Gu.setCategoryVisible 对 vehicleSpawn 类只写单个 activeVehicle，
+         * 并通过 syncCategoryVisibility 把上一个 active 的 DOM 状态清掉，
+         * 结果就是「后点的顶掉先点的」。这里改为自行维护 vehicleOn，
+         * 直接从事件里拿目标元素，不依赖站点后续的 DOM 重建。 */
         var vmo = t.closest('#vehicle-section .vehicle-model');
         if (vmo) {
-            // 站点自己的 FFe 监听会先 toggle 掉 .active，这里读回真实结果并记入 vehicleOn
-            setTimeout(function () {
-                var k = vmo.dataset.categoryKey;
-                if (k) {
-                    if (vmo.classList.contains('active')) vehicleOn.add(k);
-                    else vehicleOn.delete(k);
-                }
-                paintVehicles();
-            }, 0);
+            var vk = vmo.dataset.categoryKey;
+            if (!vk) return;
+            ev.preventDefault();
+            ev.stopPropagation();
+            if (ev.stopImmediatePropagation) ev.stopImmediatePropagation();
+
+            adoptVehicleState();
+            if (vehicleOn.has(vk)) vehicleOn.delete(vk); else vehicleOn.add(vk);
+            paintVehiclesDom();
+            pushVehiclesBatch();
+            // 站点可能因其它原因重建侧栏，重建后再校正一次 DOM
+            setTimeout(paintVehiclesDom, 0);
+            setTimeout(paintVehiclesDom, 160);
+            setTimeout(paintVehiclesDom, 500);
             return;
         }
 

@@ -6,9 +6,9 @@
  * 仅处理 GET 与 http(s) 请求。
  */
 
-const SW_VERSION = 'v18';
-const SHELL_CACHE = 'gta-map-shell-v18';
-const TILE_CACHE = 'gta-map-tiles-v18';
+const SW_VERSION = 'v19';
+const SHELL_CACHE = 'gta-map-shell-v19';
+const TILE_CACHE = 'gta-map-tiles-v19';
 const TILE_CACHE_LIMIT = 1500;
 
 /* ---------- 预缓存清单（构建时由 tools/gen_precache.py 写入 precache-manifest.js） ---------- */

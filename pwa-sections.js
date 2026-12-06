@@ -663,6 +663,42 @@
         return true;
     }
 
+    /* ----------------------------------------------------------------
+     * 画布尺寸重算：iOS standalone 下底部安全区会让 100vh 与初始
+     * 画布高度不一致，瓦片最底部约 34px 不绘制。这里在加载完成、
+     * 视口变化、方向变化后各补一次 resize。
+     * maplibre 对应 Leaflet 的 invalidateSize() 是 map.resize()。
+     * ---------------------------------------------------------------- */
+    function forceMapResize(map) {
+        if (!map || map.__pwaResized) return;
+        try { map.resize(); map.__pwaResized = 0; } catch (e) { /* ignore */ }
+        var n = 0;
+        var t = setInterval(function () {
+            try { map.resize(); } catch (e) { /* ignore */ }
+            if (++n >= 6) clearInterval(t);
+        }, 150);   /* 150ms × 6 ≈ 900ms，覆盖 iOS 收起地址栏的动画 */
+    }
+
+    function installResizeFix(map) {
+        if (!map || map.__pwaResizeInstalled) return;
+        map.__pwaResizeInstalled = true;
+        var run = function () {
+            setTimeout(function () { try { map.resize(); } catch (e) {} }, 120);
+            setTimeout(function () { try { map.resize(); } catch (e) {} }, 350);
+        };
+        forceMapResize(map);
+        window.addEventListener('resize', run);
+        window.addEventListener('orientationchange', function () {
+            setTimeout(run, 260);
+        });
+        if (window.visualViewport) {
+            window.visualViewport.addEventListener('resize', run);
+        }
+        document.addEventListener('visibilitychange', function () {
+            if (!document.hidden) run();
+        });
+    }
+
     function boot() {
         upgradeAllSettingsSections(document);
         // 站点渲染是异步的，三轮兜底
@@ -691,6 +727,7 @@
             if (map && map.on) {
                 map.on('idle', reapplyEasterPin);
                 map.on('moveend', reapplyEasterPin);
+                installResizeFix(map);
                 clearInterval(hook);
             } else if (++tries > 80) clearInterval(hook);
         }, 250);
@@ -733,18 +770,18 @@
             '  display:flex;',
             '  flex-direction:column;',
             '  overflow:hidden;',
-            '  padding-bottom:env(safe-area-inset-bottom, 0px);',
+            '  padding-bottom:var(--sab, env(safe-area-inset-bottom, 0px));',
             '  box-sizing:border-box;',
             '}',
             '.sidebar-header{',
-            '  padding-top:calc(6px + env(safe-area-inset-top, 0px));',
+            '  padding-top:calc(6px + var(--sat, env(safe-area-inset-top, 0px)));',
             '  box-sizing:border-box;',
             '}',
             '.sidebar > .sidebar-content{',
             '  flex:1 1 auto;',
             '  min-height:0;',
             '  overflow-y:auto;',
-            '  padding-bottom:calc(18px + env(safe-area-inset-bottom, 0px)) !important;',
+            '  padding-bottom:calc(18px + var(--sab, env(safe-area-inset-bottom, 0px))) !important;',
             '}',
             '.sidebar .settings-section:last-of-type{',
             '  border-bottom:0 !important;',

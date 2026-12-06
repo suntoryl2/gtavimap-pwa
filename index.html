@@ -2,7 +2,7 @@
 <html lang="en" data-sidebar-pending>
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <style>html[data-sidebar-pending] :is(#sidebar, #toggle-sidebar) { visibility: hidden; transition: none; }</style>
     <title>Grand Theft Auto VI - Interactive map</title>
     <meta name="description" content="Explore GTA VI with an interactive map featuring game locations, item markers, filters, search, and custom map notes.">
@@ -76,15 +76,86 @@
     <link rel="apple-touch-startup-image" href="./icons/icon-512.png">
     <link rel="preconnect" href="https://map-tiles.b-cdn.net" crossorigin>
 <style id="pwa-standalone-style">
-    /* 独立运行时消除留白与滚动回弹 */
-    html, body { overscroll-behavior: none; }
+    /* ------------------------------------------------------------------
+     * iOS 全面屏 / 灵动岛适配
+     * 关键：html/body 不再加 padding（那会把画布挤进安全区，四周露出黑底），
+     *       改为画布 fixed inset:0 铺满，安全区由各个悬浮控件各自让位。
+     * ------------------------------------------------------------------ */
+    :root {
+        --sat: env(safe-area-inset-top, 0px);
+        --sar: env(safe-area-inset-right, 0px);
+        --sab: env(safe-area-inset-bottom, 0px);
+        --sal: env(safe-area-inset-left, 0px);
+    }
+
+    html, body {
+        overscroll-behavior: none;
+        background: #121212;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    /* 地图容器与画布铺满整块物理屏幕（含灵动岛与 Home 横条区域） */
+    #map-container,
+    #map {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    /* 侧栏：占满视口高度，顶部背景图向上延伸盖住状态栏，底部让出 Home 横条 */
+    .sidebar {
+        height: 100vh;
+        height: 100dvh;
+        padding-bottom: var(--sab);
+        box-sizing: border-box;
+    }
+    .sidebar-header {
+        padding-top: calc(6px + var(--sat));
+        box-sizing: border-box;
+    }
+
+    /* 左上角侧栏展开按钮 */
+    .toggle-btn {
+        top: calc(14px + var(--sat));
+        left: calc(14px + var(--sal));
+    }
+
+    /* 右上角图层切换按钮 */
+    .tileset-control {
+        top: calc(16px + var(--sat));
+        right: calc(16px + var(--sar));
+    }
+
+    /* 右下角地图控件组（3D / 缩放 / 比例尺 / 版权） */
+    .maplibregl-ctrl-bottom-right {
+        bottom: var(--sab);
+        right: var(--sar);
+    }
+    .maplibregl-ctrl-bottom-left {
+        bottom: var(--sab);
+        left: var(--sal);
+    }
+    .maplibregl-ctrl-top-right {
+        top: var(--sat);
+        right: var(--sar);
+    }
+    .maplibregl-ctrl-top-left {
+        top: var(--sat);
+        left: var(--sal);
+    }
+
     @media (display-mode: standalone) {
         html, body {
             -webkit-user-select: none;
             user-select: none;
-            /* 刘海/圆角安全区：配合 viewport-fit=cover 使用，避免内容贴边或被遮挡 */
-            padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
-            box-sizing: border-box;
             background: #121212;
         }
         /* 侧栏广告位在独立模式下一律隐藏；若站点用其它选择器承载广告，用属性匹配兜底 */

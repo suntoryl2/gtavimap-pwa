@@ -219,17 +219,27 @@
            站点原规则：.category-item{opacity:.5;color:#999;text-decoration:line-through}
                      .category-item.active{opacity:1;color:#fff;text-decoration:none}
            因 .category-accordion-header 带 text-decoration:none 覆盖，需要更高优先级。 */
+        /* 注意：删除线不在此处画。
+           文本装饰会沿 DOM 继承，且子元素无法取消继承来的 line-through；
+           若在这里给标题行加 line-through，会连图标、计数与折叠箭头一起划掉。
+           统一的禁用态（1.5px 删除线 + 0.45 透明度 + #9a9a9a）由 pwa-sections.js
+           的 #pwa-sections-style 负责，只作用于 .category-name / .category-count 等文字节点。 */
         '.category-accordion-header.pwa-group-off{',
-        '  opacity:.5 !important;',
-        '  color:#999 !important;',
-        '  text-decoration:line-through !important;',
+        '  opacity:.45 !important;',
         '}',
         '.category-accordion-header.pwa-group-off .category-name,',
         '.category-accordion-header.pwa-group-off .category-count{',
-        '  opacity:.85;',
+        '  color:#9a9a9a !important;',
+        '  text-decoration:line-through !important;',
+        '  text-decoration-thickness:1.5px !important;',
+        '  text-decoration-skip-ink:none !important;',
         '}',
-        /* 悬停时仍保留删除线，避免"看着能用其实已关"的误解 */
-        '.category-accordion-header.pwa-group-off:hover{',
+        '.category-accordion-header.pwa-group-off .category-icon,',
+        '.category-accordion-header.pwa-group-off .category-caret-button{',
+        '  text-decoration:none !important;',
+        '}',
+        '.category-accordion-header.pwa-group-off:hover .category-name,',
+        '.category-accordion-header.pwa-group-off:hover .category-count{',
         '  text-decoration:line-through !important;',
         '}'
     ].join('\n');

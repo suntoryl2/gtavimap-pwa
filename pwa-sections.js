@@ -884,46 +884,87 @@
             '  display:grid;',
             '}',
 
-            /* --- 彩蛋子项（marker 级）--- */
-            '#marker-section-easter-eggs .accordion-child:not(.active){',
-            '  opacity:.5 !important;',
-            '  color:#999 !important;',
-            '  text-decoration:line-through !important;',
+            /* ===== 统一禁用态规范（v21）=====
+               目标：全站所有分类/子项/分组在隐藏状态下，
+               删除线只画在「文字」上（1.5px），不划过图标与折叠箭头；
+               透明度、灰度、线宽、线色全部走同一组变量。 */
+            ':root{',
+            '  --pwa-off-op: .45;',
+            '  --pwa-off-color: #9a9a9a;',
+            '  --pwa-strike-w: 1.5px;',
             '}',
-            '#marker-section-easter-eggs .accordion-child.active{',
-            '  opacity:1 !important;',
+
+            /* 1) 容器自身不再画线，交给文字节点，避免整行贯穿 */
+            '.category-item,',
+            '.category-item.accordion-child,',
+            '.category-accordion-header,',
+            '.vehicle-class .category-item.vehicle-model,',
+            '.wildlife-section .wildlife-animal,',
+            '.wildlife-section summary,',
+            '#vehicle-section summary,',
+            '.category-info,',
+            '.category-name,',
+            '.category-count,',
+            '.wildlife-animal-name,',
+            '.wildlife-animal-count{',
             '  text-decoration:none !important;',
             '}',
 
-            /* --- 载具：标题行整类关闭时置灰+删除线 --- */
+            /* 2) 统一文字删除线：命中的都是纯文字节点 */
+            '.category-item:not(.active) > .category-info > .category-name,',
+            '.category-item:not(.active) > .category-info > .category-count,',
+            '.category-accordion-header.pwa-group-off > .category-info > .category-name,',
+            '.category-accordion-header.pwa-group-off > .category-info > .category-count,',
+            '#vehicle-section .vehicle-model:not(.active) > .category-info > .category-name,',
+            '#vehicle-section .vehicle-model:not(.active) > .category-info > .category-count,',
+            '.wildlife-section .wildlife-animal:not(.is-active) > .wildlife-animal-name,',
+            '.wildlife-section .wildlife-animal:not(.is-active) > .wildlife-animal-count,',
+            '.wildlife-section .wildlife-group > summary.pwa-group-off,',
             '#vehicle-section .vehicle-class > details > summary.pwa-group-off{',
-            '  opacity:.5 !important;',
             '  text-decoration:line-through !important;',
+            '  text-decoration-thickness:var(--pwa-strike-w) !important;',
+            '  text-decoration-color:currentColor !important;',
+            '  text-decoration-skip-ink:none !important;',
+            '  color:var(--pwa-off-color) !important;',
+            '  opacity:var(--pwa-off-op) !important;',
             '}',
-            '#vehicle-section .vehicle-model:not(.active){',
-            '  opacity:.5 !important;',
-            '  color:#999 !important;',
-            '  text-decoration:line-through !important;',
+
+            /* 3) 选中（启用）态：无条件恢复正常观感，压过站点的 group-disabled */
+            '.category-item.active,',
+            '.category-item.active > .category-info > .category-name,',
+            '.category-item.active > .category-info > .category-count{',
+            '  text-decoration:none !important;',
+            '  color:#fff !important;',
             '}',
-            '#vehicle-section .vehicle-model.active{',
+            '.category-item.active{ opacity:1 !important; }',
+            '.category-accordion .accordion-child.active{',
             '  opacity:1 !important;',
             '  text-decoration:none !important;',
             '}',
 
-            /* --- 野生动物：未选中一律删除线+置灰 --- */
-            '.wildlife-section .wildlife-animal:not(.is-active){',
-            '  opacity:.5 !important;',
-            '  color:#999 !important;',
-            '  text-decoration:line-through !important;',
+            /* 4) 未启用行的整体压暗（含图标），与文字线宽无关，保持视觉一致 */
+            '.category-item:not(.active),',
+            '#vehicle-section .vehicle-model:not(.active){',
+            '  opacity:var(--pwa-off-op) !important;',
             '}',
-            '.wildlife-section .wildlife-animal.is-active{',
-            '  opacity:1 !important;',
+            '.category-item.active{ opacity:1 !important; }',
+            '.wildlife-section .wildlife-animal:not(.is-active){ opacity:var(--pwa-off-op) !important; }',
+            '.wildlife-section .wildlife-animal.is-active{ opacity:1 !important; }',
+            '.wildlife-section .wildlife-group > summary.pwa-group-off,',
+            '#vehicle-section .vehicle-class > details > summary.pwa-group-off{',
+            '  opacity:var(--pwa-off-op) !important;',
+            '}',
+
+            /* 5) 折叠箭头永远保持可点、不参与删除线 */
+            '.category-caret-button,',
+            '.category-caret,',
+            '.filter-section-caret,',
+            'summary::-webkit-details-marker{',
             '  text-decoration:none !important;',
+            '  opacity:1 !important;',
             '}',
-            '.wildlife-section .wildlife-group > summary.pwa-group-off{',
-            '  opacity:.5 !important;',
-            '  text-decoration:line-through !important;',
-            '}'
+            '.category-accordion-header .category-caret-button{ pointer-events:auto !important; }',
+
         ].join('\n');
         (document.head || document.documentElement).appendChild(css);
     }
